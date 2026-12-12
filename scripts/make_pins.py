@@ -177,6 +177,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#0F766E",
     ),
+    (
+        "pin-17.jpg",
+        "prod-fanttik-e1-max-screwdriver.webp",
+        "TOOLS & EDC PICK",
+        "Why Tech Builders Swear By This Pop-Up Electric Screwdriver",
+        "50 S2 magnetic bits, dual torque & USB-C charging for laptops & PCs",
+        "CHECK LIVE PRICE ->",
+        "#B45309",
+    ),
 ]
 
 W, H = 1000, 1500

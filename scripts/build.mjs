@@ -1101,6 +1101,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "Carhartt Rain Defender Heavyweight Hoodie: Sheds Light Rain",
       link: `${cleanBase}/gear/carhartt-rain-defender-hoodie/`,
       desc: "13-ounce heavyweight workwear fleece with water-repellent DWR finish, triple-stitched seams, and hidden security pocket."
+    },
+    {
+      img: "pin-17.jpg",
+      title: "Fanttik E1 Max Electric Screwdriver: 50 Magnetic Bits in One Pop-Up Case",
+      link: `${cleanBase}/gear/fanttik-e1-max-screwdriver/`,
+      desc: "200 RPM precision cordless driver with dual torque settings, 4 LEDs, USB-C charging, and 50 S2 steel bits for PCs and everyday tech."
     }
   ];
 

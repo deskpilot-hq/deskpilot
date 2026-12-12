@@ -746,5 +746,39 @@
     "illustrationType": "stand",
     "keywords": ["hoodie", "sweatshirt", "carhartt", "rain defender", "apparel", "clothing", "waterproof", "workwear"],
     "pairedSoftwareIds": ["nordvpn", "notion"]
+  },
+  {
+    "id": "fanttik-e1-max-screwdriver",
+    "slug": "fanttik-e1-max-screwdriver",
+    "image": "prod-fanttik-e1-max-screwdriver.webp",
+    "approxRange": "Approx. $40 – $60",
+    "name": "Fanttik E1 Max 50-in-1 Electric Precision Screwdriver",
+    "category": "tools",
+    "categoryLabel": "Tools & EDC",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.8",
+    "badge": "Creator Teardown Pick",
+    "bestFor": "PC builds, laptop upgrades, keyboard modding, and fast everyday gadget repairs",
+    "searchQuery": "Fanttik E1 Max 3.7V Electric Screwdriver Precision",
+    "summary": "A sleek aluminum cordless precision driver spinning at 200 RPM with dual electronic torque modes (0.05 and 0.2 N·m), four shadowless LEDs, and 50 hardened S2 steel magnetic bits inside a pop-up case.",
+    "pros": [
+      "Dual torque settings (0.05 / 0.2 N·m) plus 3 N·m manual mode prevent stripping tiny laptop screws",
+      "50 S2 steel bits (including 6 long 45mm bits) lock magnetically inside a slim pop-up aluminum case",
+      "USB-C rechargeable 350mAh battery drives up to 400 screws per charge with built-in LED ring light"
+    ],
+    "cons": [
+      "Precision micro-bits only—not meant for heavy furniture lag bolts or drywall anchors",
+      "Compact cylindrical grip lacks a traditional textured rubber sleeve"
+    ],
+    "specs": {
+      "Speed & Torque": "200 RPM | 0.05 / 0.2 N·m electric (3 N·m manual)",
+      "Bit Kit": "50 S2 steel magnetic bits (44x 28mm + 6x 45mm)",
+      "Battery": "350mAh Li-ion (USB-C, up to 400 screws/charge)",
+      "Lighting & Case": "4 shadowless LEDs + aluminum pop-up magnetic case"
+    },
+    "illustrationType": "dock",
+    "keywords": ["screwdriver", "electric screwdriver", "fanttik", "tools", "edc", "pc build", "repair", "keyboard", "precision"],
+    "pairedSoftwareIds": ["notion", "customgpt"]
   }
 ]
