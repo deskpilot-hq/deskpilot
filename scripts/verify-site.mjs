@@ -19,8 +19,21 @@ function walkHtml(dir) {
   return out;
 }
 
-// 1. Required files
-const requiredFiles = ["index.html", "sitemap.xml", "robots.txt", "assets/main.css", "assets/app.js", "disclosure/index.html"];
+// 1. Required files & images
+const requiredFiles = [
+  "index.html",
+  "sitemap.xml",
+  "robots.txt",
+  "assets/main.css",
+  "assets/app.js",
+  "disclosure/index.html",
+  "assets/images/hero-desk.webp"
+];
+const products = JSON.parse(fs.readFileSync(path.join(ROOT, "data/products.json"), "utf8"));
+const kits = JSON.parse(fs.readFileSync(path.join(ROOT, "data/kits.json"), "utf8"));
+for (const p of products) requiredFiles.push(`assets/images/${p.image}`);
+for (const k of kits) requiredFiles.push(`assets/images/${k.image}`);
+
 for (const f of requiredFiles) {
   if (!fs.existsSync(path.join(DIST, f))) {
     errors.push(`Missing required build file: dist/${f}`);

@@ -1,6 +1,7 @@
 [
   {
     "slug": "minimalist-remote-desk",
+    "image": "kit-minimalist-remote-desk.webp",
     "title": "The Minimalist Remote Desk Kit",
     "subtitle": "Clean aesthetics, zero eye strain, and distraction-free focus on a smart budget",
     "audience": "Remote Employees, Writers & Students",
@@ -27,6 +28,7 @@
   },
   {
     "slug": "creator-audio-video-studio",
+    "image": "kit-creator-audio-video-studio.webp",
     "title": "The Faceless YouTube & Podcast Creator Kit",
     "subtitle": "Broadcast-clean voiceovers, soft flattering lighting, and 3x faster editing",
     "audience": "YouTubers, Shorts Creators & Podcasters",
@@ -54,6 +56,7 @@
   },
   {
     "slug": "ai-builder-workstation",
+    "image": "kit-ai-builder-workstation.webp",
     "title": "The Solo AI Builder & Developer Stack",
     "subtitle": "All-day ergonomic stamina paired with automated workflows and 24/7 AI support",
     "audience": "Indie Hackers, Developers & Solo Founders",
@@ -81,6 +84,7 @@
   },
   {
     "slug": "digital-nomad-pack",
+    "image": "kit-digital-nomad-pack.webp",
     "title": "The Digital Nomad Portable Office Pack",
     "subtitle": "Fits inside any carry-on while protecting posture, ports, and public Wi-Fi security",
     "audience": "Traveling Freelancers & Remote Consultants",

@@ -25,6 +25,7 @@
       "Translating top-performing English tutorials into Spanish or Arabic"
     ],
     "ctaText": "Try ElevenLabs Free",
+    "priceHint": "Free tier · Paid from ~$5/mo",
     "illustrationType": "ai-voice",
     "keywords": ["voice", "tts", "narration", "youtube", "shorts", "faceless", "audio", "ai", "elevenlabs"],
     "pairedProductIds": ["fifine-k688-mic", "shure-mv7-plus"],
@@ -56,6 +57,7 @@
       "Exporting vertical 9:16 clips with burned-in readable subtitles"
     ],
     "ctaText": "Start Editing with Descript",
+    "priceHint": "Free tier · Paid from ~$16/mo",
     "illustrationType": "video",
     "keywords": ["video", "edit", "podcast", "captions", "shorts", "youtube", "studio sound", "descript"],
     "pairedProductIds": ["fifine-k688-mic", "elgato-key-light-air", "logitech-mx-master-3s"],
@@ -87,6 +89,7 @@
       "Summarizing research notes into clean video outlines"
     ],
     "ctaText": "Launch Notion Free",
+    "priceHint": "Free personal · Plus ~$10/mo",
     "illustrationType": "workspace",
     "keywords": ["notion", "productivity", "notes", "calendar", "planning", "workspace", "remote", "organization"],
     "pairedProductIds": ["keychron-k2-pro", "orbitkey-desk-mat", "huanuo-dual-monitor-arm"],
@@ -118,6 +121,7 @@
       "Cross-promoting affiliate gear inside high-open-rate digests"
     ],
     "ctaText": "Start Your Newsletter Free",
+    "priceHint": "Free up to 2,500 subs",
     "illustrationType": "newsletter",
     "keywords": ["newsletter", "email", "audience", "beehiiv", "growth", "monetize", "marketing"],
     "pairedProductIds": ["orbitkey-desk-mat", "anker-555-usbc-hub"],
@@ -149,6 +153,7 @@
       "Refreshing older articles with updated comparison tables"
     ],
     "ctaText": "Explore Writesonic",
+    "priceHint": "Free trial · Paid from ~$16/mo",
     "illustrationType": "writing",
     "keywords": ["writing", "seo", "blog", "content", "ai", "writesonic", "copywriting", "articles"],
     "pairedProductIds": ["keychron-k2-pro", "quntis-monitor-light-bar"],
@@ -180,6 +185,7 @@
       "Backing up sensitive business workflows away from home"
     ],
     "ctaText": "Protect Your Setup with NordVPN",
+    "priceHint": "Deals from ~$3–$5/mo",
     "illustrationType": "security",
     "keywords": ["vpn", "security", "privacy", "wifi", "nomad", "travel", "remote", "nordvpn"],
     "pairedProductIds": ["nexstand-k2-laptop-stand", "anker-555-usbc-hub", "flexispot-e7-standing-desk"],
@@ -211,6 +217,7 @@
       "Syncing subscriber tags across newsletters and spreadsheets"
     ],
     "ctaText": "Automate Free with Make",
+    "priceHint": "Free 1k ops/mo · Paid from ~$9/mo",
     "illustrationType": "automation",
     "keywords": ["automation", "workflow", "nocode", "make", "zapier", "api", "productivity", "ai"],
     "pairedProductIds": ["logitech-mx-master-3s", "keychron-k2-pro", "huanuo-dual-monitor-arm"],
@@ -242,6 +249,7 @@
       "Qualifying consulting or custom setup leads automatically"
     ],
     "ctaText": "Build an AI Agent with CustomGPT",
+    "priceHint": "Business plans from ~$89/mo",
     "illustrationType": "chatbot",
     "keywords": ["chatbot", "ai agent", "support", "customgpt", "assistant", "rag", "automation", "business"],
     "pairedProductIds": ["flexispot-e7-standing-desk", "benq-screenbar-halo"],

@@ -2,6 +2,8 @@
   {
     "id": "benq-screenbar-halo",
     "slug": "benq-screenbar-halo",
+    "image": "prod-benq-screenbar-halo.webp",
+    "approxRange": "Approx. $160 – $180",
     "name": "BenQ ScreenBar Halo LED Monitor Light",
     "category": "lighting-audio",
     "categoryLabel": "Lighting & Audio",
@@ -34,6 +36,8 @@
   {
     "id": "quntis-monitor-light-bar",
     "slug": "quntis-monitor-light-bar",
+    "image": "prod-quntis-monitor-light-bar.webp",
+    "approxRange": "Approx. $35 – $50",
     "name": "Quntis Computer Monitor Lamp Pro",
     "category": "lighting-audio",
     "categoryLabel": "Lighting & Audio",
@@ -66,6 +70,8 @@
   {
     "id": "logitech-mx-master-3s",
     "slug": "logitech-mx-master-3s",
+    "image": "prod-logitech-mx-master-3s.webp",
+    "approxRange": "Approx. $90 – $105",
     "name": "Logitech MX Master 3S Wireless Mouse",
     "category": "peripherals",
     "categoryLabel": "Peripherals",
@@ -98,6 +104,8 @@
   {
     "id": "keychron-k2-pro",
     "slug": "keychron-k2-pro",
+    "image": "prod-keychron-k2-pro.webp",
+    "approxRange": "Approx. $95 – $120",
     "name": "Keychron K2 Pro QMK/VIA Mechanical Keyboard",
     "category": "peripherals",
     "categoryLabel": "Peripherals",
@@ -130,6 +138,8 @@
   {
     "id": "fifine-k688-mic",
     "slug": "fifine-k688-mic",
+    "image": "prod-fifine-k688-mic.webp",
+    "approxRange": "Approx. $70 – $85",
     "name": "FIFINE K688 USB/XLR Dynamic Microphone",
     "category": "lighting-audio",
     "categoryLabel": "Lighting & Audio",
@@ -162,6 +172,8 @@
   {
     "id": "shure-mv7-plus",
     "slug": "shure-mv7-plus",
+    "image": "prod-shure-mv7-plus.webp",
+    "approxRange": "Approx. $270 – $300",
     "name": "Shure MV7+ Podcast & Creator Microphone",
     "category": "lighting-audio",
     "categoryLabel": "Lighting & Audio",
@@ -194,6 +206,8 @@
   {
     "id": "huanuo-dual-monitor-arm",
     "slug": "huanuo-dual-monitor-arm",
+    "image": "prod-huanuo-dual-monitor-arm.webp",
+    "approxRange": "Approx. $55 – $75",
     "name": "HUANUO Dual Monitor Gas Spring Arm",
     "category": "ergonomics",
     "categoryLabel": "Ergonomics",
@@ -226,6 +240,8 @@
   {
     "id": "flexispot-e7-standing-desk",
     "slug": "flexispot-e7-standing-desk",
+    "image": "prod-flexispot-e7-standing-desk.webp",
+    "approxRange": "Approx. $380 – $480",
     "name": "FlexiSpot E7 Dual-Motor Standing Desk Frame",
     "category": "ergonomics",
     "categoryLabel": "Ergonomics",
@@ -258,6 +274,8 @@
   {
     "id": "anker-555-usbc-hub",
     "slug": "anker-555-usbc-hub",
+    "image": "prod-anker-555-usbc-hub.webp",
+    "approxRange": "Approx. $45 – $65",
     "name": "Anker 555 8-in-1 USB-C Hub (100W PD)",
     "category": "desk-power",
     "categoryLabel": "Desk & Power",
@@ -290,6 +308,8 @@
   {
     "id": "elgato-key-light-air",
     "slug": "elgato-key-light-air",
+    "image": "prod-elgato-key-light-air.webp",
+    "approxRange": "Approx. $120 – $140",
     "name": "Elgato Key Light Air Wi-Fi LED Panel",
     "category": "lighting-audio",
     "categoryLabel": "Lighting & Audio",
@@ -322,6 +342,8 @@
   {
     "id": "nexstand-k2-laptop-stand",
     "slug": "nexstand-k2-laptop-stand",
+    "image": "prod-nexstand-k2-laptop-stand.webp",
+    "approxRange": "Approx. $25 – $35",
     "name": "Nexstand K2 Foldable Ergonomic Laptop Stand",
     "category": "ergonomics",
     "categoryLabel": "Ergonomics",
@@ -354,6 +376,8 @@
   {
     "id": "orbitkey-desk-mat",
     "slug": "orbitkey-desk-mat",
+    "image": "prod-orbitkey-desk-mat.webp",
+    "approxRange": "Approx. $80 – $100",
     "name": "Orbitkey Desk Mat with Magnetic Cable Holder",
     "category": "desk-power",
     "categoryLabel": "Desk & Power",

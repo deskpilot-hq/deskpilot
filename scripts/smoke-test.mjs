@@ -26,8 +26,17 @@ try {
     assert.ok(body.includes(r.mustContain), `Expected "${r.mustContain}" in ${r.path}`);
     console.log(`SMOKE PASS: ${r.path} -> HTTP 200`);
   }
+  const imgRoutes = ["/assets/images/hero-desk.webp", "/assets/images/prod-fifine-k688-mic.webp"];
+  for (const imgPath of imgRoutes) {
+    const res = await fetch(`${base}${imgPath}`);
+    assert.equal(res.status, 200, `Expected 200 for ${imgPath}, got ${res.status}`);
+    assert.ok((res.headers.get("content-type") || "").includes("image/webp"), `Expected image/webp for ${imgPath}`);
+    const buf = Buffer.from(await res.arrayBuffer());
+    assert.ok(buf.byteLength > 5000, `Expected ${imgPath} > 5KB, got ${buf.byteLength}`);
+    console.log(`SMOKE PASS: ${imgPath} -> HTTP 200 (${buf.byteLength} bytes)`);
+  }
 } finally {
   await new Promise((resolve) => server.close(resolve));
 }
 
-console.log(`All ${routes.length} HTTP smoke tests passed.`);
+console.log(`All ${routes.length + 2} HTTP smoke tests passed.`);

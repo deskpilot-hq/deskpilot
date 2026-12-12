@@ -128,12 +128,17 @@
 
       const gearHtml = scoredProducts.map(({ item }) => `
         <div class="card">
+          ${item.image ? `<div class="card-photo"><img src="${root}assets/images/${item.image}" alt="${item.name}" loading="lazy"></div>` : ""}
           <div class="badge-row">
             <span class="badge badge-amber">${item.tierLabel}</span>
             <span class="badge">${item.categoryLabel}</span>
           </div>
           <h3>${item.name}</h3>
-          <p style="font-size:0.9rem;color:var(--muted);margin:0;">${item.bestFor}</p>
+          <p style="font-size:0.88rem;color:var(--muted);margin:0;">${item.bestFor}</p>
+          <div class="price-box">
+            <span class="price-range">${item.approxRange || item.tierLabel}</span>
+            <span class="price-note">Live price on Amazon</span>
+          </div>
           <div class="card-actions">
             <a class="btn btn-amazon btn-sm" href="${item.affiliateUrl}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${item.id}">Check Price on Amazon</a>
             <a class="btn btn-outline btn-sm" href="${root}gear/${item.slug}/index.html">Read Review</a>

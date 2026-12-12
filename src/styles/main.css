@@ -200,11 +200,88 @@ h3 { font-size: 1.15rem; margin-bottom: 8px; }
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 20px;
+  padding: 18px;
   box-shadow: var(--shadow);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 11px;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
+.card-photo, .kit-photo {
+  position: relative;
+  border-radius: 11px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #F3F2EE;
+  aspect-ratio: 16 / 10;
+}
+.card-photo img, .kit-photo img, .hero-photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+.card:hover .card-photo img, .card:hover .kit-photo img {
+  transform: scale(1.03);
+}
+.photo-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(15, 23, 42, 0.84);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  backdrop-filter: blur(4px);
+}
+.hero-photo-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.hero-photo-wrap {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #F3F2EE;
+}
+.hero-photo-caption {
+  padding: 16px 20px;
+  display: grid;
+  gap: 8px;
+  border-top: 1px solid var(--border);
+}
+.price-box {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  background: #F8FAFC;
+  border: 1px solid var(--border);
+}
+.price-range {
+  font-weight: 800;
+  color: var(--ink);
+  font-size: 0.96rem;
+}
+.price-note {
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+.rating-pill {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--amber);
 }
 .card-art {
   background: #F8FAFC;
@@ -213,6 +290,10 @@ h3 { font-size: 1.15rem; margin-bottom: 8px; }
   padding: 12px;
   display: grid;
   place-items: center;
+}
+.card-art-saas {
+  background: linear-gradient(135deg, #EEF2FF, #F8FAFC);
+  border: 1px solid #C7D2FE;
 }
 .dp-art { width: 150px; height: 112px; }
 

@@ -20,21 +20,29 @@ function writeOut(relPath, content) {
 
 function productCard(p, depth, config) {
   const root = prefixForDepth(depth);
+  const photoHtml = p.image
+    ? `<a href="${root}gear/${escapeHtml(p.slug)}/index.html" class="card-photo">
+        <img src="${root}assets/images/${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" loading="lazy">
+        <span class="photo-badge">${escapeHtml(p.badge)}</span>
+      </a>`
+    : `<div class="card-art">${renderIllustration(p.illustrationType, "#0F766E")}</div>`;
+
   return `
   <article class="card" data-item-card data-cat="${escapeHtml(p.category)}" data-tier="${escapeHtml(p.priceTier)}" data-search="${escapeHtml(`${p.name} ${p.bestFor} ${p.categoryLabel} ${(p.keywords || []).join(" ")}`)}">
-    <div class="card-art">${renderIllustration(p.illustrationType, "#0F766E")}</div>
+    ${photoHtml}
     <div class="badge-row">
       <span class="badge badge-amber">${escapeHtml(p.tierLabel)} (${escapeHtml(p.priceTier)})</span>
-      <span class="badge">${escapeHtml(p.badge)}</span>
+      <span class="rating-pill">&#9733; ${escapeHtml(p.rating)}/5</span>
+      <span class="badge">${escapeHtml(p.categoryLabel)}</span>
     </div>
     <h3><a href="${root}gear/${escapeHtml(p.slug)}/index.html" style="color:var(--ink);">${escapeHtml(p.name)}</a></h3>
-    <p style="margin:0;color:var(--muted);font-size:0.92rem;">${escapeHtml(p.bestFor)}</p>
-    <div class="meta-line">
-      <span>Rating: <strong>${escapeHtml(p.rating)}/5</strong></span>
-      <span>${escapeHtml(p.categoryLabel)}</span>
+    <p style="margin:0;color:var(--muted);font-size:0.9rem;">${escapeHtml(p.bestFor)}</p>
+    <div class="price-box">
+      <span class="price-range">${escapeHtml(p.approxRange || p.tierLabel)}</span>
+      <span class="price-note">Live price varies on Amazon</span>
     </div>
     <div class="card-actions">
-      <a class="btn btn-amazon btn-sm" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}">Check on Amazon</a>
+      <a class="btn btn-amazon btn-sm" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}">Check Price on Amazon</a>
       <a class="btn btn-outline btn-sm" href="${root}gear/${escapeHtml(p.slug)}/index.html">Details</a>
     </div>
   </article>`;
@@ -44,15 +52,15 @@ function softwareCard(s, depth, config) {
   const root = prefixForDepth(depth);
   return `
   <article class="card" data-item-card data-cat="${escapeHtml(s.category)}" data-search="${escapeHtml(`${s.name} ${s.tagline} ${s.bestFor} ${s.categoryLabel} ${(s.keywords || []).join(" ")}`)}">
-    <div class="card-art">${renderIllustration(s.illustrationType, "#4338CA")}</div>
+    <div class="card-art card-art-saas">${renderIllustration(s.illustrationType, "#4338CA")}</div>
     <div class="badge-row">
       <span class="badge badge-indigo">${escapeHtml(s.categoryLabel)}</span>
       <span class="badge">${escapeHtml(s.badge)}</span>
     </div>
     <h3><a href="${root}software/${escapeHtml(s.slug)}/index.html" style="color:var(--ink);">${escapeHtml(s.name)}</a></h3>
-    <p style="margin:0;color:var(--muted);font-size:0.92rem;">${escapeHtml(s.tagline)}</p>
-    <div class="meta-line">
-      <span>${escapeHtml(s.pricingModel)}</span>
+    <p style="margin:0;color:var(--muted);font-size:0.9rem;">${escapeHtml(s.tagline)}</p>
+    <div class="price-box">
+      <span class="price-range" style="font-size:0.86rem;">${escapeHtml(s.priceHint || s.pricingModel)}</span>
     </div>
     <div class="card-actions">
       <a class="btn btn-saas btn-sm" href="${escapeHtml(saasUrl(s, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="saas" data-track-id="${escapeHtml(s.id)}">${escapeHtml(s.ctaText)}</a>
@@ -94,10 +102,16 @@ export function buildSite() {
   const guides = readJson("data/guides.json");
 
   fs.rmSync(DIST, { recursive: true, force: true });
-  fs.mkdirSync(path.join(DIST, "assets"), { recursive: true });
+  fs.mkdirSync(path.join(DIST, "assets", "images"), { recursive: true });
 
   fs.copyFileSync(path.join(ROOT, "src/styles/main.css"), path.join(DIST, "assets/main.css"));
   fs.copyFileSync(path.join(ROOT, "src/scripts/app.js"), path.join(DIST, "assets/app.js"));
+  const imgSrcDir = path.join(ROOT, "src/images");
+  if (fs.existsSync(imgSrcDir)) {
+    for (const imgFile of fs.readdirSync(imgSrcDir)) {
+      fs.copyFileSync(path.join(imgSrcDir, imgFile), path.join(DIST, "assets/images", imgFile));
+    }
+  }
   writeOut(".nojekyll", "");
 
   const productById = Object.fromEntries(products.map((p) => [p.id, p]));
@@ -115,6 +129,8 @@ export function buildSite() {
       categoryLabel: p.categoryLabel,
       priceTier: p.priceTier,
       tierLabel: p.tierLabel,
+      approxRange: p.approxRange || p.tierLabel,
+      image: p.image || "",
       bestFor: p.bestFor,
       keywords: p.keywords,
       affiliateUrl: amazonUrl(p, config)
@@ -172,22 +188,16 @@ export function buildSite() {
               <a class="btn btn-outline" href="./gear/index.html">Browse 12 Hardware Picks</a>
             </div>
           </div>
-          <div class="hero-panel">
-            <span class="badge badge-teal">Why Hybrid Setups Win</span>
-            <h3 style="margin-top:8px;">Hardware + Software Blueprint</h3>
-            <div class="stat-list">
-              <div class="stat-item">
-                <span class="stat-num">01</span>
-                <div><strong>Ergonomic Physical Foundation</strong><div style="font-size:0.86rem;color:var(--muted);">Zero-glare light bars, dynamic mics, and clean monitor arms.</div></div>
+          <div class="hero-photo-card">
+            <div class="hero-photo-wrap">
+              <img src="./assets/images/hero-desk.webp" alt="DeskPilot minimalist remote desk setup with monitor light bar and dynamic microphone" fetchpriority="high">
+            </div>
+            <div class="hero-photo-caption">
+              <div class="badge-row">
+                <span class="badge badge-teal">12 Studio-Reviewed Gear Picks</span>
+                <span class="badge badge-indigo">8 AI &amp; SaaS Tools</span>
               </div>
-              <div class="stat-item">
-                <span class="stat-num">02</span>
-                <div><strong>AI &amp; Automation Multipliers</strong><div style="font-size:0.86rem;color:var(--muted);">Voiceovers, transcript video editing, newsletters, and no-code bots.</div></div>
-              </div>
-              <div class="stat-item">
-                <span class="stat-num">03</span>
-                <div><strong>24/7 Smart Setup Advisor</strong><div style="font-size:0.86rem;color:var(--muted);">Click "Ask DeskPilot AI" anytime for instant gear &amp; budget matches.</div></div>
-              </div>
+              <div style="font-size:0.9rem;color:var(--muted);">Every setup pairs physical Amazon ergonomics with modern AI workflows—plus our <strong>24/7 Smart Advisor</strong> below.</div>
             </div>
           </div>
         </div>
@@ -205,6 +215,7 @@ export function buildSite() {
           <div class="grid-2">
             ${kits.map((k) => `
               <article class="card">
+                ${k.image ? `<a href="./kits/${escapeHtml(k.slug)}/index.html" class="kit-photo"><img src="./assets/images/${escapeHtml(k.image)}" alt="${escapeHtml(k.title)}" loading="lazy"><span class="photo-badge">${escapeHtml(k.heroTag)}</span></a>` : ""}
                 <div class="badge-row">
                   <span class="badge badge-teal">${escapeHtml(k.heroTag)}</span>
                   <span class="badge">${escapeHtml(k.budgetLabel)}</span>
@@ -362,14 +373,18 @@ export function buildSite() {
                 <h1>${escapeHtml(p.name)}</h1>
                 <p class="lead">${escapeHtml(p.summary)}</p>
                 <p><strong>Best for:</strong> ${escapeHtml(p.bestFor)}</p>
+                <div class="price-box" style="max-width:440px;margin-bottom:14px;">
+                  <span class="price-range">${escapeHtml(p.approxRange || p.tierLabel)}</span>
+                  <span class="price-note">&#9733; ${escapeHtml(p.rating)}/5 · Live price varies on Amazon</span>
+                </div>
                 <div class="btn-row">
                   <a class="btn btn-amazon" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}">Check Current Price on Amazon &rarr;</a>
                   <a class="btn btn-outline" href="../../finder/index.html">Match With My Setup</a>
                 </div>
                 <p style="font-size:0.8rem;color:var(--muted);margin-top:10px;">As an Amazon Associate, ${escapeHtml(config.brand)} earns from qualifying purchases. Click through to view live Amazon pricing and Prime availability.</p>
               </div>
-              <div class="card-art" style="min-height:220px;">
-                ${renderIllustration(p.illustrationType, "#0F766E")}
+              <div class="card-photo" style="border-radius:16px;">
+                ${p.image ? `<img src="../../assets/images/${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" fetchpriority="high">` : renderIllustration(p.illustrationType, "#0F766E")}
               </div>
             </div>
 
@@ -541,6 +556,7 @@ export function buildSite() {
           <div class="grid-2">
             ${kits.map((k) => `
               <article class="card">
+                ${k.image ? `<a href="./${escapeHtml(k.slug)}/index.html" class="kit-photo"><img src="../assets/images/${escapeHtml(k.image)}" alt="${escapeHtml(k.title)}" loading="lazy"><span class="photo-badge">${escapeHtml(k.heroTag)}</span></a>` : ""}
                 <div class="badge-row">
                   <span class="badge badge-teal">${escapeHtml(k.heroTag)}</span>
                   <span class="badge">${escapeHtml(k.budgetLabel)}</span>
@@ -583,6 +599,7 @@ export function buildSite() {
             </div>
             <h1>${escapeHtml(k.title)}</h1>
             <p class="lead">${escapeHtml(k.whyItWorks)}</p>
+            ${k.image ? `<div class="kit-photo" style="max-width:860px;margin:20px 0 28px;"><img src="../../assets/images/${escapeHtml(k.image)}" alt="${escapeHtml(k.title)}" fetchpriority="high"></div>` : ""}
 
             <h2 style="margin-top:28px;">Part 1: Physical Hardware (Amazon)</h2>
             <div class="grid-2" style="margin-bottom:32px;">
@@ -693,7 +710,7 @@ export function buildSite() {
                     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;background:#fff;border-radius:10px;border:1px solid var(--border);">
                       <div>
                         <span class="badge ${isProd ? "badge-amber" : "badge-indigo"}">${escapeHtml(qp.label)}</span>
-                        <div style="margin-top:4px;"><strong><a href="${detailHref}" style="color:var(--ink);">${escapeHtml(obj.name)}</a></strong> — <span style="font-size:0.88rem;color:var(--muted);">${escapeHtml(qp.reason)}</span></div>
+                        <div style="margin-top:4px;"><strong><a href="${detailHref}" style="color:var(--ink);">${escapeHtml(obj.name)}</a></strong>${isProd && obj.approxRange ? ` <span class="badge">${escapeHtml(obj.approxRange)}</span>` : ""} — <span style="font-size:0.88rem;color:var(--muted);">${escapeHtml(qp.reason)}</span></div>
                       </div>
                       <a class="btn ${isProd ? "btn-amazon" : "btn-saas"} btn-sm" href="${escapeHtml(url)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="${isProd ? "amazon" : "saas"}" data-track-id="${escapeHtml(obj.id)}">${isProd ? "View on Amazon" : "Visit Tool"}</a>
                     </div>
