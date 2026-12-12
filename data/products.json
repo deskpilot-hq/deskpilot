@@ -678,5 +678,39 @@
     "illustrationType": "mouse",
     "keywords": ["massage gun", "theragun", "sports", "fitness", "recovery", "gym", "shoulder pain", "muscle"],
     "pairedSoftwareIds": ["notion", "nordvpn"]
+  },
+  {
+    "id": "ugreen-nexode-100w-gan",
+    "slug": "ugreen-nexode-100w-gan",
+    "image": "prod-ugreen-nexode-100w-gan.webp",
+    "approxRange": "Approx. $45 – $65",
+    "name": "UGREEN Nexode 100W 4-Port GaN USB-C Wall Charger",
+    "category": "electronics",
+    "categoryLabel": "Electronics",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.8",
+    "badge": "Travel & Desk Staple",
+    "bestFor": "Replacing 4 bulky charger bricks with one pocket-sized 100W laptop & phone cube",
+    "searchQuery": "UGREEN Nexode 100W 4-Port GaN USB-C Charger",
+    "summary": "Compact GaN II wall charger with 3 USB-C ports and 1 USB-A port delivering up to 100W single-port PD output—fast-charging a MacBook Pro, tablet, phone, and earbuds from one outlet.",
+    "pros": [
+      "100W USB-C1/C2 output fast-charges laptops cleanly while powering 3 extra devices",
+      "GaN II architecture stays dramatically smaller and cooler than stock OEM bricks",
+      "Foldable prongs pack flat in any laptop sleeve or carry-on pouch"
+    ],
+    "cons": [
+      "Dynamic power sharing drops C1 output slightly when all 4 ports draw at once",
+      "100W USB-C cable sold separately if you don't own a 5A E-marker cord"
+    ],
+    "specs": {
+      "Total Output": "100W Max (GaN II)",
+      "Ports": "3x USB-C + 1x USB-A",
+      "Fast Charge": "PD 3.0, PPS, QC 4.0+",
+      "Weight": "Approx. 215–245 g with foldable prongs"
+    },
+    "illustrationType": "dock",
+    "keywords": ["charger", "ugreen", "gan", "100w", "usb-c", "electronics", "travel", "laptop", "backpack"],
+    "pairedSoftwareIds": ["nordvpn", "notion"]
   }
 ]

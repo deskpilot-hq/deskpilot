@@ -159,6 +159,15 @@ PINS = [
         "SEE FITNESS PICKS ->",
         "#0F766E",
     ),
+    (
+        "pin-15.jpg",
+        "prod-ugreen-nexode-100w-gan.webp",
+        "DAILY TECH PICK",
+        "One 100W GaN Charger Replaces 4 Heavy Power Bricks",
+        "3 USB-C + 1 USB-A fast-charging cube for laptops & travel",
+        "CHECK LIVE PRICE ->",
+        "#4338CA",
+    ),
 ]
 
 W, H = 1000, 1500

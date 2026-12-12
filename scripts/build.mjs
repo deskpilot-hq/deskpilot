@@ -1089,6 +1089,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "30-Second Desk & AI Setup Finder (Free Custom Blueprint)",
       link: `${cleanBase}/finder/`,
       desc: "Answer 4 quick questions to get a custom desk hardware and AI software blueprint matched to your budget."
+    },
+    {
+      img: "pin-15.jpg",
+      title: "UGREEN Nexode 100W GaN Charger: Replace 4 Heavy Bricks",
+      link: `${cleanBase}/gear/ugreen-nexode-100w-gan/`,
+      desc: "Compact 4-port 100W GaN II USB-C wall charger built for laptops, tablets, and travel bags."
     }
   ];
 
