@@ -18,6 +18,6 @@
 
 ## Day 2 / Apparel Rotation (2026-12-12)
 - **New Product Added:** Carhartt Rain Defender Loose Fit Heavyweight Sweatshirt (`apparel`)
-- **Product Page URL (commit `7c87688`, pending `git push origin main`):** https://deskpilot-hq.github.io/deskpilot/gear/carhartt-rain-defender-hoodie/
+- **Live Product Page:** https://deskpilot-hq.github.io/deskpilot/gear/carhartt-rain-defender-hoodie/
 - **Pinterest Auto-Publish Pin:** `pin-16.jpg` added to `pinterest-feed.xml` (55 total HTML pages verified)
-- **YouTube Short #2:** Built at `youtube/shorts/short-02/out/short-02.mp4` with `out/metadata.json` (ready to publish; unsandboxed `publish.py` execution was denied permission)
+- **YouTube Short #2 Published Live:** https://youtu.be/3BJ6VXBGDsc (with bold captions + pinned-ready product link comment)
