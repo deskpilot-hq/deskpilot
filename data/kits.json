@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "minimalist-remote-desk",
+    "title": "The Minimalist Remote Desk Kit",
+    "subtitle": "Clean aesthetics, zero eye strain, and distraction-free focus on a smart budget",
+    "audience": "Remote Employees, Writers & Students",
+    "budgetLabel": "Starter / Mid-Range",
+    "heroTag": "Most Popular Blueprint",
+    "whyItWorks": "Instead of buying flashy RGB clutter, this blueprint solves the three biggest daily desk bottlenecks: neck posture, harsh overhead glare, and tangled charging cords—then pairs your physical space with a zero-friction Notion + Writesonic productivity engine.",
+    "productIds": [
+      "quntis-monitor-light-bar",
+      "huanuo-dual-monitor-arm",
+      "keychron-k2-pro",
+      "orbitkey-desk-mat"
+    ],
+    "softwareIds": [
+      "notion",
+      "writesonic"
+    ],
+    "setupSteps": [
+      "Clamp the HUANUO arm to lift your screens to eye level and pull monitor cords through the hidden channels.",
+      "Mount the Quntis light bar on top of your primary display so your keyboard is evenly lit with zero screen glare.",
+      "Lay down the Orbitkey Desk Mat and snap your daily USB-C charging cable into the magnetic anchor.",
+      "Connect your Keychron K2 Pro over Bluetooth and load a clean Notion weekly dashboard to start every workday in 10 seconds."
+    ],
+    "pinterestHook": "5-Piece Minimalist Desk Upgrade That Eliminates Eye Strain & Clutter"
+  },
+  {
+    "slug": "creator-audio-video-studio",
+    "title": "The Faceless YouTube & Podcast Creator Kit",
+    "subtitle": "Broadcast-clean voiceovers, soft flattering lighting, and 3x faster editing",
+    "audience": "YouTubers, Shorts Creators & Podcasters",
+    "budgetLabel": "Creator Sweet Spot",
+    "heroTag": "High-ROI Creator Stack",
+    "whyItWorks": "Viewers forgive basic cameras, but they click off bad audio in 3 seconds. This kit starts with a room-rejecting dynamic mic (FIFINE K688) and diffused key lighting, then automates narration and 9:16 caption editing through ElevenLabs + Descript.",
+    "productIds": [
+      "fifine-k688-mic",
+      "elgato-key-light-air",
+      "logitech-mx-master-3s",
+      "benq-screenbar-halo"
+    ],
+    "softwareIds": [
+      "elevenlabs",
+      "descript",
+      "beehiiv"
+    ],
+    "setupSteps": [
+      "Position the FIFINE K688 3 inches off-axis from your mouth to keep breath plosives out and room echo invisible.",
+      "Place the Elgato Key Light Air behind your monitor angled 45 degrees down at warm 4200K for natural on-camera skin tones.",
+      "Use the Logitech MX Master 3S thumb wheel to scrub transcripts in Descript and export vertical Shorts with burned-in captions.",
+      "Turn high-performing script drafts into multilingual Shorts with ElevenLabs and capture viewers into a weekly beehiiv newsletter."
+    ],
+    "pinterestHook": "Turn Any Corner Into a Studio: Gear + AI Stack for Solo Creators"
+  },
+  {
+    "slug": "ai-builder-workstation",
+    "title": "The Solo AI Builder & Developer Stack",
+    "subtitle": "All-day ergonomic stamina paired with automated workflows and 24/7 AI support",
+    "audience": "Indie Hackers, Developers & Solo Founders",
+    "budgetLabel": "Pro Workstation",
+    "heroTag": "Built for Scale",
+    "whyItWorks": "Long build sprints demand a wobble-free standing desk, tactile programmable keys, and zero-glare night lighting—combined with Make.com automation and CustomGPT agents so repetitive admin and visitor support run while you ship.",
+    "productIds": [
+      "flexispot-e7-standing-desk",
+      "shure-mv7-plus",
+      "keychron-k2-pro",
+      "benq-screenbar-halo"
+    ],
+    "softwareIds": [
+      "make",
+      "customgpt",
+      "notion"
+    ],
+    "setupSteps": [
+      "Save sitting and standing presets on the FlexiSpot E7 keypad and route power strips cleanly into an under-desk tray.",
+      "Program QMK/VIA layer shortcuts on the Keychron K2 Pro for terminal commands and frequent prompt templates.",
+      "Connect form submissions and content updates inside Make.com to keep your Notion roadmap synced automatically.",
+      "Embed a CustomGPT support assistant on your landing pages so customer questions convert into leads round the clock."
+    ],
+    "pinterestHook": "Inside the Solo AI Founder Desk: Hardware + No-Code Automation Stack"
+  },
+  {
+    "slug": "digital-nomad-pack",
+    "title": "The Digital Nomad Portable Office Pack",
+    "subtitle": "Fits inside any carry-on while protecting posture, ports, and public Wi-Fi security",
+    "audience": "Traveling Freelancers & Remote Consultants",
+    "budgetLabel": "Ultra-Compact Budget",
+    "heroTag": "Carry-On Ready",
+    "whyItWorks": "Hunching over a laptop in cafes wrecks your neck and exposes client logins on open networks. Under 1.5 lbs of portable gear plus encrypted VPN and cloud workspace tools turns any hotel desk into a comfortable, secure office.",
+    "productIds": [
+      "nexstand-k2-laptop-stand",
+      "anker-555-usbc-hub",
+      "logitech-mx-master-3s"
+    ],
+    "softwareIds": [
+      "nordvpn",
+      "notion",
+      "beehiiv"
+    ],
+    "setupSteps": [
+      "Pop open the Nexstand K2 so your laptop screen sits at eye level on any cafe or hotel table.",
+      "Plug in the Anker 555 hub for instant HDMI display output, SD card transfers, and 85W pass-through charging.",
+      "Enable NordVPN auto-connect on untrusted Wi-Fi before logging into client dashboards or payment portals.",
+      "Keep all client deliverables in Notion and send your weekly newsletter updates via beehiiv from anywhere."
+    ],
+    "pinterestHook": "Work From Anywhere Without Wrecking Your Neck (3-Gadget Travel Office)"
+  }
+]

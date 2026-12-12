@@ -1,0 +1,33 @@
+import assert from "node:assert/strict";
+import { createStaticServer } from "./serve.mjs";
+
+const server = createStaticServer();
+
+await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
+const { port } = server.address();
+const base = `http://127.0.0.1:${port}`;
+
+const routes = [
+  { path: "/", mustContain: "DeskPilot" },
+  { path: "/gear/", mustContain: "Curated Desk Gear" },
+  { path: "/software/", mustContain: "AI &amp; SaaS Productivity Stack" },
+  { path: "/kits/minimalist-remote-desk/", mustContain: "Minimalist Remote Desk Kit" },
+  { path: "/guides/minimalist-remote-desk-setup-guide/", mustContain: "Frequently Asked Questions" },
+  { path: "/finder/", mustContain: "30-Second Desk" },
+  { path: "/links/", mustContain: "Resource Hub" },
+  { path: "/sitemap.xml", mustContain: "<urlset" }
+];
+
+try {
+  for (const r of routes) {
+    const res = await fetch(`${base}${r.path}`);
+    assert.equal(res.status, 200, `Expected 200 for ${r.path}, got ${res.status}`);
+    const body = await res.text();
+    assert.ok(body.includes(r.mustContain), `Expected "${r.mustContain}" in ${r.path}`);
+    console.log(`SMOKE PASS: ${r.path} -> HTTP 200`);
+  }
+} finally {
+  await new Promise((resolve) => server.close(resolve));
+}
+
+console.log(`All ${routes.length} HTTP smoke tests passed.`);

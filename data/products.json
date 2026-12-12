@@ -1,0 +1,386 @@
+[
+  {
+    "id": "benq-screenbar-halo",
+    "slug": "benq-screenbar-halo",
+    "name": "BenQ ScreenBar Halo LED Monitor Light",
+    "category": "lighting-audio",
+    "categoryLabel": "Lighting & Audio",
+    "priceTier": "$$$",
+    "tierLabel": "Pro Tier",
+    "rating": "4.8",
+    "badge": "Editor's Choice",
+    "bestFor": "Late-night editors, designers, and dual-monitor glare elimination",
+    "searchQuery": "BenQ ScreenBar Halo LED Monitor Light",
+    "summary": "Asymmetric optical desk lighting paired with a wireless rotary puck and rear ambient bias light that cuts eye strain without putting a single reflection on your display.",
+    "pros": [
+      "Zero screen glare thanks to asymmetric front-beam optics",
+      "Wireless stepless dimming and color temperature puck frees desk space",
+      "Built-in rear bias light balances contrast in dark rooms"
+    ],
+    "cons": [
+      "Premium price tier compared to entry-level bars",
+      "Wireless puck requires 3 AAA batteries"
+    ],
+    "specs": {
+      "Color Temp": "2700K – 6500K stepless",
+      "Mounting": "Counterweight clamp (fits flat & curved displays)",
+      "Power": "USB-A 5V / 1.3A",
+      "Control": "Wireless aluminum rotary controller"
+    },
+    "illustrationType": "lightbar",
+    "keywords": ["monitor light", "eye strain", "glare", "lighting", "benq", "halo", "night", "desk lamp", "pro"],
+    "pairedSoftwareIds": ["notion", "descript"]
+  },
+  {
+    "id": "quntis-monitor-light-bar",
+    "slug": "quntis-monitor-light-bar",
+    "name": "Quntis Computer Monitor Lamp Pro",
+    "category": "lighting-audio",
+    "categoryLabel": "Lighting & Audio",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.6",
+    "badge": "Best Value",
+    "bestFor": "Budget-conscious remote workers wanting clean overhead task lighting",
+    "searchQuery": "Quntis Computer Monitor Lamp Pro LED Light Bar",
+    "summary": "Delivers genuine asymmetric front-desk illumination, auto-dimming ambient sensor, and a solid weighted clip at a fraction of flagship monitor bar pricing.",
+    "pros": [
+      "Auto-dimming sensor adjusts brightness to room light",
+      "High CRI (>95) keeps notebook paper and skin tones natural on camera",
+      "Easy USB-powered setup with compact touch or remote controls"
+    ],
+    "cons": [
+      "No rear bias backlight included",
+      "Plastic housing feels lighter than flagship aluminum bars"
+    ],
+    "specs": {
+      "Color Temp": "3000K – 6500K",
+      "CRI": "95+ Ra",
+      "Power": "USB-C / USB-A 5V",
+      "Compatibility": "Flat & slight-curve monitors"
+    },
+    "illustrationType": "lightbar",
+    "keywords": ["budget", "monitor light", "quntis", "lamp", "eye strain", "cheap", "starter"],
+    "pairedSoftwareIds": ["notion", "writesonic"]
+  },
+  {
+    "id": "logitech-mx-master-3s",
+    "slug": "logitech-mx-master-3s",
+    "name": "Logitech MX Master 3S Wireless Mouse",
+    "category": "peripherals",
+    "categoryLabel": "Peripherals",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.8",
+    "badge": "Productivity Standard",
+    "bestFor": "Spreadsheet power users, video timeline editors, and multi-device desks",
+    "searchQuery": "Logitech MX Master 3S Wireless Performance Mouse",
+    "summary": "Sculpted ergonomic grip with quiet tactile clicks, an electromagnetic MagSpeed scroll wheel, and a horizontal thumb wheel built for timeline scrubbing and wide sheets.",
+    "pros": [
+      "90% quieter clicks ideal for calls and shared workspaces",
+      "Horizontal thumb wheel speeds up Descript, Premiere, and Excel workflows",
+      "Pairs with up to 3 laptops/tablets and tracks on glass"
+    ],
+    "cons": [
+      "Right-handed shape only",
+      "Too large for compact minimalist travel sleeves"
+    ],
+    "specs": {
+      "Sensor": "8000 DPI Darkfield (works on glass)",
+      "Connectivity": "Bluetooth + Logi Bolt USB-A",
+      "Battery": "Up to 70 days via USB-C fast charge",
+      "Multi-Device": "3-host Easy-Switch"
+    },
+    "illustrationType": "mouse",
+    "keywords": ["mouse", "ergonomic", "wireless", "logitech", "mx master", "editing", "productivity"],
+    "pairedSoftwareIds": ["descript", "make"]
+  },
+  {
+    "id": "keychron-k2-pro",
+    "slug": "keychron-k2-pro",
+    "name": "Keychron K2 Pro QMK/VIA Mechanical Keyboard",
+    "category": "peripherals",
+    "categoryLabel": "Peripherals",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.7",
+    "badge": "Writer & Dev Pick",
+    "bestFor": "Writers, developers, and Mac/Windows hybrid setups",
+    "searchQuery": "Keychron K2 Pro QMK VIA Wireless Mechanical Keyboard",
+    "summary": "A compact 75% wireless mechanical keyboard with sound-absorbing foam, PBT keycaps, hot-swappable switches, and open QMK/VIA remapping for one-key workflow macros.",
+    "pros": [
+      "Includes native Mac and Windows keycaps out of the box",
+      "QMK/VIA support lets you map AI prompts and shortcuts to any key",
+      "Deep, muted acoustic profile that won't overwhelm Zoom mics"
+    ],
+    "cons": [
+      "Slightly tall front lip — pairs best with a wrist rest",
+      "Heavier chassis makes it a desk anchor rather than a travel board"
+    ],
+    "specs": {
+      "Layout": "75% compact (84 keys)",
+      "Connectivity": "Bluetooth 5.1 (3 devices) + USB-C wired",
+      "Customization": "Hot-swappable + QMK/VIA firmware",
+      "Keycaps": "Double-shot PBT"
+    },
+    "illustrationType": "keyboard",
+    "keywords": ["keyboard", "mechanical", "keychron", "typing", "coding", "writer", "mac", "windows"],
+    "pairedSoftwareIds": ["notion", "writesonic", "make"]
+  },
+  {
+    "id": "fifine-k688-mic",
+    "slug": "fifine-k688-mic",
+    "name": "FIFINE K688 USB/XLR Dynamic Microphone",
+    "category": "lighting-audio",
+    "categoryLabel": "Lighting & Audio",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.7",
+    "badge": "Best Budget Creator Mic",
+    "bestFor": "YouTube Shorts, faceless narration, podcasts, and untreated bedrooms",
+    "searchQuery": "FIFINE K688 USB XLR Dynamic Microphone",
+    "summary": "A dynamic cardioid microphone that rejects keyboard clatter and room echo right out of the box over USB-C, while giving you an XLR upgrade path for future audio interfaces.",
+    "pros": [
+      "Dynamic capsule ignores fans, street noise, and untreated room echo",
+      "Dual USB-C and XLR outputs grow with your studio",
+      "Built-in tap-to-mute button, gain knob, and headphone monitoring jack"
+    ],
+    "cons": [
+      "Best paired with a boom arm (desk stand not included in base kit)",
+      "Needs close-mic placement (2–4 inches) for fullest broadcast warmth"
+    ],
+    "specs": {
+      "Capsule": "Dynamic cardioid",
+      "Connections": "USB-C + 3-pin XLR",
+      "Monitoring": "3.5mm zero-latency headphone jack",
+      "Mount": "Includes shock mount & 5/8\"–3/8\" adapter"
+    },
+    "illustrationType": "mic",
+    "keywords": ["mic", "microphone", "fifine", "podcast", "youtube", "voiceover", "budget", "audio", "shorts"],
+    "pairedSoftwareIds": ["descript", "elevenlabs"]
+  },
+  {
+    "id": "shure-mv7-plus",
+    "slug": "shure-mv7-plus",
+    "name": "Shure MV7+ Podcast & Creator Microphone",
+    "category": "lighting-audio",
+    "categoryLabel": "Lighting & Audio",
+    "priceTier": "$$$",
+    "tierLabel": "Pro Tier",
+    "rating": "4.8",
+    "badge": "Studio Flagship",
+    "bestFor": "Full-time creators, course authors, and broadcast-grade remote calls",
+    "searchQuery": "Shure MV7+ Podcast Microphone USB-C XLR",
+    "summary": "Engineered on the DNA of the iconic SM7B, the MV7+ adds onboard real-time Denoiser DSP, digital pop-filtering, and auto-level mode over USB-C plus a clean XLR output.",
+    "pros": [
+      "Real-time onboard DSP cuts room HVAC noise before audio hits your editor",
+      "Voice isolation technology keeps speech crisp even near mechanical keyboards",
+      "Broadcast build quality with customizable LED touch mute bar"
+    ],
+    "cons": [
+      "Higher investment than entry-level USB dynamic mics",
+      "Best software controls require the free MOTIV Mix desktop app"
+    ],
+    "specs": {
+      "Capsule": "Dynamic unidirectional (cardioid)",
+      "Connections": "USB-C + XLR",
+      "DSP": "Auto Level, Real-Time Denoiser, Digital Popper Stopper",
+      "Monitoring": "3.5mm headphone jack with mix slider"
+    },
+    "illustrationType": "mic",
+    "keywords": ["mic", "microphone", "shure", "mv7", "podcast", "studio", "pro", "youtube", "creator"],
+    "pairedSoftwareIds": ["descript", "elevenlabs"]
+  },
+  {
+    "id": "huanuo-dual-monitor-arm",
+    "slug": "huanuo-dual-monitor-arm",
+    "name": "HUANUO Dual Monitor Gas Spring Arm",
+    "category": "ergonomics",
+    "categoryLabel": "Ergonomics",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.6",
+    "badge": "Desk Space Saver",
+    "bestFor": "Reclaiming surface area, fixing neck posture, and hiding display cables",
+    "searchQuery": "HUANUO Dual Monitor Stand Gas Spring Arm",
+    "summary": "Lifts two monitors up to 32 inches off the desk surface on smooth gas-spring arms with integrated cable channels, turning cramped desks into clean, neck-friendly workstations.",
+    "pros": [
+      "Frees up ~30% of usable desk depth by removing bulky factory stands",
+      "Integrated cable channels tuck HDMI and power cords neatly out of sight",
+      "Supports C-clamp and grommet mounting for most tabletop thicknesses"
+    ],
+    "cons": [
+      "Requires Allen key tension adjustment based on monitor weight",
+      "Avoid clamping directly onto hollow honeycomb paperboard desks without a reinforcement plate"
+    ],
+    "specs": {
+      "Capacity": "Up to 19.8 lbs per arm (17\"–32\" VESA 75/100)",
+      "Motion": "Tilt, 360° rotation, 180° swivel",
+      "Mount": "C-clamp or grommet",
+      "Routing": "Concealed under-arm cable trays"
+    },
+    "illustrationType": "arm",
+    "keywords": ["monitor arm", "ergonomics", "neck pain", "posture", "cable", "dual monitor", "desk space"],
+    "pairedSoftwareIds": ["notion", "make"]
+  },
+  {
+    "id": "flexispot-e7-standing-desk",
+    "slug": "flexispot-e7-standing-desk",
+    "name": "FlexiSpot E7 Dual-Motor Standing Desk Frame",
+    "category": "ergonomics",
+    "categoryLabel": "Ergonomics",
+    "priceTier": "$$$",
+    "tierLabel": "Pro Tier",
+    "rating": "4.8",
+    "badge": "Ergonomic Foundation",
+    "bestFor": "Full-day remote builders who alternate sitting and standing without wobble",
+    "searchQuery": "FlexiSpot E7 Standing Desk Dual Motor",
+    "summary": "A rock-solid dual-motor steel desk frame rated to 355 lbs with whisper-quiet transitions, anti-collision sensors, and 4 programmable height presets.",
+    "pros": [
+      "Minimal lateral wobble even at standing height with heavy dual monitors",
+      "4 memory presets plus built-in under-desk cable management tray options",
+      "Accommodates wide custom desktops up to 80 inches"
+    ],
+    "cons": [
+      "Heavy box assembly takes 45–60 minutes",
+      "Premium tier investment compared to single-motor frames"
+    ],
+    "specs": {
+      "Lift Capacity": "355 lbs (dual-motor)",
+      "Height Range": "22.8\" – 48.4\"",
+      "Noise Level": "< 50 dB",
+      "Keypad": "4 memory presets + USB charging port"
+    },
+    "illustrationType": "desk",
+    "keywords": ["standing desk", "flexispot", "back pain", "ergonomics", "pro", "workstation", "desk"],
+    "pairedSoftwareIds": ["notion", "nordvpn"]
+  },
+  {
+    "id": "anker-555-usbc-hub",
+    "slug": "anker-555-usbc-hub",
+    "name": "Anker 555 8-in-1 USB-C Hub (100W PD)",
+    "category": "desk-power",
+    "categoryLabel": "Desk & Power",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.7",
+    "badge": "Single-Cable Dock",
+    "bestFor": "One-cable MacBook/ultrabook docking and digital nomad travel bags",
+    "searchQuery": "Anker 555 USB-C Hub 8 in 1 100W",
+    "summary": "Replaces a tangle of dongles with one reliable hub offering 4K 60Hz HDMI, gigabit Ethernet, SD/microSD readers, 10Gbps USB ports, and up to 85W pass-through laptop charging.",
+    "pros": [
+      "Full 4K 60Hz external monitor output without laggy 30Hz stutter",
+      "SD + microSD slots make transferring camera/Shorts footage instant",
+      "Compact aluminum shell survives daily backpack travel"
+    ],
+    "cons": [
+      "Requires a separate 100W wall charger to deliver full 85W pass-through",
+      "Warms slightly under simultaneous Ethernet + 4K video + charging"
+    ],
+    "specs": {
+      "Video Out": "4K @ 60Hz HDMI",
+      "Power Delivery": "100W input / 85W laptop pass-through",
+      "Data Ports": "2x USB-A 10Gbps + 1x USB-C data",
+      "Extras": "Gigabit Ethernet + SD/microSD"
+    },
+    "illustrationType": "dock",
+    "keywords": ["usb-c", "hub", "dock", "anker", "cable", "laptop", "nomad", "travel", "hdmi"],
+    "pairedSoftwareIds": ["nordvpn", "beehiiv"]
+  },
+  {
+    "id": "elgato-key-light-air",
+    "slug": "elgato-key-light-air",
+    "name": "Elgato Key Light Air Wi-Fi LED Panel",
+    "category": "lighting-audio",
+    "categoryLabel": "Lighting & Audio",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.7",
+    "badge": "On-Camera Essential",
+    "bestFor": "YouTubers, remote presenters, and crisp webcam calls in dim rooms",
+    "searchQuery": "Elgato Key Light Air LED Panel",
+    "summary": "Edge-lit diffused LED key light controllable from your desktop or phone over Wi-Fi, giving flattering soft studio illumination with a compact tabletop footprint.",
+    "pros": [
+      "Multi-layer diffusion eliminates harsh ring-light reflections in glasses",
+      "Control brightness and warmth (2900K–7000K) from your screen",
+      "Telescopic pole tucks cleanly behind monitors"
+    ],
+    "cons": [
+      "Requires 2.4 GHz Wi-Fi for app control",
+      "Lighter weighted base shouldn't be bumped on crowded desks"
+    ],
+    "specs": {
+      "Brightness": "1400 Lumens",
+      "Color Range": "2900K – 7000K",
+      "Control": "Wi-Fi app (Mac/Windows/iOS/Android)",
+      "Mount": "Weighted desk stand with ball head"
+    },
+    "illustrationType": "light",
+    "keywords": ["key light", "elgato", "camera", "webcam", "youtube", "streaming", "video", "lighting"],
+    "pairedSoftwareIds": ["descript", "beehiiv"]
+  },
+  {
+    "id": "nexstand-k2-laptop-stand",
+    "slug": "nexstand-k2-laptop-stand",
+    "name": "Nexstand K2 Foldable Ergonomic Laptop Stand",
+    "category": "ergonomics",
+    "categoryLabel": "Ergonomics",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.6",
+    "badge": "Nomad Favorite",
+    "bestFor": "Digital nomads, coffee-shop builders, and instant eye-level ergonomics",
+    "searchQuery": "Nexstand K2 Laptop Stand Portable",
+    "summary": "Weighs just 8.2 ounces and folds down to umbrella-handle size while raising any 11\"–17\" laptop up to 12 inches off the table to save your neck on the road.",
+    "pros": [
+      "8 height adjustments keep webcam and screen at true eye level",
+      "Open-frame design boosts laptop airflow under heavy rendering",
+      "Slides into any backpack with its included nylon sleeve"
+    ],
+    "cons": [
+      "Requires an external keyboard and mouse when raised",
+      "Industrial nylon aesthetic rather than brushed aluminum"
+    ],
+    "specs": {
+      "Weight": "8.2 oz (232 g)",
+      "Heights": "8 adjustable levels (5.5\" to 12.6\")",
+      "Load": "Up to 20 lbs",
+      "Compatibility": "Fits laptops with front edge under 0.75\""
+    },
+    "illustrationType": "stand",
+    "keywords": ["laptop stand", "portable", "nomad", "travel", "ergonomics", "neck", "budget", "nexstand"],
+    "pairedSoftwareIds": ["nordvpn", "notion"]
+  },
+  {
+    "id": "orbitkey-desk-mat",
+    "slug": "orbitkey-desk-mat",
+    "name": "Orbitkey Desk Mat with Magnetic Cable Holder",
+    "category": "desk-power",
+    "categoryLabel": "Desk & Power",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.7",
+    "badge": "Minimalist Upgrade",
+    "bestFor": "Taming loose charging cords, hiding sticky notes, and framing your workspace",
+    "searchQuery": "Orbitkey Desk Mat Medium Vegan Leather",
+    "summary": "A double-layer vegan leather and felt mat featuring a hidden document compartment, a recessed pen toolbar, and a movable magnetic cable keeper that locks charging cords in place.",
+    "pros": [
+      "Hidden under-layer compartment keeps papers and receipts out of camera view",
+      "Magnetic cable anchor stops USB-C cords from falling behind the desk",
+      "Water-repellent smooth top cleans in seconds"
+    ],
+    "cons": [
+      "Mid-range price for a desk pad",
+      "Smooth top benefits from optical mouse sliders (felt underside is non-slip)"
+    ],
+    "specs": {
+      "Materials": "Vegan leather + recycled PET felt",
+      "Cable Tech": "Movable magnetic cable holder on toolbar",
+      "Storage": "Full-width hidden paper hideaway",
+      "Sizes": "Slim / Medium / Large"
+    },
+    "illustrationType": "mat",
+    "keywords": ["desk mat", "minimalist", "cable management", "aesthetic", "orbitkey", "clean desk"],
+    "pairedSoftwareIds": ["notion", "beehiiv"]
+  }
+]

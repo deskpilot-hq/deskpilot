@@ -1,0 +1,96 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, "..");
+const DIST = path.join(ROOT, "dist");
+
+const config = JSON.parse(fs.readFileSync(path.join(ROOT, "config/site.json"), "utf8"));
+const errors = [];
+
+function walkHtml(dir) {
+  let out = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out = out.concat(walkHtml(full));
+    else if (entry.name.endsWith(".html")) out.push(full);
+  }
+  return out;
+}
+
+// 1. Required files
+const requiredFiles = ["index.html", "sitemap.xml", "robots.txt", "assets/main.css", "assets/app.js", "disclosure/index.html"];
+for (const f of requiredFiles) {
+  if (!fs.existsSync(path.join(DIST, f))) {
+    errors.push(`Missing required build file: dist/${f}`);
+  }
+}
+
+const htmlFiles = walkHtml(DIST);
+if (htmlFiles.length < 37) {
+  errors.push(`Expected at least 37 HTML pages, found ${htmlFiles.length}`);
+}
+
+const requiredAmazonDisclosure = `As an Amazon Associate, ${config.brand} earns from qualifying purchases.`;
+const expectedTagParam = `tag=${encodeURIComponent(config.amazonTag)}`;
+
+for (const file of htmlFiles) {
+  const rel = path.relative(DIST, file).replaceAll("\\", "/");
+  const html = fs.readFileSync(file, "utf8");
+
+  // 2. Check Amazon Associates exact disclosure
+  if (!html.includes(requiredAmazonDisclosure)) {
+    errors.push(`${rel}: missing exact Amazon Associate disclosure string.`);
+  }
+
+  // 3. Check no _ownerNote leakage
+  if (html.includes("_ownerNote")) {
+    errors.push(`${rel}: leaked internal _ownerNote field.`);
+  }
+
+  // 4. Check no static exact retail prices on gear pages
+  if (rel.startsWith("gear/") && /\$\d+\.\d{2}/.test(html)) {
+    errors.push(`${rel}: contains forbidden exact dollar price format ($XX.XX) on Amazon gear page.`);
+  }
+
+  // 5. Validate JSON-LD blocks
+  const ldMatches = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
+  for (const m of ldMatches) {
+    try {
+      JSON.parse(m[1]);
+    } catch (e) {
+      errors.push(`${rel}: invalid JSON-LD block (${e.message}).`);
+    }
+  }
+
+  // 6. Validate internal relative href/src + Amazon tag param
+  const attrMatches = [...html.matchAll(/\b(?:href|src)="([^"]+)"/g)];
+  for (const m of attrMatches) {
+    const rawTarget = m[1];
+    if (rawTarget.startsWith("http://") || rawTarget.startsWith("https://")) {
+      if (rawTarget.includes(config.amazonDomain || "amazon.com") && !rawTarget.includes(expectedTagParam)) {
+        errors.push(`${rel}: Amazon link missing ${expectedTagParam} -> ${rawTarget}`);
+      }
+      continue;
+    }
+    if (rawTarget.startsWith("#") || rawTarget.startsWith("mailto:")) continue;
+    if (rawTarget.startsWith("/")) {
+      errors.push(`${rel}: root-relative URL "${rawTarget}" breaks GitHub Pages sub-path hosting; use depth-relative path.`);
+      continue;
+    }
+    const cleanRel = rawTarget.split("#")[0].split("?")[0];
+    const resolved = path.resolve(path.dirname(file), cleanRel);
+    if (!fs.existsSync(resolved)) {
+      errors.push(`${rel}: broken relative link "${rawTarget}" -> ${resolved}`);
+    }
+  }
+}
+
+if (errors.length > 0) {
+  console.error(`QA Verification FAILED with ${errors.length} error(s):`);
+  for (const err of errors) console.error(" - " + err);
+  process.exit(1);
+}
+
+console.log(`QA Verification PASSED: ${htmlFiles.length} HTML pages checked, 0 broken links, 0 compliance errors.`);

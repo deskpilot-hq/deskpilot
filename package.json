@@ -1,0 +1,18 @@
+{
+  "name": "deskpilot",
+  "version": "1.0.0",
+  "description": "DeskPilot — Zero-dependency hybrid affiliate platform for remote desk setups and AI creator workflows.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify-site.mjs",
+    "smoke": "node scripts/smoke-test.mjs",
+    "social": "node scripts/generate-social-pack.mjs",
+    "configure": "node scripts/update-affiliates.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

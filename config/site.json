@@ -1,0 +1,51 @@
+{
+  "brand": "DeskPilot",
+  "tagline": "Curated Ergonomic Desk Gear & AI Creator Workflows",
+  "description": "Independent desk setup blueprints, hands-on hardware breakdowns, and recurring AI software stacks built for remote professionals and solo creators.",
+  "baseUrl": "https://deskpilot-hq.github.io/deskpilot",
+  "amazonTag": "deskpilot-20",
+  "amazonDomain": "www.amazon.com",
+  "contactEmail": "hello@deskpilot.example",
+  "formEndpoint": "",
+  "newsletterUrl": "",
+  "analyticsDomain": "",
+  "social": {
+    "pinterest": "https://www.pinterest.com/",
+    "youtube": "https://www.youtube.com/",
+    "x": "https://x.com/"
+  },
+  "saasLinks": {
+    "elevenlabs": {
+      "url": "https://elevenlabs.io/?utm_source=deskpilot",
+      "placeholder": true
+    },
+    "descript": {
+      "url": "https://www.descript.com/?utm_source=deskpilot",
+      "placeholder": true
+    },
+    "notion": {
+      "url": "https://www.notion.so/?utm_source=deskpilot",
+      "placeholder": true
+    },
+    "beehiiv": {
+      "url": "https://www.beehiiv.com/?utm_source=deskpilot",
+      "placeholder": true
+    },
+    "writesonic": {
+      "url": "https://writesonic.com/?utm_source=deskpilot",
+      "placeholder": true
+    },
+    "nordvpn": {
+      "url": "https://nordvpn.com/?utm_source=deskpilot",
+      "placeholder": true
+    },
+    "make": {
+      "url": "https://www.make.com/?utm_source=deskpilot",
+      "placeholder": true
+    },
+    "customgpt": {
+      "url": "https://customgpt.ai/?utm_source=deskpilot",
+      "placeholder": true
+    }
+  }
+}
