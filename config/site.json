@@ -44,8 +44,8 @@
       "placeholder": true
     },
     "customgpt": {
-      "url": "https://customgpt.ai/?utm_source=deskpilot",
-      "placeholder": true
+      "url": "https://customgpt.ai/?fpr=also-2d2312",
+      "placeholder": false
     }
   }
 }
