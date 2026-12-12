@@ -163,14 +163,15 @@ export function renderLayout({
     </div>
     <div class="dp-advisor-body" id="dp-advisor-messages">
       <div class="dp-msg bot">
-        Hi! Tell me what you're upgrading—like a <strong>budget creator mic</strong>, <strong>glare-free monitor light</strong>, <strong>AI tools for YouTube Shorts</strong>, or a <strong>full remote desk setup</strong>—and I'll recommend the best match right away.
+        Hi! Tell me what you're looking for—like <strong>noise-canceling headphones</strong>, a <strong>waterproof jacket</strong>, a <strong>cordless drill</strong>, <strong>home gym dumbbells</strong>, or <strong>AI creator tools</strong>—and I'll match you right away.
       </div>
     </div>
     <div class="dp-chip-row">
-      <button type="button" class="dp-chip" data-ask="best budget creator mic">Budget mic</button>
-      <button type="button" class="dp-chip" data-ask="ai tools for youtube shorts">YouTube AI stack</button>
-      <button type="button" class="dp-chip" data-ask="monitor light bar glare">Monitor light</button>
-      <button type="button" class="dp-chip" data-ask="portable digital nomad setup">Nomad kit</button>
+      <button type="button" class="dp-chip" data-ask="best headphones">Headphones</button>
+      <button type="button" class="dp-chip" data-ask="waterproof jacket">Apparel</button>
+      <button type="button" class="dp-chip" data-ask="cordless drill">Tools</button>
+      <button type="button" class="dp-chip" data-ask="home gym dumbbells">Sports</button>
+      <button type="button" class="dp-chip" data-ask="ai tools for youtube shorts">AI stack</button>
     </div>
     <form class="dp-advisor-form" id="dp-advisor-form">
       <input type="text" id="dp-advisor-input" placeholder="Ask about gear, budget, or AI tools..." autocomplete="off">

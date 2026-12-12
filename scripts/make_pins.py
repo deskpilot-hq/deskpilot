@@ -123,6 +123,42 @@ PINS = [
         "TAKE THE 30-SEC QUIZ ->",
         "#0F766E",
     ),
+    (
+        "pin-11.jpg",
+        "prod-sony-wh1000xm5.webp",
+        "ELECTRONICS 2026",
+        "Best Everyday Electronics & Travel Tech Worth Buying",
+        "ANC headphones, 200W laptop power banks & single-cable hubs",
+        "SEE TOP ELECTRONICS ->",
+        "#4338CA",
+    ),
+    (
+        "pin-12.jpg",
+        "prod-columbia-watertight-jacket.webp",
+        "APPAREL STAPLES",
+        "Best Durable Everyday Apparel & All-Weather Jackets",
+        "Packable seam-sealed rain shells & 6.75 oz heavyweight tees",
+        "EXPLORE APPAREL ->",
+        "#0F766E",
+    ),
+    (
+        "pin-13.jpg",
+        "prod-dewalt-20v-cordless-drill.webp",
+        "TOOLS & REPAIR",
+        "Essential Home & Tech Repair Tools Every Builder Needs",
+        "20V MAX cordless drill driver & 64-bit iFixit toolkit",
+        "VIEW TOOL PICKS ->",
+        "#B45309",
+    ),
+    (
+        "pin-14.jpg",
+        "prod-bowflex-selecttech-552.webp",
+        "SPORTS & FITNESS",
+        "Best Compact Home Gym & Muscle Recovery Gear (2026)",
+        "5–52.5 lb adjustable dumbbells & Theragun deep recovery",
+        "SEE FITNESS PICKS ->",
+        "#0F766E",
+    ),
 ]
 
 W, H = 1000, 1500

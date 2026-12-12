@@ -47,6 +47,12 @@
     const tierEl = document.getElementById(tierId);
     const countEl = document.getElementById("dp-filter-count");
 
+    const params = new URLSearchParams(window.location.search);
+    const urlCat = params.get("cat");
+    if (urlCat && catEl && Array.from(catEl.options).some((o) => o.value === urlCat)) {
+      catEl.value = urlCat;
+    }
+
     function applyFilter() {
       const q = (searchEl?.value || "").trim().toLowerCase();
       const cat = catEl?.value || "all";

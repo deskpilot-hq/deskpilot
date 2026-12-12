@@ -406,5 +406,277 @@
     "illustrationType": "mat",
     "keywords": ["desk mat", "minimalist", "cable management", "aesthetic", "orbitkey", "clean desk"],
     "pairedSoftwareIds": ["notion", "beehiiv"]
+  },
+  {
+    "id": "sony-wh1000xm5",
+    "slug": "sony-wh1000xm5",
+    "image": "prod-sony-wh1000xm5.webp",
+    "approxRange": "Approx. $320 – $395",
+    "name": "Sony WH-1000XM5 Wireless Noise-Canceling Headphones",
+    "category": "electronics",
+    "categoryLabel": "Electronics",
+    "priceTier": "$$$",
+    "tierLabel": "Pro Tier",
+    "rating": "4.8",
+    "badge": "Top Electronics Pick",
+    "bestFor": "Deep focus in noisy homes, flights, and crystal-clear multipoint calls",
+    "searchQuery": "Sony WH-1000XM5 Wireless Noise Canceling Headphones",
+    "summary": "Flagship active noise cancellation powered by eight microphones, plush synthetic leather earcups, 30-hour battery life, and seamless dual-device Bluetooth switching.",
+    "pros": [
+      "Industry-leading active noise cancellation silences traffic, fans, and cafe chatter",
+      "Multipoint Bluetooth connects to laptop and phone simultaneously",
+      "3-minute USB-C PD quick charge delivers up to 3 hours of playback"
+    ],
+    "cons": [
+      "Earcups fold flat inside the case rather than collapsing inward",
+      "Premium tier investment compared to mid-range ANC cans"
+    ],
+    "specs": {
+      "Battery Life": "Up to 30 hours with ANC on",
+      "Microphones": "8 mics + AI voice pickup beamforming",
+      "Connectivity": "Bluetooth 5.2 Multipoint + 3.5mm cable",
+      "Weight": "250 g"
+    },
+    "illustrationType": "ai-voice",
+    "keywords": ["headphones", "sony", "electronics", "anc", "noise canceling", "audio", "travel", "wireless"],
+    "pairedSoftwareIds": ["elevenlabs", "descript"]
+  },
+  {
+    "id": "anker-prime-power-bank",
+    "slug": "anker-prime-power-bank",
+    "image": "prod-anker-prime-power-bank.webp",
+    "approxRange": "Approx. $95 – $130",
+    "name": "Anker Prime 20,000mAh 200W Portable Power Bank",
+    "category": "electronics",
+    "categoryLabel": "Electronics",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.8",
+    "badge": "Travel Powerhouse",
+    "bestFor": "Fast-charging laptops, cameras, and phones away from wall outlets",
+    "searchQuery": "Anker Prime 20000mAh 200W Portable Charger Power Bank",
+    "summary": "Airline-approved 20,000mAh portable charger pushing up to 200W across dual USB-C ports plus a smart real-time digital display showing exact wattage and charge minutes.",
+    "pros": [
+      "Charges two laptops simultaneously at up to 100W per USB-C port",
+      "Smart OLED screen displays exact remaining battery time and output watts",
+      "TSA-compliant capacity fits neatly in carry-on backpacks"
+    ],
+    "cons": [
+      "Needs a 100W wall brick to hit fastest recharge speeds",
+      "Slightly denser than pocket phone-only power banks"
+    ],
+    "specs": {
+      "Capacity": "20,000mAh (72Wh airline safe)",
+      "Total Output": "200W max (2x USB-C + 1x USB-A)",
+      "Display": "Live wattage & charge timer OLED",
+      "Weight": "1.2 lbs (540 g)"
+    },
+    "illustrationType": "dock",
+    "keywords": ["power bank", "anker", "electronics", "charger", "laptop", "travel", "usb-c", "battery"],
+    "pairedSoftwareIds": ["nordvpn", "notion"]
+  },
+  {
+    "id": "columbia-watertight-jacket",
+    "slug": "columbia-watertight-jacket",
+    "image": "prod-columbia-watertight-jacket.webp",
+    "approxRange": "Approx. $55 – $80",
+    "name": "Columbia Watertight II Packable Rain Jacket",
+    "category": "apparel",
+    "categoryLabel": "Clothing & Apparel",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.7",
+    "badge": "All-Weather Essential",
+    "bestFor": "Daily commuting, outdoor travel, and staying dry without bulky layers",
+    "searchQuery": "Columbia Men Watertight II Rain Jacket",
+    "summary": "Seam-sealed Omni-Tech waterproof and breathable nylon shell that blocks driving rain, vents body heat, and packs completely into its own zippered hand pocket.",
+    "pros": [
+      "100% seam-sealed waterproof protection with breathable mesh lining",
+      "Packs down small into its own pocket for backpacks and luggage",
+      "Adjustable storm hood, cuffs, and drawcord hem block wind"
+    ],
+    "cons": [
+      "Uninsulated rain shell—layer a fleece underneath in freezing winters",
+      "Relaxed everyday fit runs slightly roomier than slim athletic cuts"
+    ],
+    "specs": {
+      "Shell Fabric": "100% Nylon Omni-Tech waterproof/breathable",
+      "Seam Seal": "Fully seam-sealed construction",
+      "Packability": "Stows into hand pocket",
+      "Pockets": "2 zippered hand pockets"
+    },
+    "illustrationType": "stand",
+    "keywords": ["jacket", "clothing", "apparel", "rain jacket", "columbia", "outdoor", "commute", "waterproof"],
+    "pairedSoftwareIds": ["nordvpn", "notion"]
+  },
+  {
+    "id": "carhartt-heavyweight-tee",
+    "slug": "carhartt-heavyweight-tee",
+    "image": "prod-carhartt-heavyweight-tee.webp",
+    "approxRange": "Approx. $20 – $28",
+    "name": "Carhartt K87 Heavyweight Loose-Fit Pocket T-Shirt",
+    "category": "apparel",
+    "categoryLabel": "Clothing & Apparel",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.8",
+    "badge": "Everyday Staple",
+    "bestFor": "Long workdays, workshop projects, and durable everyday casual wear",
+    "searchQuery": "Carhartt K87 Workwear Pocket T-Shirt",
+    "summary": "Built from thick 6.75-ounce cotton jersey with reinforced shoulder seams, a rib-knit crew neck that holds its shape after dozens of washes, and a sturdy left chest pocket.",
+    "pros": [
+      "Thick 6.75 oz cotton resists twisting, shrinking, and collar bacon-neck",
+      "Side-seam construction stays structured on camera and in the shop",
+      "Budget-friendly workhorse available in 15+ neutral everyday colors"
+    ],
+    "cons": [
+      "Relaxed loose fit—size down if you prefer a tailored slim silhouette",
+      "Heavy cotton holds moisture longer during intense gym cardio"
+    ],
+    "specs": {
+      "Fabric Weight": "6.75 oz heavyweight cotton jersey",
+      "Fit": "Relaxed / Loose fit",
+      "Neckline": "Rib-knit crew neck",
+      "Feature": "Reinforced chest utility pocket"
+    },
+    "illustrationType": "stand",
+    "keywords": ["t-shirt", "shirt", "clothing", "apparel", "carhartt", "casual", "cotton", "wear"],
+    "pairedSoftwareIds": ["notion", "beehiiv"]
+  },
+  {
+    "id": "dewalt-20v-cordless-drill",
+    "slug": "dewalt-20v-cordless-drill",
+    "image": "prod-dewalt-20v-cordless-drill.webp",
+    "approxRange": "Approx. $99 – $149",
+    "name": "DEWALT 20V MAX Cordless Drill / Driver Kit",
+    "category": "tools",
+    "categoryLabel": "Tools & EDC",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.8",
+    "badge": "Home & Shop Standard",
+    "bestFor": "Assembling standing desks, mounting monitor arms, and everyday home repairs",
+    "searchQuery": "DEWALT 20V MAX Cordless Drill Driver Kit",
+    "summary": "A compact, high-torque 20V MAX two-speed cordless drill with two lithium batteries, charger, and LED work light—making desk builds, wall anchors, and DIY fixes effortless.",
+    "pros": [
+      "Short front-to-back head reaches easily inside tight desk corners and cabinets",
+      "Two-speed transmission (0–450 / 0–1,500 RPM) prevents stripping furniture screws",
+      "Includes two 20V batteries, charger, and durable contractor carry bag"
+    ],
+    "cons": [
+      "Not a hammer drill—masonry concrete walls need a dedicated hammer driver",
+      "Drill bit set sold separately from most starter kits"
+    ],
+    "specs": {
+      "Voltage": "20V MAX Lithium-Ion",
+      "Chuck Size": "1/2-inch single-sleeve ratcheting",
+      "Speeds": "2-speed (0–450 / 0–1,500 RPM)",
+      "Included": "Drill, 2 batteries, charger & bag"
+    },
+    "illustrationType": "desk",
+    "keywords": ["drill", "tools", "dewalt", "diy", "home improvement", "hardware", "assembly", "cordless"],
+    "pairedSoftwareIds": ["notion", "make"]
+  },
+  {
+    "id": "ifixit-pro-tech-toolkit",
+    "slug": "ifixit-pro-tech-toolkit",
+    "image": "prod-ifixit-pro-tech-toolkit.webp",
+    "approxRange": "Approx. $65 – $78",
+    "name": "iFixit Pro Tech Toolkit (64-Bit Precision Repair Set)",
+    "category": "tools",
+    "categoryLabel": "Tools & EDC",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.9",
+    "badge": "Builder Favorite",
+    "bestFor": "Upgrading laptops, fixing keyboards, and opening phones or consoles safely",
+    "searchQuery": "iFixit Pro Tech Toolkit Electronics Repair",
+    "summary": "The gold-standard 64-bit precision driver kit with magnetic aluminum handle, anti-static wrist strap, nylon spudgers, opening picks, and a roll-up canvas case.",
+    "pros": [
+      "Covers Torx, Pentalobe, Tri-point, Phillips, and Gamebit screws in one roll",
+      "Magnetic lid doubles as an organized screw-sorting tray during teardowns",
+      "Backed by a lifetime warranty on all metal bits and driver"
+    ],
+    "cons": [
+      "Precision micro-bits only—use a full-size driver for heavy furniture bolts",
+      "Plastic opening picks wear down over heavy smartphone screen repairs"
+    ],
+    "specs": {
+      "Driver Bits": "64 S2 steel precision bits (4mm)",
+      "Handle": "Knurled anodized aluminum with swivel top",
+      "Pry Tools": "Spudgers, suction cup, ESD tweezers, picks",
+      "Case": "Magnetic bit box + compact tool roll"
+    },
+    "illustrationType": "dock",
+    "keywords": ["toolkit", "tools", "ifixit", "repair", "screwdriver", "electronics", "laptop", "edc"],
+    "pairedSoftwareIds": ["notion", "customgpt"]
+  },
+  {
+    "id": "bowflex-selecttech-552",
+    "slug": "bowflex-selecttech-552",
+    "image": "prod-bowflex-selecttech-552.webp",
+    "approxRange": "Approx. $380 – $449",
+    "name": "Bowflex SelectTech 552 Adjustable Dumbbells (Pair)",
+    "category": "sports",
+    "categoryLabel": "Sports & Fitness",
+    "priceTier": "$$$",
+    "tierLabel": "Pro Tier",
+    "rating": "4.8",
+    "badge": "Home Gym Flagship",
+    "bestFor": "Full-body strength training in apartments without buying 15 dumbbell pairs",
+    "searchQuery": "Bowflex SelectTech 552 Adjustable Dumbbells Pair",
+    "summary": "Replaces 15 separate sets of weights inside a tiny footprint—dialing smoothly from 5 lbs up to 52.5 lbs per hand in 2.5-lb increments with durable quiet plate molding.",
+    "pros": [
+      "Replaces an entire 30-dumbbell rack in two compact floor cradles",
+      "2.5-lb micro-increments up to 25 lbs support clean progressive overload",
+      "Molded weight plates won't clang loudly or scratch hardwood floors"
+    ],
+    "cons": [
+      "Longer dumbbell handle even at light 5–10 lb settings",
+      "Must never be dropped onto the floor like solid rubber hex dumbbells"
+    ],
+    "specs": {
+      "Weight Range": "5 to 52.5 lbs per dumbbell (15 settings)",
+      "Increments": "2.5 lbs up to 25 lbs; 5 lbs above",
+      "Footprint": "16.9\" L x 8.3\" W x 9\" H each",
+      "Tray": "Heavy-duty storage cradles included"
+    },
+    "illustrationType": "desk",
+    "keywords": ["dumbbells", "bowflex", "sports", "fitness", "gym", "workout", "home gym", "strength"],
+    "pairedSoftwareIds": ["notion", "make"]
+  },
+  {
+    "id": "theragun-relief-massage",
+    "slug": "theragun-relief-massage",
+    "image": "prod-theragun-relief-massage.webp",
+    "approxRange": "Approx. $130 – $155",
+    "name": "Therabody Theragun Relief Percussive Massage Gun",
+    "category": "sports",
+    "categoryLabel": "Sports & Fitness",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.7",
+    "badge": "Recovery Pick",
+    "bestFor": "Post-workout muscle recovery, tight desk shoulders, and lower-back tension",
+    "searchQuery": "Therabody Theragun Relief Handheld Percussive Massage Gun",
+    "summary": "Lightweight, whisper-quiet triangular percussive massager tuned for everyday tension relief—easy to reach your own upper back after long desk hours or gym sessions.",
+    "pros": [
+      "Patented triangle grip reaches mid-back and shoulders effortlessly with one hand",
+      "Quiet brushless motor safe for watching TV or taking recovery breaks",
+      "Includes 3 soft-foam attachments (Dampener, Standard Ball, Thumb)"
+    ],
+    "cons": [
+      "10mm amplitude is gentler than pro deep-tissue 16mm athlete models",
+      "Single-button 3-speed design omits built-in OLED routine screens"
+    ],
+    "specs": {
+      "Speeds": "3 scientifically calibrated percussion speeds",
+      "Amplitude": "10mm comfortable everyday relief",
+      "Battery": "Up to 120 minutes via USB-C",
+      "Attachments": "3 closed-cell foam heads"
+    },
+    "illustrationType": "mouse",
+    "keywords": ["massage gun", "theragun", "sports", "fitness", "recovery", "gym", "shoulder pain", "muscle"],
+    "pairedSoftwareIds": ["notion", "nordvpn"]
   }
 ]

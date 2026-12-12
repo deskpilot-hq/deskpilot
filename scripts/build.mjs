@@ -188,26 +188,65 @@ export function buildSite() {
       <section class="hero">
         <div class="container hero-grid">
           <div>
-            <span class="eyebrow">Hybrid Desk Gear + AI Workflow Platform</span>
-            <h1>Build a Clutter-Free Desk That Works as Hard as Your AI Stack</h1>
-            <p class="lead">DeskPilot pairs battle-tested ergonomic desk hardware with high-leverage AI &amp; SaaS tools—so remote workers and solo creators fix eye strain, audio quality, and workflow speed together.</p>
+            <span class="eyebrow">Multi-Department Gear &amp; AI Workflow Storefront</span>
+            <h1>Curated Electronics, Everyday Apparel, Tools, Sports &amp; Desk Gear</h1>
+            <p class="lead">DeskPilot tests and curates standout essentials across Electronics, Durable Clothing, Home &amp; Tech Tools, Fitness &amp; Recovery, and Desk Setups—paired with high-leverage AI tools.</p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="./finder/index.html">Take 30-Sec Setup Finder</a>
-              <a class="btn btn-outline" href="./kits/index.html">Explore Complete Kits</a>
-              <a class="btn btn-outline" href="./gear/index.html">Browse 12 Hardware Picks</a>
+              <a class="btn btn-primary" href="./gear/index.html">Shop All ${products.length} Gear Picks</a>
+              <a class="btn btn-outline" href="./finder/index.html">30-Sec Setup Finder</a>
+              <a class="btn btn-outline" href="./software/index.html">Explore AI Stack</a>
             </div>
           </div>
           <div class="hero-photo-card">
             <div class="hero-photo-wrap">
-              <img src="./assets/images/hero-desk.webp" alt="DeskPilot minimalist remote desk setup with monitor light bar and dynamic microphone" fetchpriority="high">
+              <img src="./assets/images/hero-desk.webp" alt="DeskPilot curated electronics, tools, apparel, sports, and desk setup picks" fetchpriority="high">
             </div>
             <div class="hero-photo-caption">
               <div class="badge-row">
-                <span class="badge badge-teal">12 Studio-Reviewed Gear Picks</span>
-                <span class="badge badge-indigo">8 AI &amp; SaaS Tools</span>
+                <span class="badge badge-teal">${products.length} Curated Amazon Picks</span>
+                <span class="badge badge-indigo">${software.length} AI &amp; SaaS Tools</span>
               </div>
-              <div style="font-size:0.9rem;color:var(--muted);">Every setup pairs physical Amazon ergonomics with modern AI workflows—plus our <strong>24/7 Smart Advisor</strong> below.</div>
+              <div style="font-size:0.9rem;color:var(--muted);">5 Departments · Clear Price Ranges · <strong>24/7 Smart Advisor</strong> below.</div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-bottom:14px;">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Browse by Department</h2>
+              <p class="section-sub">Jump straight to the category you need today.</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="./gear/index.html">View Full Catalog &rarr;</a>
+          </div>
+          <div class="grid-4" style="grid-template-columns:repeat(auto-fit,minmax(195px,1fr));">
+            <a class="card" href="./gear/index.html?cat=electronics" style="text-decoration:none;">
+              <span class="badge badge-indigo">Electronics</span>
+              <h3 style="margin:2px 0;">Headphones &amp; Power</h3>
+              <span style="font-size:0.86rem;color:var(--muted);">ANC audio, 200W chargers &amp; docks &rarr;</span>
+            </a>
+            <a class="card" href="./gear/index.html?cat=apparel" style="text-decoration:none;">
+              <span class="badge badge-teal">Clothing &amp; Apparel</span>
+              <h3 style="margin:2px 0;">Everyday Wear</h3>
+              <span style="font-size:0.86rem;color:var(--muted);">Packable rain shells &amp; heavy tees &rarr;</span>
+            </a>
+            <a class="card" href="./gear/index.html?cat=tools" style="text-decoration:none;">
+              <span class="badge badge-amber">Tools &amp; EDC</span>
+              <h3 style="margin:2px 0;">DIY &amp; Tech Repair</h3>
+              <span style="font-size:0.86rem;color:var(--muted);">20V cordless drills &amp; 64-bit kits &rarr;</span>
+            </a>
+            <a class="card" href="./gear/index.html?cat=sports" style="text-decoration:none;">
+              <span class="badge badge-teal">Sports &amp; Fitness</span>
+              <h3 style="margin:2px 0;">Home Gym &amp; Recovery</h3>
+              <span style="font-size:0.86rem;color:var(--muted);">Adjustable weights &amp; Theragun &rarr;</span>
+            </a>
+            <a class="card" href="./gear/index.html?cat=ergonomics" style="text-decoration:none;">
+              <span class="badge badge-amber">Desk &amp; Creator</span>
+              <h3 style="margin:2px 0;">Mics, Arms &amp; Lights</h3>
+              <span style="font-size:0.86rem;color:var(--muted);">Monitor bars, arms &amp; studio mics &rarr;</span>
+            </a>
           </div>
         </div>
       </section>
@@ -248,13 +287,20 @@ export function buildSite() {
         <div class="container">
           <div class="section-head">
             <div>
-              <h2>Top-Rated Desk Hardware (Amazon Picks)</h2>
-              <p class="section-sub">Selected for durability, workspace ergonomics, and value across starter and pro budgets.</p>
+              <h2>Featured Picks Across All Departments</h2>
+              <p class="section-sub">Electronics, Apparel, Tools, Sports &amp; Desk Gear selected for durability and value.</p>
             </div>
             <a class="btn btn-outline btn-sm" href="./gear/index.html">Browse All ${products.length} Products &rarr;</a>
           </div>
           <div class="grid-3">
-            ${products.slice(0, 6).map((p) => productCard(p, 0, config)).join("")}
+            ${[
+              productById["sony-wh1000xm5"],
+              productById["columbia-watertight-jacket"],
+              productById["dewalt-20v-cordless-drill"],
+              productById["bowflex-selecttech-552"],
+              productById["fifine-k688-mic"],
+              productById["benq-screenbar-halo"]
+            ].filter(Boolean).map((p) => productCard(p, 0, config)).join("")}
           </div>
         </div>
       </section>
@@ -308,22 +354,26 @@ export function buildSite() {
   // 2. Gear Index & Product Pages
   siteUrls.push("/gear/");
   emitPage("gear/index.html", {
-    title: "Curated Desk Hardware & Creator Gear",
-    description: "Compare ergonomic monitor arms, light bars, dynamic microphones, and keyboards across budget and pro tiers.",
+    title: "All Curated Gear — Electronics, Apparel, Tools, Sports & Desk",
+    description: "Compare top-rated Electronics, Clothing & Apparel, Tools & EDC, Sports & Fitness, and Desk Setup gear across budget and pro tiers.",
     depth: 1,
     activeNav: "gear",
     canonicalPath: "/gear/",
     bodyHtml: `
       <section class="section">
         <div class="container">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / Desk Gear</div>
-          <h1>Curated Desk Gear &amp; Creator Hardware</h1>
-          <p class="lead">Filter by category or budget tier to find the exact physical upgrade your workspace needs. Live prices and availability are checked directly on Amazon.</p>
+          <div class="breadcrumbs"><a href="../index.html">Home</a> / All Gear</div>
+          <h1>Curated Gear Across 5 Departments</h1>
+          <p class="lead">Filter by department or budget tier across Electronics, Apparel, Tools, Sports &amp; Fitness, and Desk Hardware. Live prices and availability are checked directly on Amazon.</p>
           <div class="filter-bar">
-            <input class="input" id="dp-gear-search" type="search" placeholder="Search mic, monitor light, keyboard, standing desk..." aria-label="Search gear">
+            <input class="input" id="dp-gear-search" type="search" placeholder="Search headphones, jacket, drill, dumbbells, mic, keyboard..." aria-label="Search gear">
             <select id="dp-gear-cat" aria-label="Category filter">
-              <option value="all">All Categories</option>
-              <option value="ergonomics">Ergonomics</option>
+              <option value="all">All Departments</option>
+              <option value="electronics">Electronics</option>
+              <option value="apparel">Clothing &amp; Apparel</option>
+              <option value="tools">Tools &amp; EDC</option>
+              <option value="sports">Sports &amp; Fitness</option>
+              <option value="ergonomics">Desk Ergonomics</option>
               <option value="lighting-audio">Lighting &amp; Audio</option>
               <option value="peripherals">Peripherals</option>
               <option value="desk-power">Desk &amp; Power</option>
@@ -1020,6 +1070,7 @@ Sitemap: ${cleanBase}/sitemap.xml
   }
 
   // 10. Pinterest Auto-Publish RSS 2.0 Feed
+  const guideImgs = ["pin-05.jpg", "pin-06.jpg", "pin-07.jpg", "pin-08.jpg", "pin-09.jpg", "pin-11.jpg", "pin-12.jpg", "pin-13.jpg", "pin-14.jpg"];
   const pinItems = [
     ...kits.map((k, idx) => ({
       img: `pin-0${idx + 1}.jpg`,
@@ -1028,7 +1079,7 @@ Sitemap: ${cleanBase}/sitemap.xml
       desc: `${k.subtitle}. See the full ${k.productIds.length}-piece gear checklist + AI stack in our free DeskPilot blueprint.`
     })),
     ...guides.map((g, idx) => ({
-      img: `pin-0${kits.length + idx + 1}.jpg`,
+      img: guideImgs[idx] || "pin-05.jpg",
       title: g.title,
       link: `${cleanBase}/guides/${g.slug}/`,
       desc: g.description
