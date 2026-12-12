@@ -15,7 +15,8 @@ const routes = [
   { path: "/guides/minimalist-remote-desk-setup-guide/", mustContain: "Frequently Asked Questions" },
   { path: "/finder/", mustContain: "30-Second Desk" },
   { path: "/links/", mustContain: "Resource Hub" },
-  { path: "/sitemap.xml", mustContain: "<urlset" }
+  { path: "/sitemap.xml", mustContain: "<urlset" },
+  { path: "/google99b73748a3902008.html", mustContain: "google-site-verification: google99b73748a3902008.html" }
 ];
 
 try {

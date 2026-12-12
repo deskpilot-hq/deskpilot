@@ -1006,6 +1006,10 @@ Sitemap: ${cleanBase}/sitemap.xml
 `;
   writeOut("robots.txt", robotsTxt);
 
+  if (config.googleVerificationFile) {
+    writeOut(config.googleVerificationFile, `google-site-verification: ${config.googleVerificationFile}\n`);
+  }
+
   const elapsed = Date.now() - started;
   console.log(`DeskPilot build complete: ${pageCount} HTML pages + sitemap.xml + robots.txt generated in ${elapsed}ms -> dist/`);
   return { pageCount, elapsed };

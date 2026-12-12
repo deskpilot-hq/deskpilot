@@ -40,7 +40,19 @@ for (const f of requiredFiles) {
   }
 }
 
-const htmlFiles = walkHtml(DIST);
+if (config.googleVerificationFile) {
+  const gvPath = path.join(DIST, config.googleVerificationFile);
+  if (!fs.existsSync(gvPath)) {
+    errors.push(`Missing Google verification file: dist/${config.googleVerificationFile}`);
+  } else {
+    const gvContent = fs.readFileSync(gvPath, "utf8").trim();
+    if (gvContent !== `google-site-verification: ${config.googleVerificationFile}`) {
+      errors.push(`Invalid content in dist/${config.googleVerificationFile}`);
+    }
+  }
+}
+
+const htmlFiles = walkHtml(DIST).filter((f) => !/^google[a-f0-9]+\.html$/i.test(path.basename(f)));
 if (htmlFiles.length < 37) {
   errors.push(`Expected at least 37 HTML pages, found ${htmlFiles.length}`);
 }
