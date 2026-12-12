@@ -49,6 +49,11 @@ export function renderLayout({
     ? `<script defer data-domain="${escapeHtml(config.analyticsDomain)}" src="https://plausible.io/js/script.js"></script>`
     : "";
 
+  const gaScript = config.gaMeasurementId
+    ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(config.gaMeasurementId)}"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${escapeHtml(config.gaMeasurementId)}');</script>`
+    : "";
+
   const pinterestVerifyMeta = config.pinterestVerifyCode
     ? `<meta name="p:domain_verify" content="${escapeHtml(config.pinterestVerifyCode)}">`
     : "";
@@ -82,6 +87,7 @@ export function renderLayout({
   ${pinterestVerifyMeta}
   ${ldScripts}
   ${analyticsScript}
+  ${gaScript}
 </head>
 <body data-root="${root}">
   <div class="ftc-bar">
