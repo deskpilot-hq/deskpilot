@@ -112,6 +112,15 @@ export function buildSite() {
       fs.copyFileSync(path.join(imgSrcDir, imgFile), path.join(DIST, "assets/images", imgFile));
     }
   }
+  const pinSrcDir = path.join(ROOT, "marketing/pinterest-images");
+  if (fs.existsSync(pinSrcDir)) {
+    fs.mkdirSync(path.join(DIST, "assets", "pins"), { recursive: true });
+    for (const pinFile of fs.readdirSync(pinSrcDir)) {
+      if (pinFile.endsWith(".jpg")) {
+        fs.copyFileSync(path.join(pinSrcDir, pinFile), path.join(DIST, "assets/pins", pinFile));
+      }
+    }
+  }
   writeOut(".nojekyll", "");
 
   const productById = Object.fromEntries(products.map((p) => [p.id, p]));
@@ -1009,6 +1018,61 @@ Sitemap: ${cleanBase}/sitemap.xml
   if (config.googleVerificationFile) {
     writeOut(config.googleVerificationFile, `google-site-verification: ${config.googleVerificationFile}\n`);
   }
+
+  // 10. Pinterest Auto-Publish RSS 2.0 Feed
+  const pinItems = [
+    ...kits.map((k, idx) => ({
+      img: `pin-0${idx + 1}.jpg`,
+      title: k.pinterestHook,
+      link: `${cleanBase}/kits/${k.slug}/`,
+      desc: `${k.subtitle}. See the full ${k.productIds.length}-piece gear checklist + AI stack in our free DeskPilot blueprint.`
+    })),
+    ...guides.map((g, idx) => ({
+      img: `pin-0${kits.length + idx + 1}.jpg`,
+      title: g.title,
+      link: `${cleanBase}/guides/${g.slug}/`,
+      desc: g.description
+    })),
+    {
+      img: "pin-10.jpg",
+      title: "30-Second Desk & AI Setup Finder (Free Custom Blueprint)",
+      link: `${cleanBase}/finder/`,
+      desc: "Answer 4 quick questions to get a custom desk hardware and AI software blueprint matched to your budget."
+    }
+  ];
+
+  const baseDateMs = Date.UTC(2026, 11, 1, 12, 0, 0);
+  const rssItemsXml = pinItems
+    .map((item, idx) => {
+      const imgFile = path.join(DIST, "assets/pins", item.img);
+      const byteLen = fs.existsSync(imgFile) ? fs.statSync(imgFile).size : 0;
+      const imgUrl = `${cleanBase}/assets/pins/${item.img}`;
+      const pubDate = new Date(baseDateMs + idx * 86400000).toUTCString();
+      return `    <item>
+      <title>${escapeHtml(item.title)}</title>
+      <link>${escapeHtml(item.link)}</link>
+      <guid isPermaLink="true">${escapeHtml(item.link)}</guid>
+      <pubDate>${pubDate}</pubDate>
+      <description>${escapeHtml(item.desc)}</description>
+      <enclosure url="${escapeHtml(imgUrl)}" length="${byteLen}" type="image/jpeg" />
+      <media:content url="${escapeHtml(imgUrl)}" medium="image" width="1000" height="1500" />
+    </item>`;
+    })
+    .join("\n");
+
+  const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>${escapeHtml(config.brand)} — Desk Setups &amp; AI Creator Blueprints</title>
+    <link>${escapeHtml(cleanBase)}/</link>
+    <atom:link href="${escapeHtml(cleanBase)}/pinterest-feed.xml" rel="self" type="application/rss+xml" />
+    <description>${escapeHtml(config.description)}</description>
+    <language>en-us</language>
+${rssItemsXml}
+  </channel>
+</rss>
+`;
+  writeOut("pinterest-feed.xml", rssXml);
 
   const elapsed = Date.now() - started;
   console.log(`DeskPilot build complete: ${pageCount} HTML pages + sitemap.xml + robots.txt generated in ${elapsed}ms -> dist/`);

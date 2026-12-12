@@ -16,7 +16,14 @@ const routes = [
   { path: "/finder/", mustContain: "30-Second Desk" },
   { path: "/links/", mustContain: "Resource Hub" },
   { path: "/sitemap.xml", mustContain: "<urlset" },
+  { path: "/pinterest-feed.xml", mustContain: '<rss version="2.0"' },
   { path: "/google99b73748a3902008.html", mustContain: "google-site-verification: google99b73748a3902008.html" }
+];
+
+const imgRoutes = [
+  { path: "/assets/images/hero-desk.webp", type: "image/webp", minBytes: 5000 },
+  { path: "/assets/images/prod-fifine-k688-mic.webp", type: "image/webp", minBytes: 5000 },
+  { path: "/assets/pins/pin-01.jpg", type: "image/jpeg", minBytes: 40000 }
 ];
 
 try {
@@ -27,17 +34,16 @@ try {
     assert.ok(body.includes(r.mustContain), `Expected "${r.mustContain}" in ${r.path}`);
     console.log(`SMOKE PASS: ${r.path} -> HTTP 200`);
   }
-  const imgRoutes = ["/assets/images/hero-desk.webp", "/assets/images/prod-fifine-k688-mic.webp"];
-  for (const imgPath of imgRoutes) {
-    const res = await fetch(`${base}${imgPath}`);
-    assert.equal(res.status, 200, `Expected 200 for ${imgPath}, got ${res.status}`);
-    assert.ok((res.headers.get("content-type") || "").includes("image/webp"), `Expected image/webp for ${imgPath}`);
+  for (const img of imgRoutes) {
+    const res = await fetch(`${base}${img.path}`);
+    assert.equal(res.status, 200, `Expected 200 for ${img.path}, got ${res.status}`);
+    assert.ok((res.headers.get("content-type") || "").includes(img.type), `Expected ${img.type} for ${img.path}`);
     const buf = Buffer.from(await res.arrayBuffer());
-    assert.ok(buf.byteLength > 5000, `Expected ${imgPath} > 5KB, got ${buf.byteLength}`);
-    console.log(`SMOKE PASS: ${imgPath} -> HTTP 200 (${buf.byteLength} bytes)`);
+    assert.ok(buf.byteLength > img.minBytes, `Expected ${img.path} > ${img.minBytes}B, got ${buf.byteLength}`);
+    console.log(`SMOKE PASS: ${img.path} -> HTTP 200 (${buf.byteLength} bytes)`);
   }
 } finally {
   await new Promise((resolve) => server.close(resolve));
 }
 
-console.log(`All ${routes.length + 2} HTTP smoke tests passed.`);
+console.log(`All ${routes.length + imgRoutes.length} HTTP smoke tests passed.`);

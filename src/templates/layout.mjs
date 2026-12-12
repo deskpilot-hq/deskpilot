@@ -49,6 +49,10 @@ export function renderLayout({
     ? `<script defer data-domain="${escapeHtml(config.analyticsDomain)}" src="https://plausible.io/js/script.js"></script>`
     : "";
 
+  const pinterestVerifyMeta = config.pinterestVerifyCode
+    ? `<meta name="p:domain_verify" content="${escapeHtml(config.pinterestVerifyCode)}">`
+    : "";
+
   const navItems = [
     { key: "gear", label: "Desk Gear", href: `${root}gear/index.html` },
     { key: "software", label: "AI Stack", href: `${root}software/index.html` },
@@ -75,6 +79,7 @@ export function renderLayout({
   <meta name="twitter:title" content="${escapeHtml(fullTitle)}">
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <link rel="stylesheet" href="${root}assets/main.css">
+  ${pinterestVerifyMeta}
   ${ldScripts}
   ${analyticsScript}
 </head>

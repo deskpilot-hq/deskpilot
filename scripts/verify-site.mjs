@@ -33,6 +33,10 @@ const products = JSON.parse(fs.readFileSync(path.join(ROOT, "data/products.json"
 const kits = JSON.parse(fs.readFileSync(path.join(ROOT, "data/kits.json"), "utf8"));
 for (const p of products) requiredFiles.push(`assets/images/${p.image}`);
 for (const k of kits) requiredFiles.push(`assets/images/${k.image}`);
+requiredFiles.push("pinterest-feed.xml");
+for (let i = 1; i <= 10; i++) {
+  requiredFiles.push(`assets/pins/pin-${String(i).padStart(2, "0")}.jpg`);
+}
 
 for (const f of requiredFiles) {
   if (!fs.existsSync(path.join(DIST, f))) {
@@ -48,6 +52,20 @@ if (config.googleVerificationFile) {
     const gvContent = fs.readFileSync(gvPath, "utf8").trim();
     if (gvContent !== `google-site-verification: ${config.googleVerificationFile}`) {
       errors.push(`Invalid content in dist/${config.googleVerificationFile}`);
+    }
+  }
+}
+
+const rssPath = path.join(DIST, "pinterest-feed.xml");
+if (fs.existsSync(rssPath)) {
+  const rssText = fs.readFileSync(rssPath, "utf8");
+  if (!rssText.includes('<rss version="2.0"')) {
+    errors.push("pinterest-feed.xml missing <rss version=\"2.0\"");
+  }
+  for (let i = 1; i <= 10; i++) {
+    const pName = `assets/pins/pin-${String(i).padStart(2, "0")}.jpg`;
+    if (!rssText.includes(pName)) {
+      errors.push(`pinterest-feed.xml missing ${pName}`);
     }
   }
 }
