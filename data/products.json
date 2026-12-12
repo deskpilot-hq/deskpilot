@@ -712,5 +712,39 @@
     "illustrationType": "dock",
     "keywords": ["charger", "ugreen", "gan", "100w", "usb-c", "electronics", "travel", "laptop", "backpack"],
     "pairedSoftwareIds": ["nordvpn", "notion"]
+  },
+  {
+    "id": "carhartt-rain-defender-hoodie",
+    "slug": "carhartt-rain-defender-hoodie",
+    "image": "prod-carhartt-rain-defender-hoodie.webp",
+    "approxRange": "Approx. $60 – $80",
+    "name": "Carhartt Rain Defender Loose Fit Heavyweight Sweatshirt",
+    "category": "apparel",
+    "categoryLabel": "Clothing & Apparel",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.8",
+    "badge": "All-Weather Workwear",
+    "bestFor": "Commuting in drizzle, chilly workshops, and durable everyday layering",
+    "searchQuery": "Carhartt Rain Defender Loose Fit Heavyweight Sweatshirt",
+    "summary": "A thick 13-ounce heavyweight fleece hoodie treated with Carhartt's Rain Defender durable water-repellent finish so light rain beads up and rolls off instead of soaking through.",
+    "pros": [
+      "13 oz heavyweight cotton/poly fleece blocks wind and holds warmth all day",
+      "Rain Defender DWR coating sheds light rain and mist on commutes",
+      "Hidden internal security pocket inside the front handwarmer pouch keeps phones or keys safe"
+    ],
+    "cons": [
+      "Loose original workwear cut runs roomy—size down for a closer everyday fit",
+      "Water-repellent finish handles drizzle and mist rather than heavy downpours"
+    ],
+    "specs": {
+      "Fabric Weight": "13 oz heavyweight fleece (cotton/poly blend)",
+      "Weather Finish": "Rain Defender durable water-repellent (DWR)",
+      "Construction": "Triple-stitched main seams & rib-knit cuffs",
+      "Pockets": "Front handwarmer pocket + hidden security pocket"
+    },
+    "illustrationType": "stand",
+    "keywords": ["hoodie", "sweatshirt", "carhartt", "rain defender", "apparel", "clothing", "waterproof", "workwear"],
+    "pairedSoftwareIds": ["nordvpn", "notion"]
   }
 ]

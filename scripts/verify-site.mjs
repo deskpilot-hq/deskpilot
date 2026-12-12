@@ -34,7 +34,7 @@ const kits = JSON.parse(fs.readFileSync(path.join(ROOT, "data/kits.json"), "utf8
 for (const p of products) requiredFiles.push(`assets/images/${p.image}`);
 for (const k of kits) requiredFiles.push(`assets/images/${k.image}`);
 requiredFiles.push("pinterest-feed.xml");
-for (let i = 1; i <= 15; i++) {
+for (let i = 1; i <= 16; i++) {
   requiredFiles.push(`assets/pins/pin-${String(i).padStart(2, "0")}.jpg`);
 }
 
@@ -62,7 +62,7 @@ if (fs.existsSync(rssPath)) {
   if (!rssText.includes('<rss version="2.0"')) {
     errors.push("pinterest-feed.xml missing <rss version=\"2.0\"");
   }
-  for (let i = 1; i <= 15; i++) {
+  for (let i = 1; i <= 16; i++) {
     const pName = `assets/pins/pin-${String(i).padStart(2, "0")}.jpg`;
     if (!rssText.includes(pName)) {
       errors.push(`pinterest-feed.xml missing ${pName}`);

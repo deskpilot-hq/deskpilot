@@ -1095,6 +1095,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "UGREEN Nexode 100W GaN Charger: Replace 4 Heavy Bricks",
       link: `${cleanBase}/gear/ugreen-nexode-100w-gan/`,
       desc: "Compact 4-port 100W GaN II USB-C wall charger built for laptops, tablets, and travel bags."
+    },
+    {
+      img: "pin-16.jpg",
+      title: "Carhartt Rain Defender Heavyweight Hoodie: Sheds Light Rain",
+      link: `${cleanBase}/gear/carhartt-rain-defender-hoodie/`,
+      desc: "13-ounce heavyweight workwear fleece with water-repellent DWR finish, triple-stitched seams, and hidden security pocket."
     }
   ];
 

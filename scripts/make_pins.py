@@ -168,6 +168,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#4338CA",
     ),
+    (
+        "pin-16.jpg",
+        "prod-carhartt-rain-defender-hoodie.webp",
+        "APPAREL PICK",
+        "This 13-oz Heavyweight Hoodie Makes Rain Bead Right Off",
+        "Carhartt Rain Defender fleece with triple seams & hidden pocket",
+        "CHECK LIVE PRICE ->",
+        "#0F766E",
+    ),
 ]
 
 W, H = 1000, 1500
