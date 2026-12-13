@@ -69,6 +69,25 @@ function softwareCard(s, depth, config) {
   </article>`;
 }
 
+function pickFeaturedDeals(deals, limit = 8) {
+  const depts = ["desk", "electronics", "tools", "sports", "apparel"];
+  const buckets = depts.map((d) => deals.filter((x) => x.category === d));
+  const out = [];
+  let idx = 0;
+  while (out.length < limit) {
+    let added = false;
+    for (const b of buckets) {
+      if (idx < b.length && out.length < limit) {
+        out.push(b[idx]);
+        added = true;
+      }
+    }
+    if (!added) break;
+    idx++;
+  }
+  return out;
+}
+
 function aliexpressDealCard(d, syncedDate) {
   const shortTitle = d.title.length > 74 ? `${d.title.slice(0, 71).trim()}...` : d.title;
   const metaBits = [
@@ -224,6 +243,7 @@ export function buildSite() {
             <p class="lead">DeskPilot tests and curates standout essentials across Electronics, Durable Clothing, Home &amp; Tech Tools, Fitness &amp; Recovery, and Desk Setups—paired with high-leverage AI tools.</p>
             <div class="btn-row">
               <a class="btn btn-primary" href="./gear/index.html">Shop All ${products.length} Gear Picks</a>
+              ${aliexpressDeals.length ? `<a class="btn btn-aliexpress" href="./deals/index.html">Live AliExpress Deals (${aliexpressDeals.length})</a>` : ""}
               <a class="btn btn-outline" href="./finder/index.html">30-Sec Setup Finder</a>
               <a class="btn btn-outline" href="./software/index.html">Explore AI Stack</a>
             </div>
@@ -314,6 +334,22 @@ export function buildSite() {
         </div>
       </section>
 
+      ${aliexpressDeals.length ? `
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Live AliExpress Hot Deals (Updated Daily)</h2>
+              <p class="section-sub">Trending global gear synced directly via the AliExpress Affiliate API with daily verified pricing${aeSyncedDate ? ` (${escapeHtml(aeSyncedDate)})` : ""}.</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="./deals/index.html">Explore All ${aliexpressDeals.length} Deals &rarr;</a>
+          </div>
+          <div class="grid-4">
+            ${pickFeaturedDeals(aliexpressDeals, 8).map((d) => aliexpressDealCard(d, aeSyncedDate)).join("")}
+          </div>
+        </div>
+      </section>` : ""}
+
       <section class="section" style="background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
         <div class="container">
           <div class="section-head">
@@ -335,22 +371,6 @@ export function buildSite() {
           </div>
         </div>
       </section>
-
-      ${aliexpressDeals.length ? `
-      <section class="section" style="padding-top:10px;">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>Live AliExpress Hot Deals (Updated Daily)</h2>
-              <p class="section-sub">Trending global gear synced directly via the AliExpress Affiliate API with daily verified pricing${aeSyncedDate ? ` (${escapeHtml(aeSyncedDate)})` : ""}.</p>
-            </div>
-            <a class="btn btn-outline btn-sm" href="./deals/index.html">Explore All ${aliexpressDeals.length} Deals &rarr;</a>
-          </div>
-          <div class="grid-4">
-            ${[aliexpressDeals[0], aliexpressDeals[3], aliexpressDeals[6], aliexpressDeals[9]].filter(Boolean).map((d) => aliexpressDealCard(d, aeSyncedDate)).join("")}
-          </div>
-        </div>
-      </section>` : ""}
 
       <section class="section">
         <div class="container">
@@ -988,6 +1008,21 @@ export function buildSite() {
             <span class="badge">Creator</span>
           </a>
 
+          ${aliexpressDeals.length ? `
+          <h3 style="margin:22px 0 10px;">Live AliExpress Hot Deals (Daily Prices)</h3>
+          <a class="hub-link" href="../deals/index.html">
+            <span>Browse All ${aliexpressDeals.length} Live AliExpress Deals</span>
+            <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">Live Deals</span>
+          </a>
+          ${[...aliexpressDeals].sort((a, b) => b.orders - a.orders).slice(0, 3).map((d) => {
+            const shortTitle = d.title.length > 56 ? `${d.title.slice(0, 53).trim()}...` : d.title;
+            return `
+            <a class="hub-link" href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="ae-${escapeHtml(d.id)}">
+              <span>${escapeHtml(shortTitle)}</span>
+              <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">${escapeHtml(d.salePrice)}</span>
+            </a>`;
+          }).join("")}` : ""}
+
           <h3 style="margin:22px 0 10px;">Top Hardware Picks (Amazon)</h3>
           ${products.slice(0, 4).map((p) => `
             <a class="hub-link" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}">
@@ -1210,6 +1245,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "Fanttik E1 Max Electric Screwdriver: 50 Magnetic Bits in One Pop-Up Case",
       link: `${cleanBase}/gear/fanttik-e1-max-screwdriver/`,
       desc: "200 RPM precision cordless driver with dual torque settings, 4 LEDs, USB-C charging, and 50 S2 steel bits for PCs and everyday tech."
+    },
+    {
+      img: "pin-18.jpg",
+      title: "60+ Live Tech, Desk & EDC Deals on AliExpress (Updated Daily)",
+      link: `${cleanBase}/deals/`,
+      desc: "Trending desk gear, 100W GaN chargers, precision tools, fitness equipment, and outdoor apparel with daily verified prices."
     }
   ];
 

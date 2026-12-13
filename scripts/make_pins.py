@@ -186,6 +186,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#B45309",
     ),
+    (
+        "pin-18.jpg",
+        "prod-ugreen-nexode-100w-gan.webp",
+        "LIVE DEALS",
+        "50+ Trending Desk, Tech & EDC Deals Updated Daily",
+        "Verified live USD prices & discounts across 5 departments",
+        "SHOP LIVE DEALS ->",
+        "#E11D48",
+    ),
 ]
 
 W, H = 1000, 1500

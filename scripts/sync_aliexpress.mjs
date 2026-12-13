@@ -10,13 +10,22 @@ const SECRETS_PATH = path.join(os.homedir(), ".gemini", "config", "secrets", "al
 const OUT_PATH = path.join(ROOT, "data", "aliexpress-deals.json");
 const API_URL = "https://api-sg.aliexpress.com/sync";
 
-const DEPARTMENTS = [
-  { category: "desk", categoryLabel: "Desk Gear", keywords: "monitor light bar desk setup" },
-  { category: "electronics", categoryLabel: "Electronics", keywords: "100w gan usb c charger" },
-  { category: "tools", categoryLabel: "Tools & EDC", keywords: "electric precision screwdriver" },
-  { category: "sports", categoryLabel: "Sports & Fitness", keywords: "mini massage gun fitness" },
-  { category: "apparel", categoryLabel: "Clothing & Apparel", keywords: "waterproof windbreaker rain jacket" }
+const QUERIES = [
+  { category: "desk", categoryLabel: "Desk Gear", keywords: "monitor light bar desk lamp" },
+  { category: "desk", categoryLabel: "Desk Gear", keywords: "ergonomic monitor arm laptop stand" },
+  { category: "desk", categoryLabel: "Desk Gear", keywords: "wireless mechanical keyboard mouse" },
+  { category: "electronics", categoryLabel: "Electronics", keywords: "100w gan usb c fast charger" },
+  { category: "electronics", categoryLabel: "Electronics", keywords: "usb c hub docking station 4k" },
+  { category: "electronics", categoryLabel: "Electronics", keywords: "anc wireless bluetooth headphones" },
+  { category: "tools", categoryLabel: "Tools & EDC", keywords: "electric precision screwdriver set" },
+  { category: "tools", categoryLabel: "Tools & EDC", keywords: "edc multitool pocket repair kit" },
+  { category: "sports", categoryLabel: "Sports & Fitness", keywords: "percussive massage gun muscle" },
+  { category: "sports", categoryLabel: "Sports & Fitness", keywords: "home gym resistance fitness workout" },
+  { category: "apparel", categoryLabel: "Clothing & Apparel", keywords: "waterproof rain jacket outdoor windbreaker" },
+  { category: "apparel", categoryLabel: "Clothing & Apparel", keywords: "heavyweight hoodie fleece jacket" }
 ];
+
+const NON_ENGLISH_RE = /\b(caricabatterie|ricarica|auricolari|cuffie|lampada|felpa|giacca|cacciavite|cavo|per|para|con|cargador|destornillador)\b/i;
 
 function signParams(params, appSecret) {
   const keys = Object.keys(params).filter((k) => k !== "sign" && params[k] !== undefined && params[k] !== "");
@@ -73,6 +82,13 @@ function formatPrice(val) {
   return `$${num.toFixed(2)}`;
 }
 
+function isCleanEnglishTitle(title) {
+  if (!title || title.length < 12) return false;
+  if (NON_ENGLISH_RE.test(title)) return false;
+  const asciiChars = (title.match(/[\x20-\x7E]/g) || []).length;
+  return asciiChars / title.length >= 0.92;
+}
+
 async function main() {
   if (!fs.existsSync(SECRETS_PATH)) {
     throw new Error(`Missing AliExpress credentials file at ${SECRETS_PATH}`);
@@ -86,14 +102,14 @@ async function main() {
   const deals = [];
   const errors = [];
 
-  for (const dept of DEPARTMENTS) {
+  for (const q of QUERIES) {
     const queryParams = {
-      keywords: dept.keywords,
+      keywords: q.keywords,
       tracking_id: creds.trackingId || "default",
       target_currency: "USD",
       target_language: "EN",
       page_no: "1",
-      page_size: "6",
+      page_size: "12",
       sort: "LAST_VOLUME_DESC"
     };
 
@@ -102,12 +118,12 @@ async function main() {
     let { error, products } = extractProducts(json, method);
 
     if (error || products.length === 0) {
-      if (error) errors.push(`${dept.category} (${method}): ${JSON.stringify(error)}`);
+      if (error) errors.push(`${q.keywords} (${method}): ${JSON.stringify(error)}`);
       method = "aliexpress.affiliate.product.query";
       json = await callAliExpress(method, queryParams, creds);
       const fallback = extractProducts(json, method);
       if (fallback.error) {
-        errors.push(`${dept.category} (${method}): ${JSON.stringify(fallback.error)}`);
+        errors.push(`${q.keywords} (${method}): ${JSON.stringify(fallback.error)}`);
         continue;
       }
       products = fallback.products;
@@ -115,20 +131,21 @@ async function main() {
 
     let kept = 0;
     for (const p of products) {
-      if (kept >= 3) break;
+      if (kept >= 5) break;
       const id = String(p.product_id || "");
+      const title = String(p.product_title || "").trim();
       const promo = String(p.promotion_link || "");
       const salePrice = formatPrice(p.target_sale_price || p.sale_price);
       const imageUrl = String(p.product_main_image_url || "");
-      if (!id || seen.has(id) || !promo || !salePrice || !imageUrl) continue;
+      if (!id || seen.has(id) || !promo || !salePrice || !imageUrl || !isCleanEnglishTitle(title)) continue;
 
       seen.add(id);
       const originalPrice = formatPrice(p.target_original_price || p.original_price);
       deals.push({
         id,
-        title: String(p.product_title || "").trim(),
-        category: dept.category,
-        categoryLabel: dept.categoryLabel,
+        title,
+        category: q.category,
+        categoryLabel: q.categoryLabel,
         salePrice,
         originalPrice: originalPrice && originalPrice !== salePrice ? originalPrice : "",
         discount: String(p.discount || "").trim(),
@@ -140,6 +157,15 @@ async function main() {
       kept++;
     }
   }
+
+  // Sort within each department by orders descending while preserving department order
+  const deptOrder = ["desk", "electronics", "tools", "sports", "apparel"];
+  deals.sort((a, b) => {
+    const da = deptOrder.indexOf(a.category);
+    const db = deptOrder.indexOf(b.category);
+    if (da !== db) return da - db;
+    return b.orders - a.orders;
+  });
 
   const payload = {
     updatedAt: new Date().toISOString(),
