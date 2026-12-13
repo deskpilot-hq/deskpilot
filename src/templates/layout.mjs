@@ -64,6 +64,7 @@ export function renderLayout({
 
   const navItems = [
     { key: "gear", label: "Desk Gear", href: `${root}gear/index.html` },
+    { key: "deals", label: "AliExpress Deals", href: `${root}deals/index.html` },
     { key: "software", label: "AI Stack", href: `${root}software/index.html` },
     { key: "kits", label: "Kits", href: `${root}kits/index.html` },
     { key: "guides", label: "Guides", href: `${root}guides/index.html` },
@@ -136,6 +137,7 @@ export function renderLayout({
           <strong style="color: var(--ink);">Explore</strong>
           <ul class="footer-links">
             <li><a href="${root}gear/index.html">Curated Desk Gear</a></li>
+            <li><a href="${root}deals/index.html">AliExpress Hot Deals</a></li>
             <li><a href="${root}software/index.html">AI &amp; SaaS Stack</a></li>
             <li><a href="${root}kits/index.html">Complete Setup Kits</a></li>
             <li><a href="${root}guides/index.html">Buying Guides</a></li>

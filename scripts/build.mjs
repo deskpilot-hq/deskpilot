@@ -69,6 +69,33 @@ function softwareCard(s, depth, config) {
   </article>`;
 }
 
+function aliexpressDealCard(d, syncedDate) {
+  const shortTitle = d.title.length > 74 ? `${d.title.slice(0, 71).trim()}...` : d.title;
+  const metaBits = [
+    d.orders ? `${Number(d.orders).toLocaleString("en-US")}+ orders` : "",
+    d.rating ? `${d.rating} positive` : ""
+  ].filter(Boolean).join(" · ");
+  return `
+  <article class="card" data-item-card data-cat="${escapeHtml(d.category)}" data-search="${escapeHtml(`${d.title} ${d.categoryLabel}`)}">
+    <a href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" class="card-photo" data-track-kind="aliexpress" data-track-id="ae-${escapeHtml(d.id)}">
+      <img src="${escapeHtml(d.imageUrl)}" alt="${escapeHtml(shortTitle)}" loading="lazy">
+      ${d.discount ? `<span class="photo-badge">-${escapeHtml(d.discount)} OFF</span>` : `<span class="photo-badge">Live Deal</span>`}
+    </a>
+    <div class="badge-row">
+      <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">${escapeHtml(d.categoryLabel)}</span>
+      ${metaBits ? `<span class="badge">${escapeHtml(metaBits)}</span>` : ""}
+    </div>
+    <h3><a href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" style="color:var(--ink);" data-track-kind="aliexpress" data-track-id="ae-${escapeHtml(d.id)}">${escapeHtml(shortTitle)}</a></h3>
+    <div class="price-box">
+      <span class="price-range">${escapeHtml(d.salePrice)}${d.originalPrice ? ` <s style="font-weight:500;color:var(--muted);font-size:0.8rem;">${escapeHtml(d.originalPrice)}</s>` : ""}</span>
+      <span class="price-note">Synced ${escapeHtml(syncedDate || "today")}</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-aliexpress btn-sm" href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="ae-${escapeHtml(d.id)}">Buy on AliExpress &rarr;</a>
+    </div>
+  </article>`;
+}
+
 function newsletterSection(depth) {
   const root = prefixForDepth(depth);
   return `
@@ -100,6 +127,10 @@ export function buildSite() {
   const software = readJson("data/software.json");
   const kits = readJson("data/kits.json");
   const guides = readJson("data/guides.json");
+  const aeDealsPath = path.join(ROOT, "data/aliexpress-deals.json");
+  const aeData = fs.existsSync(aeDealsPath) ? JSON.parse(fs.readFileSync(aeDealsPath, "utf8")) : { updatedAt: "", deals: [] };
+  const aliexpressDeals = Array.isArray(aeData.deals) ? aeData.deals : [];
+  const aeSyncedDate = aeData.updatedAt ? aeData.updatedAt.slice(0, 10) : "";
 
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.mkdirSync(path.join(DIST, "assets", "images"), { recursive: true });
@@ -304,6 +335,22 @@ export function buildSite() {
           </div>
         </div>
       </section>
+
+      ${aliexpressDeals.length ? `
+      <section class="section" style="padding-top:10px;">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Live AliExpress Hot Deals (Updated Daily)</h2>
+              <p class="section-sub">Trending global gear synced directly via the AliExpress Affiliate API with daily verified pricing${aeSyncedDate ? ` (${escapeHtml(aeSyncedDate)})` : ""}.</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="./deals/index.html">Explore All ${aliexpressDeals.length} Deals &rarr;</a>
+          </div>
+          <div class="grid-4">
+            ${[aliexpressDeals[0], aliexpressDeals[3], aliexpressDeals[6], aliexpressDeals[9]].filter(Boolean).map((d) => aliexpressDealCard(d, aeSyncedDate)).join("")}
+          </div>
+        </div>
+      </section>` : ""}
 
       <section class="section">
         <div class="container">
@@ -594,6 +641,48 @@ export function buildSite() {
       `
     });
   }
+
+  // 3b. Live AliExpress Deals Page (/deals/)
+  siteUrls.push("/deals/");
+  const aeCategories = Array.from(
+    new Map(aliexpressDeals.map((d) => [d.category, d.categoryLabel])).entries()
+  );
+  emitPage("deals/index.html", {
+    title: "Live AliExpress Hot Deals — Synced Daily",
+    description: "Trending desk gear, electronics, tools, fitness equipment, and apparel synced daily with live USD prices via the AliExpress Affiliate API.",
+    depth: 1,
+    activeNav: "deals",
+    canonicalPath: "/deals/",
+    bodyHtml: `
+      <section class="section">
+        <div class="container">
+          <div class="breadcrumbs"><a href="../index.html">Home</a> / AliExpress Deals</div>
+          <h1>Live AliExpress Hot Deals</h1>
+          <p class="lead">Trending products fetched directly from the AliExpress Affiliate API across all 5 DeskPilot departments${aeSyncedDate ? ` · Last synced: <strong>${escapeHtml(aeSyncedDate)}</strong>` : ""}.</p>
+          ${aliexpressDeals.length ? `
+            <div class="filter-bar">
+              <input class="input" id="dp-deals-search" type="search" placeholder="Search GaN chargers, monitor lights, screwdrivers, fitness..." aria-label="Search AliExpress deals">
+              <select id="dp-deals-cat" aria-label="Deal category">
+                <option value="all">All Departments</option>
+                ${aeCategories.map(([cat, label]) => `<option value="${escapeHtml(cat)}">${escapeHtml(label)}</option>`).join("\n                ")}
+              </select>
+              <span id="dp-filter-count" style="font-size:0.86rem;color:var(--muted);font-weight:600;"></span>
+            </div>
+            <div class="grid-3" id="dp-deals-grid">
+              ${aliexpressDeals.map((d) => aliexpressDealCard(d, aeSyncedDate)).join("")}
+            </div>
+          ` : `
+            <div class="card">
+              <h3>Global Deals Feed Ready</h3>
+              <p style="color:var(--muted);margin:0;">Direct AliExpress deals refresh automatically every day. Browse top global offers directly on AliExpress below:</p>
+              ${config.aliexpressUrl ? `<div class="card-actions"><a class="btn btn-aliexpress" href="${escapeHtml(config.aliexpressUrl)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="deals-fallback">Browse AliExpress Global Deals &rarr;</a></div>` : ""}
+            </div>
+          `}
+        </div>
+      </section>
+      ${newsletterSection(1)}
+    `
+  });
 
   // 4. Kits Index & Kit Pages
   siteUrls.push("/kits/");

@@ -90,6 +90,7 @@
   }
 
   initCatalogFilter("dp-gear-grid", "dp-gear-search", "dp-gear-cat", "dp-gear-tier");
+  initCatalogFilter("dp-deals-grid", "dp-deals-search", "dp-deals-cat", null);
   initCatalogFilter("dp-soft-grid", "dp-soft-search", "dp-soft-cat", null);
 
   // 4. 30-Second Setup & AI Stack Finder Quiz
