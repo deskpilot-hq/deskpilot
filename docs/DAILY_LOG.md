@@ -34,3 +34,11 @@
 - **Live Deals Page:** https://deskpilot-hq.github.io/deskpilot/deals/
 - **Video Pipeline:** 3 animated 9:16 `Veo 3.1 - Lite` scenes assembled (`1080x1920`, `-14.1 LUFS` voiceover, `DeskPilot / Link in Pinned Comment` end card, bold burned-in captions)
 - **YouTube Short #4 Published Live:** https://youtu.be/Fj9efdXWzS4 (DeskPilot channel `deskpilot`, first comment posted)
+
+## Day 5 / Sports & Fitness Rotation (2026-12-13)
+- **Live Health Check:** 8/8 live endpoints healthy | Sitemap URLs: 51 | Pinterest RSS Pins: 19
+- **New Product Added:** UREVO Strol 2E 2-in-1 Under Desk Folding Treadmill (`sports`)
+- **Live Product Page:** https://deskpilot-hq.github.io/deskpilot/gear/urevo-strol-2e-walking-pad/
+- **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot-hq.github.io/deskpilot/deals/)
+- **Pinterest Auto-Publish Pin:** `pin-19.jpg` added to `pinterest-feed.xml` (52 total HTML pages verified)
+- **YouTube Short #5 Published Live:** https://youtu.be/f1wDO6CadyE (3 animated `Veo 3.1 - Lite` scenes, Kokoro `am_michael` voiceover, `-14.1 LUFS`, bold captions + first comment posted on `deskpilot`)
