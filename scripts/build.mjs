@@ -97,7 +97,7 @@ function aliexpressDealCard(d, syncedDate) {
   return `
   <article class="card" data-item-card data-cat="${escapeHtml(d.category)}" data-search="${escapeHtml(`${d.title} ${d.categoryLabel}`)}">
     <a href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" class="card-photo" data-track-kind="aliexpress" data-track-id="ae-${escapeHtml(d.id)}">
-      <img src="${escapeHtml(d.imageUrl)}" alt="${escapeHtml(shortTitle)}" loading="lazy">
+      <img src="${escapeHtml(d.imageUrl)}" alt="${escapeHtml(shortTitle)}" referrerpolicy="no-referrer" loading="lazy">
       ${d.discount ? `<span class="photo-badge">-${escapeHtml(d.discount)} OFF</span>` : `<span class="photo-badge">Live Deal</span>`}
     </a>
     <div class="badge-row">
