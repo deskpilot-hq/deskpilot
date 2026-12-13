@@ -28,3 +28,9 @@
 - **Live Product Page:** https://deskpilot-hq.github.io/deskpilot/gear/fanttik-e1-max-screwdriver/
 - **Pinterest Auto-Publish Pin:** `pin-17.jpg` added to `pinterest-feed.xml` (56 total HTML pages verified)
 - **YouTube Short #3 Published Live:** https://youtu.be/8mo64V4631U (0-credit Flow images + FFmpeg Ken Burns, bold captions + pinned-ready product link comment posted)
+
+## Day 4 / AliExpress Animated Short #4 (2026-12-13)
+- **Spotlight Product:** Portable Percussion Massage Gun (`ae-1005011859639485`, AliExpress live deal `$18.91`, 50% off)
+- **Live Deals Page:** https://deskpilot-hq.github.io/deskpilot/deals/
+- **Video Pipeline:** 3 animated 9:16 `Veo 3.1 - Lite` scenes assembled (`1080x1920`, `-14.1 LUFS` voiceover, `DeskPilot / Link in Pinned Comment` end card, bold burned-in captions)
+- **YouTube Short #4 Published Live:** https://youtu.be/Fj9efdXWzS4 (DeskPilot channel `deskpilot`, first comment posted)
