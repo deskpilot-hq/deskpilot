@@ -58,6 +58,10 @@ export function renderLayout({
     ? `<meta name="p:domain_verify" content="${escapeHtml(config.pinterestVerifyCode)}">`
     : "";
 
+  const impactVerifyMeta = config.impactVerifyCode
+    ? `<meta name='impact-site-verification' value='${escapeHtml(config.impactVerifyCode)}'>`
+    : "";
+
   const navItems = [
     { key: "gear", label: "Desk Gear", href: `${root}gear/index.html` },
     { key: "software", label: "AI Stack", href: `${root}software/index.html` },
@@ -85,6 +89,7 @@ export function renderLayout({
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <link rel="stylesheet" href="${root}assets/main.css">
   ${pinterestVerifyMeta}
+  ${impactVerifyMeta}
   ${ldScripts}
   ${analyticsScript}
   ${gaScript}
