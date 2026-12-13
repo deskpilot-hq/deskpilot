@@ -299,6 +299,12 @@ h3 { font-size: 1.15rem; margin-bottom: 8px; }
   box-shadow: 0 8px 18px rgba(124, 58, 237, 0.24);
 }
 .btn-saas:hover { box-shadow: 0 12px 24px rgba(124, 58, 237, 0.36); color: #fff; }
+.btn-aliexpress {
+  background: linear-gradient(135deg, #F43F5E, #FB7185);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(244, 63, 94, 0.22);
+}
+.btn-aliexpress:hover { box-shadow: 0 12px 24px rgba(244, 63, 94, 0.34); color: #fff; }
 .btn-outline {
   background: rgba(255, 255, 255, 0.9);
   border-color: #DDD6FE;

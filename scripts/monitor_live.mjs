@@ -27,7 +27,7 @@ const checks = [
       config.saasLinks?.customgpt?.url || ""
     ].filter(Boolean)
   },
-  { path: "/links/", mustContain: [amazonTagParam] },
+  { path: "/links/", mustContain: [amazonTagParam, ...(config.aliexpressUrl ? [config.aliexpressUrl] : [])] },
   { path: "/finder/", mustContain: ["Setup Finder"] },
   { path: "/sitemap.xml", mustContain: ["<urlset", "<loc>"] },
   { path: "/pinterest-feed.xml", mustContain: ['<rss version="2.0"', "<item>"] },

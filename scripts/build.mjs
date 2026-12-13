@@ -438,6 +438,7 @@ export function buildSite() {
                 </div>
                 <div class="btn-row">
                   <a class="btn btn-amazon" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}">Check Current Price on Amazon &rarr;</a>
+                  ${config.aliexpressUrl ? `<a class="btn btn-aliexpress" href="${escapeHtml(config.aliexpressUrl)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="${escapeHtml(p.id)}">Global Deals on AliExpress &rarr;</a>` : ""}
                   <a class="btn btn-outline" href="../../finder/index.html">Match With My Setup</a>
                 </div>
                 <p style="font-size:0.8rem;color:var(--muted);margin-top:10px;">As an Amazon Associate, ${escapeHtml(config.brand)} earns from qualifying purchases. Click through to view live Amazon pricing and Prime availability.</p>
@@ -905,6 +906,11 @@ export function buildSite() {
               <span class="badge badge-amber">${escapeHtml(p.tierLabel)}</span>
             </a>
           `).join("")}
+          ${config.aliexpressUrl ? `
+          <a class="hub-link" href="${escapeHtml(config.aliexpressUrl)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="global-deals">
+            <span>Shop Global Tech &amp; Desk Deals on AliExpress</span>
+            <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">AliExpress</span>
+          </a>` : ""}
 
           <h3 style="margin:22px 0 10px;">Featured AI &amp; SaaS Stack</h3>
           ${software.slice(0, 4).map((s) => `
@@ -1007,7 +1013,7 @@ export function buildSite() {
           <div class="amazon-required" style="margin:18px 0;">
             As an Amazon Associate, ${escapeHtml(config.brand)} earns from qualifying purchases.
           </div>
-          <p>${escapeHtml(config.brand)} is a reader-supported publication. When you click on links to Amazon or software partners (including AI, productivity, newsletter, and security platforms) and make a qualifying purchase or subscription, we may receive an affiliate commission at zero additional cost to you.</p>
+          <p>${escapeHtml(config.brand)} is a reader-supported publication. When you click on links to Amazon, AliExpress, or software partners (including AI, productivity, newsletter, and security platforms) and make a qualifying purchase or subscription, we may receive an affiliate commission at zero additional cost to you.</p>
           <h2>Pricing &amp; Availability Notice</h2>
           <p>Because merchant pricing and promotions change frequently, ${escapeHtml(config.brand)} uses general budget tiers ($, $$, $$$) rather than static price quotes. Always verify live pricing, shipping, and subscription terms directly on the merchant's checkout page before purchasing.</p>
         </div>
