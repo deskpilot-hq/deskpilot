@@ -42,3 +42,9 @@
 - **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot-hq.github.io/deskpilot/deals/)
 - **Pinterest Auto-Publish Pin:** `pin-19.jpg` added to `pinterest-feed.xml` (52 total HTML pages verified)
 - **YouTube Short #5 Published Live:** https://youtu.be/f1wDO6CadyE (3 animated `Veo 3.1 - Lite` scenes, Kokoro `am_michael` voiceover, `-14.1 LUFS`, bold captions + first comment posted on `deskpilot`)
+
+## Day 6 / Desk Gear Rotation — AliExpress Short #6 (2026-12-13)
+- **Spotlight Product:** HOMEFISH 50cm Monitor Light Bar (`ae-1005007805766024`, `desk`, AliExpress live deal `$16.55`, 52% off)
+- **Live Deals Page:** https://deskpilot-hq.github.io/deskpilot/deals/
+- **Video Pipeline:** 3 animated 9:16 `Veo 3.1 - Lite` scenes assembled (`1080x1920`, `-14.1 LUFS` Kokoro `am_michael` voiceover, `DeskPilot / Link in Pinned Comment` end card, bold burned-in captions)
+- **YouTube Short #6 Published Live:** https://youtu.be/P1pzcmRlmFo (DeskPilot channel `deskpilot`, first comment posted)
