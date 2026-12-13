@@ -15,37 +15,13 @@
   "impactVerifyCode": "55b7522c-ac09-4584-a098-af1ba88cad21",
   "social": {
     "pinterest": "https://www.pinterest.com/",
-    "youtube": "https://www.youtube.com/",
+    "youtube": "https://www.youtube.com/@deskpilot-hq",
     "x": "https://x.com/"
   },
   "saasLinks": {
     "elevenlabs": {
       "url": "https://try.elevenlabs.io/5giqtor6yufx",
       "placeholder": false
-    },
-    "descript": {
-      "url": "https://www.descript.com/?utm_source=deskpilot",
-      "placeholder": true
-    },
-    "notion": {
-      "url": "https://www.notion.so/?utm_source=deskpilot",
-      "placeholder": true
-    },
-    "beehiiv": {
-      "url": "https://www.beehiiv.com/?utm_source=deskpilot",
-      "placeholder": true
-    },
-    "writesonic": {
-      "url": "https://writesonic.com/?utm_source=deskpilot",
-      "placeholder": true
-    },
-    "nordvpn": {
-      "url": "https://nordvpn.com/?utm_source=deskpilot",
-      "placeholder": true
-    },
-    "make": {
-      "url": "https://www.make.com/?utm_source=deskpilot",
-      "placeholder": true
     },
     "customgpt": {
       "url": "https://customgpt.ai/?fpr=also-2d2312",

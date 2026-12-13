@@ -1,0 +1,194 @@
+[
+  {
+    "id": "descript",
+    "slug": "descript",
+    "name": "Descript",
+    "category": "video-creation",
+    "categoryLabel": "Video & Podcast Editing",
+    "tagline": "Edit video and podcasts as easily as editing a text document",
+    "pricingModel": "Free plan available; Creator & Pro monthly subscriptions",
+    "badge": "Time Saver",
+    "bestFor": "YouTubers, podcasters, and screen-recording educators who hate complex timelines",
+    "summary": "Transcribes your footage automatically so deleting filler words ('um', 'uh'), cutting pauses, adding animated captions, and applying Studio Sound takes minutes instead of hours.",
+    "pros": [
+      "One-click Studio Sound makes budget USB mics sound close to treated studios",
+      "Automatic word-level captions tailored for YouTube Shorts and Reels",
+      "Delete text in the transcript to cut the matching video clip instantly"
+    ],
+    "cons": [
+      "Heavy multi-cam 4K color grading still belongs in DaVinci Resolve",
+      "Requires steady internet connection for cloud transcription sync"
+    ],
+    "useCases": [
+      "Cutting 20-minute raw desk tours into tight 60-second Shorts",
+      "Cleaning room echo from dynamic microphone recordings",
+      "Exporting vertical 9:16 clips with burned-in readable subtitles"
+    ],
+    "ctaText": "Start Editing with Descript",
+    "priceHint": "Free tier · Paid from ~$16/mo",
+    "illustrationType": "video",
+    "keywords": ["video", "edit", "podcast", "captions", "shorts", "youtube", "studio sound", "descript"],
+    "pairedProductIds": ["fifine-k688-mic", "elgato-key-light-air", "logitech-mx-master-3s"],
+    "_ownerNote": "15% recurring commission for 12 months."
+  },
+  {
+    "id": "notion",
+    "slug": "notion",
+    "name": "Notion + Notion AI",
+    "category": "workspace",
+    "categoryLabel": "Workspace & Knowledge",
+    "tagline": "All-in-one workspace for content calendars, SOPs, and client hubs",
+    "pricingModel": "Generous free personal plan; Plus/Business & AI add-on",
+    "badge": "Operating System",
+    "bestFor": "Organizing affiliate content pipelines, gear wishlists, and remote team docs",
+    "summary": "Combines notes, relational databases, kanban boards, and AI summaries into one flexible headquarters so your scripts, product links, and analytics live in a single searchable hub.",
+    "pros": [
+      "Free tier handles almost everything a solo creator needs on Day 1",
+      "Template marketplace turns new workflows live in 60 seconds",
+      "Seamless sync across desktop, tablet, and mobile"
+    ],
+    "cons": [
+      "Easy to over-engineer complex dashboards instead of shipping",
+      "Offline mobile editing remains limited"
+    ],
+    "useCases": [
+      "Tracking YouTube Shorts, Pinterest pins, and review drafts",
+      "Storing sponsor specs, brand kits, and hardware serial numbers",
+      "Summarizing research notes into clean video outlines"
+    ],
+    "ctaText": "Launch Notion Free",
+    "priceHint": "Free personal · Plus ~$10/mo",
+    "illustrationType": "workspace",
+    "keywords": ["notion", "productivity", "notes", "calendar", "planning", "workspace", "remote", "organization"],
+    "pairedProductIds": ["keychron-k2-pro", "orbitkey-desk-mat", "huanuo-dual-monitor-arm"],
+    "_ownerNote": "High recurring/bounty partner payouts via Notion Affiliate Program (PartnerStack)."
+  },
+  {
+    "id": "beehiiv",
+    "slug": "beehiiv",
+    "name": "beehiiv",
+    "category": "growth-email",
+    "categoryLabel": "Newsletter & Audience",
+    "tagline": "Modern newsletter platform built for creator growth and monetization",
+    "pricingModel": "Free up to 2,500 subscribers; Scale & Max paid tiers",
+    "badge": "Best Audience Asset",
+    "bestFor": "Turning transient social traffic into an owned weekly email list",
+    "summary": "Lets creators launch a fast newsletter with built-in referral growth loops, clean landing pages, and ad-network monetization—so you never depend 100% on social algorithms.",
+    "pros": [
+      "Free tier supports up to 2,500 subscribers with custom web archive",
+      "Built-in Boosts and Ad Network create an extra income stream",
+      "Clean, modern email templates with zero code required"
+    ],
+    "cons": [
+      "Advanced automation sequences require paid Scale plan",
+      "Less suited for heavy e-commerce cart-abandonment flows"
+    ],
+    "useCases": [
+      "Delivering weekly 'Desk Upgrade + AI Tool' roundups",
+      "Sending automated starter checklists to new site leads",
+      "Cross-promoting affiliate gear inside high-open-rate digests"
+    ],
+    "ctaText": "Start Your Newsletter Free",
+    "priceHint": "Free up to 2,500 subs",
+    "illustrationType": "newsletter",
+    "keywords": ["newsletter", "email", "audience", "beehiiv", "growth", "monetize", "marketing"],
+    "pairedProductIds": ["orbitkey-desk-mat", "anker-555-usbc-hub"],
+    "_ownerNote": "50% recurring commission for 12 months via PartnerStack — one of the best SaaS affiliate payouts."
+  },
+  {
+    "id": "writesonic",
+    "slug": "writesonic",
+    "name": "Writesonic",
+    "category": "ai-writing",
+    "categoryLabel": "AI SEO & Writing",
+    "tagline": "Research-backed SEO articles, product comparisons, and landing copy",
+    "pricingModel": "Free trial available; tiered monthly creator & SEO plans",
+    "badge": "30% Partner Tier",
+    "bestFor": "Solopreneurs scaling SEO comparison blogs, YouTube descriptions, and pin copy",
+    "summary": "Blends live web research, competitor keyword analysis, and structured long-form drafting to accelerate comparison guides without sacrificing factual freshness.",
+    "pros": [
+      "Real-time SERP data keeps product specs and alternatives current",
+      "Built-in SEO scoring helps target low-competition buyer keywords",
+      "Fast repurposing from long blog guides into Shorts hooks and Pins"
+    ],
+    "cons": [
+      "Outputs still benefit from human editorial polish and personal verdicts",
+      "Higher word-volume plans cost more for multi-brand teams"
+    ],
+    "useCases": [
+      "Drafting structured 'Product A vs. Product B' buyer guides",
+      "Writing keyword-rich Pinterest pin descriptions in batches",
+      "Refreshing older articles with updated comparison tables"
+    ],
+    "ctaText": "Explore Writesonic",
+    "priceHint": "Free trial · Paid from ~$16/mo",
+    "illustrationType": "writing",
+    "keywords": ["writing", "seo", "blog", "content", "ai", "writesonic", "copywriting", "articles"],
+    "pairedProductIds": ["keychron-k2-pro", "quntis-monitor-light-bar"],
+    "_ownerNote": "30% lifetime recurring commission; beginner-friendly approval."
+  },
+  {
+    "id": "nordvpn",
+    "slug": "nordvpn",
+    "name": "NordVPN",
+    "category": "security",
+    "categoryLabel": "Remote Security",
+    "tagline": "Fast encrypted protection for remote workers and traveling nomads",
+    "pricingModel": "Discounted 1-year and 2-year plans with 30-day guarantee",
+    "badge": "Nomad Essential",
+    "bestFor": "Remote workers on public Wi-Fi, travelers, and privacy-focused builders",
+    "summary": "Secures cafe, airport, and coworking connections using WireGuard-based NordLynx speeds alongside built-in Threat Protection against malicious downloads and trackers.",
+    "pros": [
+      "Minimal speed drop thanks to NordLynx protocol—safe for 4K uploads",
+      "Protects up to 10 devices across laptop, phone, and tablet",
+      "Includes ad/malware tracker blocking on the go"
+    ],
+    "cons": [
+      "Best value requires 1–2 year upfront billing",
+      "Meshnet features take a quick setup for remote desktop access"
+    ],
+    "useCases": [
+      "Encrypting client logins on hotel and coffee-shop Wi-Fi",
+      "Testing geo-localized search results and affiliate storefronts",
+      "Backing up sensitive business workflows away from home"
+    ],
+    "ctaText": "Protect Your Setup with NordVPN",
+    "priceHint": "Deals from ~$3–$5/mo",
+    "illustrationType": "security",
+    "keywords": ["vpn", "security", "privacy", "wifi", "nomad", "travel", "remote", "nordvpn"],
+    "pairedProductIds": ["nexstand-k2-laptop-stand", "anker-555-usbc-hub", "flexispot-e7-standing-desk"],
+    "_ownerNote": "40%–100% initial + 30% recurring renewal commission; very high conversion."
+  },
+  {
+    "id": "make",
+    "slug": "make",
+    "name": "Make.com",
+    "category": "automation",
+    "categoryLabel": "Workflow Automation",
+    "tagline": "Visual no-code automation connecting forms, AI, Notion, and social tools",
+    "pricingModel": "Free tier (1,000 ops/month); paid plans from entry monthly tier",
+    "badge": "Automation Engine",
+    "bestFor": "Solopreneurs automating lead routing, content publishing, and admin busywork",
+    "summary": "Lets you drag-and-drop multi-step scenarios between 1,800+ apps—from turning a contact form lead into a Notion task and auto-drafting a response with AI.",
+    "pros": [
+      "Visual scenario builder handles branching logic far better than rigid lists",
+      "Generous free tier covers early automation experiments",
+      "Significantly more operations per dollar than legacy competitors"
+    ],
+    "cons": [
+      "Slight learning curve on JSON webhooks and routers",
+      "Error-handling branches should be tested before full autopilot"
+    ],
+    "useCases": [
+      "Auto-saving website inquiries into Notion + sending instant alerts",
+      "Generating social post drafts whenever a new guide is published",
+      "Syncing subscriber tags across newsletters and spreadsheets"
+    ],
+    "ctaText": "Automate Free with Make",
+    "priceHint": "Free 1k ops/mo · Paid from ~$9/mo",
+    "illustrationType": "automation",
+    "keywords": ["automation", "workflow", "nocode", "make", "zapier", "api", "productivity", "ai"],
+    "pairedProductIds": ["logitech-mx-master-3s", "keychron-k2-pro", "huanuo-dual-monitor-arm"],
+    "_ownerNote": "20%–35% recurring commission via Make Partner Program."
+  }
+]

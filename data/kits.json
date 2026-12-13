@@ -7,7 +7,7 @@
     "audience": "Remote Employees, Writers & Students",
     "budgetLabel": "Starter / Mid-Range",
     "heroTag": "Most Popular Blueprint",
-    "whyItWorks": "Instead of buying flashy RGB clutter, this blueprint solves the three biggest daily desk bottlenecks: neck posture, harsh overhead glare, and tangled charging cords—then pairs your physical space with a zero-friction Notion + Writesonic productivity engine.",
+    "whyItWorks": "Instead of buying flashy RGB clutter, this blueprint solves the three biggest daily desk bottlenecks: neck posture, harsh overhead glare, and tangled charging cords—then pairs your physical space with a CustomGPT.ai knowledge assistant and ElevenLabs audio workflow.",
     "productIds": [
       "quntis-monitor-light-bar",
       "huanuo-dual-monitor-arm",
@@ -15,14 +15,14 @@
       "orbitkey-desk-mat"
     ],
     "softwareIds": [
-      "notion",
-      "writesonic"
+      "customgpt",
+      "elevenlabs"
     ],
     "setupSteps": [
       "Clamp the HUANUO arm to lift your screens to eye level and pull monitor cords through the hidden channels.",
       "Mount the Quntis light bar on top of your primary display so your keyboard is evenly lit with zero screen glare.",
       "Lay down the Orbitkey Desk Mat and snap your daily USB-C charging cable into the magnetic anchor.",
-      "Connect your Keychron K2 Pro over Bluetooth and load a clean Notion weekly dashboard to start every workday in 10 seconds."
+      "Connect your Keychron K2 Pro over Bluetooth, deploy a CustomGPT.ai assistant over your docs, and turn written briefs into voice briefings with ElevenLabs."
     ],
     "pinterestHook": "5-Piece Minimalist Desk Upgrade That Eliminates Eye Strain & Clutter"
   },
@@ -30,11 +30,11 @@
     "slug": "creator-audio-video-studio",
     "image": "kit-creator-audio-video-studio.webp",
     "title": "The Faceless YouTube & Podcast Creator Kit",
-    "subtitle": "Broadcast-clean voiceovers, soft flattering lighting, and 3x faster editing",
+    "subtitle": "Broadcast-clean voiceovers, soft flattering lighting, and faster Shorts production",
     "audience": "YouTubers, Shorts Creators & Podcasters",
     "budgetLabel": "Creator Sweet Spot",
     "heroTag": "High-ROI Creator Stack",
-    "whyItWorks": "Viewers forgive basic cameras, but they click off bad audio in 3 seconds. This kit starts with a room-rejecting dynamic mic (FIFINE K688) and diffused key lighting, then automates narration and 9:16 caption editing through ElevenLabs + Descript.",
+    "whyItWorks": "Viewers forgive basic cameras, but they click off bad audio in 3 seconds. This kit starts with a room-rejecting dynamic mic (FIFINE K688) and diffused key lighting, then scales voiceovers, dubbing, and 24/7 audience Q&A with ElevenLabs and CustomGPT.ai.",
     "productIds": [
       "fifine-k688-mic",
       "elgato-key-light-air",
@@ -43,14 +43,13 @@
     ],
     "softwareIds": [
       "elevenlabs",
-      "descript",
-      "beehiiv"
+      "customgpt"
     ],
     "setupSteps": [
       "Position the FIFINE K688 3 inches off-axis from your mouth to keep breath plosives out and room echo invisible.",
       "Place the Elgato Key Light Air behind your monitor angled 45 degrees down at warm 4200K for natural on-camera skin tones.",
-      "Use the Logitech MX Master 3S thumb wheel to scrub transcripts in Descript and export vertical Shorts with burned-in captions.",
-      "Turn high-performing script drafts into multilingual Shorts with ElevenLabs and capture viewers into a weekly beehiiv newsletter."
+      "Use the Logitech MX Master 3S thumb wheel to scrub editing timelines smoothly across Premiere, DaVinci, or wide spreadsheets.",
+      "Generate studio-grade narration and multilingual dubs with ElevenLabs, and answer viewer or sponsor questions 24/7 with CustomGPT.ai."
     ],
     "pinterestHook": "Turn Any Corner Into a Studio: Gear + AI Stack for Solo Creators"
   },
@@ -58,11 +57,11 @@
     "slug": "ai-builder-workstation",
     "image": "kit-ai-builder-workstation.webp",
     "title": "The Solo AI Builder & Developer Stack",
-    "subtitle": "All-day ergonomic stamina paired with automated workflows and 24/7 AI support",
+    "subtitle": "All-day ergonomic stamina paired with studio voice AI and 24/7 customer support",
     "audience": "Indie Hackers, Developers & Solo Founders",
     "budgetLabel": "Pro Workstation",
     "heroTag": "Built for Scale",
-    "whyItWorks": "Long build sprints demand a wobble-free standing desk, tactile programmable keys, and zero-glare night lighting—combined with Make.com automation and CustomGPT agents so repetitive admin and visitor support run while you ship.",
+    "whyItWorks": "Long build sprints demand a wobble-free standing desk, tactile programmable keys, and zero-glare night lighting—combined with CustomGPT.ai agents and ElevenLabs voice generation so visitor support and product demos run while you ship.",
     "productIds": [
       "flexispot-e7-standing-desk",
       "shure-mv7-plus",
@@ -70,42 +69,40 @@
       "benq-screenbar-halo"
     ],
     "softwareIds": [
-      "make",
       "customgpt",
-      "notion"
+      "elevenlabs"
     ],
     "setupSteps": [
       "Save sitting and standing presets on the FlexiSpot E7 keypad and route power strips cleanly into an under-desk tray.",
       "Program QMK/VIA layer shortcuts on the Keychron K2 Pro for terminal commands and frequent prompt templates.",
-      "Connect form submissions and content updates inside Make.com to keep your Notion roadmap synced automatically.",
-      "Embed a CustomGPT support assistant on your landing pages so customer questions convert into leads round the clock."
+      "Embed a CustomGPT.ai support assistant trained on your documentation so customer questions convert into leads round the clock.",
+      "Use ElevenLabs to turn product changelogs and onboarding walkthroughs into crisp audio and video narrations in minutes."
     ],
-    "pinterestHook": "Inside the Solo AI Founder Desk: Hardware + No-Code Automation Stack"
+    "pinterestHook": "Inside the Solo AI Founder Desk: Hardware + AI Stack"
   },
   {
     "slug": "digital-nomad-pack",
     "image": "kit-digital-nomad-pack.webp",
     "title": "The Digital Nomad Portable Office Pack",
-    "subtitle": "Fits inside any carry-on while protecting posture, ports, and public Wi-Fi security",
+    "subtitle": "Fits inside any carry-on while protecting posture, ports, and remote productivity",
     "audience": "Traveling Freelancers & Remote Consultants",
     "budgetLabel": "Ultra-Compact Budget",
     "heroTag": "Carry-On Ready",
-    "whyItWorks": "Hunching over a laptop in cafes wrecks your neck and exposes client logins on open networks. Under 1.5 lbs of portable gear plus encrypted VPN and cloud workspace tools turns any hotel desk into a comfortable, secure office.",
+    "whyItWorks": "Hunching over a laptop in cafes wrecks your neck and slows client delivery. Under 1.5 lbs of portable gear paired with ElevenLabs voice narration and CustomGPT.ai client support lets you ship polished work from any hotel or coworking desk.",
     "productIds": [
       "nexstand-k2-laptop-stand",
       "anker-555-usbc-hub",
       "logitech-mx-master-3s"
     ],
     "softwareIds": [
-      "nordvpn",
-      "notion",
-      "beehiiv"
+      "elevenlabs",
+      "customgpt"
     ],
     "setupSteps": [
       "Pop open the Nexstand K2 so your laptop screen sits at eye level on any cafe or hotel table.",
       "Plug in the Anker 555 hub for instant HDMI display output, SD card transfers, and 85W pass-through charging.",
-      "Enable NordVPN auto-connect on untrusted Wi-Fi before logging into client dashboards or payment portals.",
-      "Keep all client deliverables in Notion and send your weekly newsletter updates via beehiiv from anywhere."
+      "Use ElevenLabs to record clean client voiceovers or Shorts narration on the road without packing a bulky studio mic.",
+      "Let CustomGPT.ai handle incoming client and website questions automatically across time zones."
     ],
     "pinterestHook": "Work From Anywhere Without Wrecking Your Neck (3-Gadget Travel Office)"
   }

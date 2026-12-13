@@ -310,11 +310,11 @@ export function buildSite() {
           <div class="section-head">
             <div>
               <h2>High-Leverage AI &amp; SaaS Stack</h2>
-              <p class="section-sub">Modern software tools to edit video faster, automate admin work, and grow an owned audience.</p>
+              <p class="section-sub">Curated AI voice narration and 24/7 AI assistant tools built for creators and solo builders.</p>
             </div>
             <a class="btn btn-outline btn-sm" href="./software/index.html">Explore All ${software.length} Tools &rarr;</a>
           </div>
-          <div class="grid-4">
+          <div class="${software.length <= 2 ? "grid-2" : software.length === 3 ? "grid-3" : "grid-4"}">
             ${software.slice(0, 4).map((s) => softwareCard(s, 0, config)).join("")}
           </div>
         </div>
@@ -486,9 +486,12 @@ export function buildSite() {
 
   // 3. Software Index & Pages
   siteUrls.push("/software/");
+  const softCategories = Array.from(
+    new Map(software.map((s) => [s.category, s.categoryLabel])).entries()
+  );
   emitPage("software/index.html", {
     title: "AI & SaaS Productivity Stack",
-    description: "Curated AI voice, transcript video editing, newsletter, SEO writing, automation, and security tools for remote builders.",
+    description: "Curated AI voice narration and 24/7 grounded AI support assistant tools for remote builders and creators.",
     depth: 1,
     activeNav: "software",
     canonicalPath: "/software/",
@@ -497,23 +500,16 @@ export function buildSite() {
         <div class="container">
           <div class="breadcrumbs"><a href="../index.html">Home</a> / AI Stack</div>
           <h1>AI &amp; SaaS Productivity Stack</h1>
-          <p class="lead">Every tool here solves a concrete bottleneck—from cleaning podcast audio and editing Shorts in text to automating lead workflows and securing remote Wi-Fi.</p>
+          <p class="lead">Every tool here solves a concrete bottleneck—from studio AI voiceovers and multilingual dubbing to 24/7 citation-backed customer assistants.</p>
           <div class="filter-bar">
-            <input class="input" id="dp-soft-search" type="search" placeholder="Search voice AI, video editing, newsletter, VPN, automation..." aria-label="Search software">
+            <input class="input" id="dp-soft-search" type="search" placeholder="Search voice AI, narration, AI agents, support..." aria-label="Search software">
             <select id="dp-soft-cat" aria-label="Software category">
               <option value="all">All Categories</option>
-              <option value="ai-audio">AI Voice &amp; Audio</option>
-              <option value="video-creation">Video &amp; Podcast Editing</option>
-              <option value="workspace">Workspace &amp; Knowledge</option>
-              <option value="growth-email">Newsletter &amp; Audience</option>
-              <option value="ai-writing">AI SEO &amp; Writing</option>
-              <option value="security">Remote Security</option>
-              <option value="automation">Workflow Automation</option>
-              <option value="ai-agents">AI Agents &amp; Support</option>
+              ${softCategories.map(([cat, label]) => `<option value="${escapeHtml(cat)}">${escapeHtml(label)}</option>`).join("\n              ")}
             </select>
             <span id="dp-filter-count" style="font-size:0.86rem;color:var(--muted);font-weight:600;"></span>
           </div>
-          <div class="grid-3" id="dp-soft-grid">
+          <div class="${software.length <= 2 ? "grid-2" : "grid-3"}" id="dp-soft-grid">
             ${software.map((s) => softwareCard(s, 1, config)).join("")}
           </div>
         </div>
@@ -917,6 +913,13 @@ export function buildSite() {
               <span class="badge badge-indigo">Try Tool</span>
             </a>
           `).join("")}
+
+          ${config.social?.youtube ? `
+          <h3 style="margin:22px 0 10px;">Official Channels</h3>
+          <a class="hub-link" href="${escapeHtml(config.social.youtube)}" target="_blank" rel="noopener">
+            <span>Follow DeskPilot on YouTube (@deskpilot-hq)</span>
+            <span class="badge badge-teal">YouTube</span>
+          </a>` : ""}
         </div>
       </section>
     `

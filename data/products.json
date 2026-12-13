@@ -31,7 +31,7 @@
     },
     "illustrationType": "lightbar",
     "keywords": ["monitor light", "eye strain", "glare", "lighting", "benq", "halo", "night", "desk lamp", "pro"],
-    "pairedSoftwareIds": ["notion", "descript"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "quntis-monitor-light-bar",
@@ -65,7 +65,7 @@
     },
     "illustrationType": "lightbar",
     "keywords": ["budget", "monitor light", "quntis", "lamp", "eye strain", "cheap", "starter"],
-    "pairedSoftwareIds": ["notion", "writesonic"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "logitech-mx-master-3s",
@@ -84,7 +84,7 @@
     "summary": "Sculpted ergonomic grip with quiet tactile clicks, an electromagnetic MagSpeed scroll wheel, and a horizontal thumb wheel built for timeline scrubbing and wide sheets.",
     "pros": [
       "90% quieter clicks ideal for calls and shared workspaces",
-      "Horizontal thumb wheel speeds up Descript, Premiere, and Excel workflows",
+      "Horizontal thumb wheel speeds up Premiere, DaVinci, and Excel workflows",
       "Pairs with up to 3 laptops/tablets and tracks on glass"
     ],
     "cons": [
@@ -99,7 +99,7 @@
     },
     "illustrationType": "mouse",
     "keywords": ["mouse", "ergonomic", "wireless", "logitech", "mx master", "editing", "productivity"],
-    "pairedSoftwareIds": ["descript", "make"]
+    "pairedSoftwareIds": ["elevenlabs", "customgpt"]
   },
   {
     "id": "keychron-k2-pro",
@@ -133,7 +133,7 @@
     },
     "illustrationType": "keyboard",
     "keywords": ["keyboard", "mechanical", "keychron", "typing", "coding", "writer", "mac", "windows"],
-    "pairedSoftwareIds": ["notion", "writesonic", "make"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "fifine-k688-mic",
@@ -167,7 +167,7 @@
     },
     "illustrationType": "mic",
     "keywords": ["mic", "microphone", "fifine", "podcast", "youtube", "voiceover", "budget", "audio", "shorts"],
-    "pairedSoftwareIds": ["descript", "elevenlabs"]
+    "pairedSoftwareIds": ["elevenlabs", "customgpt"]
   },
   {
     "id": "shure-mv7-plus",
@@ -201,7 +201,7 @@
     },
     "illustrationType": "mic",
     "keywords": ["mic", "microphone", "shure", "mv7", "podcast", "studio", "pro", "youtube", "creator"],
-    "pairedSoftwareIds": ["descript", "elevenlabs"]
+    "pairedSoftwareIds": ["elevenlabs", "customgpt"]
   },
   {
     "id": "huanuo-dual-monitor-arm",
@@ -235,7 +235,7 @@
     },
     "illustrationType": "arm",
     "keywords": ["monitor arm", "ergonomics", "neck pain", "posture", "cable", "dual monitor", "desk space"],
-    "pairedSoftwareIds": ["notion", "make"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "flexispot-e7-standing-desk",
@@ -269,7 +269,7 @@
     },
     "illustrationType": "desk",
     "keywords": ["standing desk", "flexispot", "back pain", "ergonomics", "pro", "workstation", "desk"],
-    "pairedSoftwareIds": ["notion", "nordvpn"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "anker-555-usbc-hub",
@@ -303,7 +303,7 @@
     },
     "illustrationType": "dock",
     "keywords": ["usb-c", "hub", "dock", "anker", "cable", "laptop", "nomad", "travel", "hdmi"],
-    "pairedSoftwareIds": ["nordvpn", "beehiiv"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "elgato-key-light-air",
@@ -337,7 +337,7 @@
     },
     "illustrationType": "light",
     "keywords": ["key light", "elgato", "camera", "webcam", "youtube", "streaming", "video", "lighting"],
-    "pairedSoftwareIds": ["descript", "beehiiv"]
+    "pairedSoftwareIds": ["elevenlabs", "customgpt"]
   },
   {
     "id": "nexstand-k2-laptop-stand",
@@ -371,7 +371,7 @@
     },
     "illustrationType": "stand",
     "keywords": ["laptop stand", "portable", "nomad", "travel", "ergonomics", "neck", "budget", "nexstand"],
-    "pairedSoftwareIds": ["nordvpn", "notion"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "orbitkey-desk-mat",
@@ -405,7 +405,7 @@
     },
     "illustrationType": "mat",
     "keywords": ["desk mat", "minimalist", "cable management", "aesthetic", "orbitkey", "clean desk"],
-    "pairedSoftwareIds": ["notion", "beehiiv"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "sony-wh1000xm5",
@@ -439,7 +439,7 @@
     },
     "illustrationType": "ai-voice",
     "keywords": ["headphones", "sony", "electronics", "anc", "noise canceling", "audio", "travel", "wireless"],
-    "pairedSoftwareIds": ["elevenlabs", "descript"]
+    "pairedSoftwareIds": ["elevenlabs", "customgpt"]
   },
   {
     "id": "anker-prime-power-bank",
@@ -473,7 +473,7 @@
     },
     "illustrationType": "dock",
     "keywords": ["power bank", "anker", "electronics", "charger", "laptop", "travel", "usb-c", "battery"],
-    "pairedSoftwareIds": ["nordvpn", "notion"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "columbia-watertight-jacket",
@@ -507,7 +507,7 @@
     },
     "illustrationType": "stand",
     "keywords": ["jacket", "clothing", "apparel", "rain jacket", "columbia", "outdoor", "commute", "waterproof"],
-    "pairedSoftwareIds": ["nordvpn", "notion"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "carhartt-heavyweight-tee",
@@ -541,7 +541,7 @@
     },
     "illustrationType": "stand",
     "keywords": ["t-shirt", "shirt", "clothing", "apparel", "carhartt", "casual", "cotton", "wear"],
-    "pairedSoftwareIds": ["notion", "beehiiv"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "dewalt-20v-cordless-drill",
@@ -575,7 +575,7 @@
     },
     "illustrationType": "desk",
     "keywords": ["drill", "tools", "dewalt", "diy", "home improvement", "hardware", "assembly", "cordless"],
-    "pairedSoftwareIds": ["notion", "make"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "ifixit-pro-tech-toolkit",
@@ -609,7 +609,7 @@
     },
     "illustrationType": "dock",
     "keywords": ["toolkit", "tools", "ifixit", "repair", "screwdriver", "electronics", "laptop", "edc"],
-    "pairedSoftwareIds": ["notion", "customgpt"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "bowflex-selecttech-552",
@@ -643,7 +643,7 @@
     },
     "illustrationType": "desk",
     "keywords": ["dumbbells", "bowflex", "sports", "fitness", "gym", "workout", "home gym", "strength"],
-    "pairedSoftwareIds": ["notion", "make"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "theragun-relief-massage",
@@ -677,7 +677,7 @@
     },
     "illustrationType": "mouse",
     "keywords": ["massage gun", "theragun", "sports", "fitness", "recovery", "gym", "shoulder pain", "muscle"],
-    "pairedSoftwareIds": ["notion", "nordvpn"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "ugreen-nexode-100w-gan",
@@ -711,7 +711,7 @@
     },
     "illustrationType": "dock",
     "keywords": ["charger", "ugreen", "gan", "100w", "usb-c", "electronics", "travel", "laptop", "backpack"],
-    "pairedSoftwareIds": ["nordvpn", "notion"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "carhartt-rain-defender-hoodie",
@@ -745,7 +745,7 @@
     },
     "illustrationType": "stand",
     "keywords": ["hoodie", "sweatshirt", "carhartt", "rain defender", "apparel", "clothing", "waterproof", "workwear"],
-    "pairedSoftwareIds": ["nordvpn", "notion"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   },
   {
     "id": "fanttik-e1-max-screwdriver",
@@ -779,6 +779,6 @@
     },
     "illustrationType": "dock",
     "keywords": ["screwdriver", "electric screwdriver", "fanttik", "tools", "edc", "pc build", "repair", "keyboard", "precision"],
-    "pairedSoftwareIds": ["notion", "customgpt"]
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]
