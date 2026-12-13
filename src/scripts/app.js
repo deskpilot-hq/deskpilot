@@ -12,7 +12,7 @@
     });
   }
 
-  // 2. Outbound Affiliate Click Tracker (local analytics)
+  // 2. Outbound Affiliate Click Tracker (local analytics + GA4 event)
   function trackClick(kind, id) {
     try {
       const key = "deskpilot_clicks";
@@ -21,6 +21,12 @@
       stats[k] = (stats[k] || 0) + 1;
       localStorage.setItem(key, JSON.stringify(stats));
     } catch (_) {}
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "affiliate_click", {
+        affiliate_kind: kind,
+        item_id: id
+      });
+    }
   }
 
   document.addEventListener("click", (e) => {
@@ -345,5 +351,60 @@
       contactStatus,
       `<div class="notice-ok">Request received! While we review custom notes, try our <a href="${root}finder/index.html" style="color:#115E59;text-decoration:underline;">30-Second Setup Finder</a> for instant gear + AI tool matches.</div>`
     );
+  }
+
+  // 7. Pastel UI Motion: Scroll Progress Bar, Header Elevation, Staggered Scroll Reveals & Subtle Card Tilt
+  const progressBar = document.createElement("div");
+  progressBar.className = "dp-scroll-progress";
+  document.body.prepend(progressBar);
+
+  const header = document.querySelector(".site-header");
+  function onScroll() {
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - doc.clientHeight;
+    const pct = max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0;
+    progressBar.style.width = `${pct}%`;
+    if (header) header.classList.toggle("scrolled", window.scrollY > 12);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const revealTargets = Array.from(
+    document.querySelectorAll(".card, .hero-panel, .stat-item, .faq-item, .hub-link, .newsletter-box, .quiz-card")
+  );
+
+  if (!prefersReduced && "IntersectionObserver" in window) {
+    revealTargets.forEach((el, idx) => {
+      el.classList.add("dp-reveal");
+      el.style.transitionDelay = `${(idx % 4) * 55}ms`;
+    });
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("dp-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+    );
+    revealTargets.forEach((el) => io.observe(el));
+  }
+
+  // Subtle 3D interactive tilt on desktop cards
+  if (!prefersReduced && window.matchMedia && window.matchMedia("(pointer: fine)").matches) {
+    document.querySelectorAll(".card").forEach((card) => {
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = `translateY(-6px) perspective(900px) rotateX(${(-y * 4).toFixed(2)}deg) rotateY(${(x * 4).toFixed(2)}deg)`;
+      });
+      card.addEventListener("mouseleave", () => {
+        card.style.transform = "";
+      });
+    });
   }
 })();
