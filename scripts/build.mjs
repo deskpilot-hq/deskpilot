@@ -920,6 +920,11 @@ export function buildSite() {
             <span>Follow DeskPilot on YouTube (@deskpilot-hq)</span>
             <span class="badge badge-teal">YouTube</span>
           </a>` : ""}
+          ${config.social?.pinterest ? `
+          <a class="hub-link" href="${escapeHtml(config.social.pinterest)}" target="_blank" rel="noopener">
+            <span>Follow DeskPilot on Pinterest (@alsoeverything001)</span>
+            <span class="badge badge-amber">Pinterest</span>
+          </a>` : ""}
         </div>
       </section>
     `
