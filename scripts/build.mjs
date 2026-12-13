@@ -1251,6 +1251,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "60+ Live Tech, Desk & EDC Deals on AliExpress (Updated Daily)",
       link: `${cleanBase}/deals/`,
       desc: "Trending desk gear, 100W GaN chargers, precision tools, fitness equipment, and outdoor apparel with daily verified prices."
+    },
+    {
+      img: "pin-19.jpg",
+      title: "UREVO Strol 2E 2-in-1 Under Desk Folding Treadmill (Sports & WFH)",
+      link: `${cleanBase}/gear/urevo-strol-2e-walking-pad/`,
+      desc: "2.25 HP quiet folding walking pad (0.6-6.2 MPH, 265 lb capacity) for daily steps under a standing desk and compact home cardio."
     }
   ];
 

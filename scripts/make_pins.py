@@ -195,6 +195,15 @@ PINS = [
         "SHOP LIVE DEALS ->",
         "#E11D48",
     ),
+    (
+        "pin-19.jpg",
+        "prod-urevo-strol-2e-walking-pad.webp",
+        "SPORTS & WFH",
+        "Hit 10,000 Steps While Working From Home With This 2-in-1 Pad",
+        "2.25 HP quiet under-desk treadmill up to 6.2 MPH & 265 lb capacity",
+        "CHECK LIVE PRICE ->",
+        "#0F766E",
+    ),
 ]
 
 W, H = 1000, 1500

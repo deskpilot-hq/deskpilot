@@ -780,5 +780,39 @@
     "illustrationType": "dock",
     "keywords": ["screwdriver", "electric screwdriver", "fanttik", "tools", "edc", "pc build", "repair", "keyboard", "precision"],
     "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "urevo-strol-2e-walking-pad",
+    "slug": "urevo-strol-2e-walking-pad",
+    "image": "prod-urevo-strol-2e-walking-pad.webp",
+    "approxRange": "Approx. $200 – $260",
+    "name": "UREVO Strol 2E 2-in-1 Under Desk Folding Treadmill",
+    "category": "sports",
+    "categoryLabel": "Sports & Fitness",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.7",
+    "badge": "WFH Fitness Pick",
+    "bestFor": "Getting 10,000 daily steps at a standing desk or evening indoor runs in small apartments",
+    "searchQuery": "UREVO Strol 2E 2-in-1 Under Desk Folding Treadmill",
+    "summary": "A slim 2-in-1 walking pad and folding running treadmill driven by a 2.25 HP quiet motor—gliding smoothly under a standing desk up to 4.0 MPH or raising its riser rail for 6.2 MPH workouts.",
+    "pros": [
+      "2-in-1 folding handlebar switches between quiet under-desk walking (0.6–4.0 MPH) and 6.2 MPH jogging",
+      "265 lb capacity with a compact 40.2\" x 15\" shock-absorbing deck that slides under beds or sofas",
+      "Front LED console and wireless remote track speed, time, distance, and calories without clutter"
+    ],
+    "cons": [
+      "15-inch belt width feels narrower than full-size gym treadmills when sprinting at top speed",
+      "Requires a standing desk or high countertop to walk hands-free during calls"
+    ],
+    "specs": {
+      "Motor": "2.25 HP peak quiet drive",
+      "Speed Range": "0.6 – 4.0 MPH walking | 0.6 – 6.2 MPH running",
+      "Weight Capacity": "265 lbs (120 kg)",
+      "Belt Size": "40.2\" L x 15\" W shock-absorbing deck"
+    },
+    "illustrationType": "desk",
+    "keywords": ["walking pad", "treadmill", "urevo", "under desk", "sports", "fitness", "cardio", "steps", "standing desk"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]
