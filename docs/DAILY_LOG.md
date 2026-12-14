@@ -48,3 +48,9 @@
 - **Live Deals Page:** https://deskpilot-hq.github.io/deskpilot/deals/
 - **Video Pipeline:** 3 animated 9:16 `Veo 3.1 - Lite` scenes assembled (`1080x1920`, `-14.1 LUFS` Kokoro `am_michael` voiceover, `DeskPilot / Link in Pinned Comment` end card, bold burned-in captions)
 - **YouTube Short #6 Published Live:** https://youtu.be/P1pzcmRlmFo (DeskPilot channel `deskpilot`, first comment posted)
+
+## Day 7 / Electronics Rotation — AliExpress Short #7 (2026-12-14)
+- **Spotlight Product:** 550W 7-in-1 GaN Charging Station with 100W Retractable USB-C Cable (`ae-1005011862114480`, `electronics`, AliExpress live deal `$54.78`, 60% off)
+- **Live Deals Page:** https://deskpilot-hq.github.io/deskpilot/deals/
+- **Video Pipeline:** 3 animated 9:16 `Veo 3.1 - Lite` scenes assembled (`1080x1920`, `-14.1 LUFS` Gemini `Puck` voiceover, `DeskPilot / Link in Pinned Comment` end card, bold burned-in captions)
+- **YouTube Short #7 Published Live:** https://youtu.be/akB5w6jfrws (DeskPilot channel `deskpilot`, first comment posted)
