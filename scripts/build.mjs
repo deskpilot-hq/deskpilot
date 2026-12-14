@@ -1335,6 +1335,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "UREVO Strol 2E 2-in-1 Under Desk Folding Treadmill (Sports & WFH)",
       link: `${cleanBase}/gear/urevo-strol-2e-walking-pad/`,
       desc: "2.25 HP quiet folding walking pad (0.6-6.2 MPH, 265 lb capacity) for daily steps under a standing desk and compact home cardio."
+    },
+    {
+      img: "pin-20.jpg",
+      title: "Elgato Stream Deck MK.2: 15 LCD Macro Keys for Fast Desk Workflows",
+      link: `${cleanBase}/gear/elgato-stream-deck-mk2/`,
+      desc: "Launch video edits, audio scenes, calls, and AI shortcuts in one tap with 15 customizable LCD keys and detachable USB-C."
     }
   ];
 

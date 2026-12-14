@@ -204,6 +204,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#0F766E",
     ),
+    (
+        "pin-20.jpg",
+        "prod-elgato-stream-deck-mk2.webp",
+        "DESK PERIPHERALS",
+        "15 LCD Macro Keys That Speed Up Your Entire Desk Workflow",
+        "Elgato Stream Deck MK.2 with detachable USB-C & app profiles",
+        "CHECK LIVE PRICE ->",
+        "#4338CA",
+    ),
 ]
 
 W, H = 1000, 1500

@@ -814,5 +814,39 @@
     "illustrationType": "desk",
     "keywords": ["walking pad", "treadmill", "urevo", "under desk", "sports", "fitness", "cardio", "steps", "standing desk"],
     "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "elgato-stream-deck-mk2",
+    "slug": "elgato-stream-deck-mk2",
+    "image": "prod-elgato-stream-deck-mk2.webp",
+    "approxRange": "Approx. $135 – $155",
+    "name": "Elgato Stream Deck MK.2 (15 Customizable LCD Keys)",
+    "category": "peripherals",
+    "categoryLabel": "Peripherals",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.8",
+    "badge": "Creator Workflow Pick",
+    "bestFor": "Launching macros, audio triggers, editing shortcuts, and AI prompts with one tactile tap",
+    "searchQuery": "Elgato Stream Deck MK.2 Studio Controller 15 Macro Keys",
+    "summary": "A compact 15-key tactile LCD studio controller on a detachable angled stand with USB-C connectivity—turning multi-step video editing, meeting, streaming, and AI workflows into instant single-button actions.",
+    "pros": [
+      "15 crisp customizable LCD keys swap icons automatically per app profile",
+      "Detachable USB-C cable and weighted non-slip angled desk stand keep setups clean",
+      "Huge plugin marketplace for OBS, Zoom, Spotify, DaVinci Resolve, and browser workflows"
+    ],
+    "cons": [
+      "Requires the free Elgato Stream Deck background app running on Windows or macOS",
+      "Fixed stand angle is non-adjustable compared to the original hinged stand"
+    ],
+    "specs": {
+      "Keys": "15 customizable LCD macro keys",
+      "Dimensions": "118 x 84 x 25 mm (4.6 x 3.3 x 1.0 in)",
+      "Weight": "145 g (270 g with detachable stand)",
+      "Interface": "USB 2.0 via detachable USB-C cable (Win 10+ / macOS 10.15+)"
+    },
+    "illustrationType": "keyboard",
+    "keywords": ["stream deck", "elgato", "macro pad", "peripherals", "creator", "shortcuts", "streaming", "productivity", "usb-c"],
+    "pairedSoftwareIds": ["elevenlabs", "customgpt"]
   }
 ]
