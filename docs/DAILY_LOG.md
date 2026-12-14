@@ -54,3 +54,11 @@
 - **Live Deals Page:** https://deskpilot-hq.github.io/deskpilot/deals/
 - **Video Pipeline:** 3 animated 9:16 `Veo 3.1 - Lite` scenes assembled (`1080x1920`, `-14.1 LUFS` Gemini `Puck` voiceover, `DeskPilot / Link in Pinned Comment` end card, bold burned-in captions)
 - **YouTube Short #7 Published Live:** https://youtu.be/akB5w6jfrws (DeskPilot channel `deskpilot`, first comment posted)
+
+## Day 8 / Desk Peripherals Rotation (2026-12-14)
+- **Live Health Check:** 9/9 live endpoints healthy | Sitemap URLs: 52 | Pinterest RSS Pins: 20
+- **New Product Added:** Elgato Stream Deck MK.2 (15 Customizable LCD Keys) (`peripherals`)
+- **Live Product Page:** https://deskpilot-hq.github.io/deskpilot/gear/elgato-stream-deck-mk2/
+- **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot-hq.github.io/deskpilot/deals/)
+- **Pinterest Auto-Publish Pin:** `pin-20.jpg` added to `pinterest-feed.xml` (53 total HTML pages verified)
+- **YouTube Short #8 Published Live:** https://youtu.be/Qjhr2Kz32Uc (3 animated `Veo 3.1 - Lite` scenes, Kokoro `am_michael` voiceover, `-14.2 LUFS`, bold captions + first comment posted on `deskpilot`)
