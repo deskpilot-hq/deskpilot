@@ -30,6 +30,7 @@ export function renderLayout({
   depth = 0,
   activeNav = "",
   canonicalPath = "/",
+  ogImage = "",
   jsonLd = [],
   config,
   catalogPayload,
@@ -39,6 +40,7 @@ export function renderLayout({
   const fullTitle = title.includes(config.brand) ? title : `${title} | ${config.brand}`;
   const cleanBase = (config.baseUrl || "https://YOUR-GITHUB-USERNAME.github.io/deskpilot").replace(/\/$/, "");
   const canonicalUrl = `${cleanBase}${canonicalPath}`;
+  const resolvedOgImage = ogImage || `${cleanBase}/assets/images/hero-desk.webp`;
 
   const ldScripts = (Array.isArray(jsonLd) ? jsonLd : [jsonLd])
     .filter(Boolean)
@@ -80,14 +82,17 @@ export function renderLayout({
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>${escapeHtml(fullTitle)}</title>
   <meta name="description" content="${escapeHtml(description)}">
+  <link rel="icon" type="image/svg+xml" href="${root}favicon.svg">
   <link rel="canonical" href="${escapeHtml(canonicalUrl)}">
   <meta property="og:type" content="website">
   <meta property="og:title" content="${escapeHtml(fullTitle)}">
   <meta property="og:description" content="${escapeHtml(description)}">
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}">
+  <meta property="og:image" content="${escapeHtml(resolvedOgImage)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(fullTitle)}">
   <meta name="twitter:description" content="${escapeHtml(description)}">
+  <meta name="twitter:image" content="${escapeHtml(resolvedOgImage)}">
   <link rel="stylesheet" href="${root}assets/main.css">
   ${pinterestVerifyMeta}
   ${impactVerifyMeta}
@@ -180,6 +185,7 @@ export function renderLayout({
       </div>
     </div>
     <div class="dp-chip-row">
+      <button type="button" class="dp-chip" data-ask="hot deals">Hot Deals</button>
       <button type="button" class="dp-chip" data-ask="best headphones">Headphones</button>
       <button type="button" class="dp-chip" data-ask="waterproof jacket">Apparel</button>
       <button type="button" class="dp-chip" data-ask="cordless drill">Tools</button>

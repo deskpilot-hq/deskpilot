@@ -44,14 +44,19 @@
     }
   };
 
-  // 3. Live Filtering on Gear & Software Catalog Pages
-  function initCatalogFilter(containerId, searchId, catId, tierId) {
+  // 3. Live Filtering & Sorting on Gear, Deals & Software Catalog Pages
+  function initCatalogFilter(containerId, searchId, catId, tierId, sortId) {
     const grid = document.getElementById(containerId);
     if (!grid) return;
     const searchEl = document.getElementById(searchId);
     const catEl = document.getElementById(catId);
-    const tierEl = document.getElementById(tierId);
+    const tierEl = tierId ? document.getElementById(tierId) : null;
+    const sortEl = sortId ? document.getElementById(sortId) : null;
+    const pillsRoot = containerId === "dp-deals-grid" ? document.getElementById("dp-deals-pills") : null;
     const countEl = document.getElementById("dp-filter-count");
+
+    const cards = Array.from(grid.querySelectorAll("[data-item-card]"));
+    cards.forEach((c, i) => c.setAttribute("data-orig-idx", String(i)));
 
     const params = new URLSearchParams(window.location.search);
     const urlCat = params.get("cat");
@@ -59,13 +64,31 @@
       catEl.value = urlCat;
     }
 
+    function syncPills() {
+      if (!pillsRoot || !catEl) return;
+      pillsRoot.querySelectorAll(".dp-filter-pill").forEach((pill) => {
+        pill.classList.toggle("active", pill.getAttribute("data-cat") === catEl.value);
+      });
+    }
+
     function applyFilter() {
       const q = (searchEl?.value || "").trim().toLowerCase();
       const cat = catEl?.value || "all";
       const tier = tierEl?.value || "all";
-      const cards = Array.from(grid.querySelectorAll("[data-item-card]"));
-      let visible = 0;
+      const sortMode = sortEl?.value || "featured";
 
+      if (sortEl) {
+        const sorted = [...cards].sort((a, b) => {
+          if (sortMode === "orders") return Number(b.getAttribute("data-orders") || 0) - Number(a.getAttribute("data-orders") || 0);
+          if (sortMode === "discount") return Number(b.getAttribute("data-discount") || 0) - Number(a.getAttribute("data-discount") || 0);
+          if (sortMode === "price-asc") return Number(a.getAttribute("data-price") || 0) - Number(b.getAttribute("data-price") || 0);
+          if (sortMode === "price-desc") return Number(b.getAttribute("data-price") || 0) - Number(a.getAttribute("data-price") || 0);
+          return Number(a.getAttribute("data-orig-idx") || 0) - Number(b.getAttribute("data-orig-idx") || 0);
+        });
+        sorted.forEach((c) => grid.appendChild(c));
+      }
+
+      let visible = 0;
       cards.forEach((card) => {
         const text = (card.getAttribute("data-search") || "").toLowerCase();
         const cardCat = card.getAttribute("data-cat") || "";
@@ -78,20 +101,29 @@
         if (show) visible++;
       });
 
+      syncPills();
       if (countEl) {
         countEl.textContent = `Showing ${visible} of ${cards.length}`;
       }
     }
 
+    pillsRoot?.addEventListener("click", (e) => {
+      const pill = e.target.closest(".dp-filter-pill");
+      if (!pill || !catEl) return;
+      catEl.value = pill.getAttribute("data-cat") || "all";
+      applyFilter();
+    });
+
     searchEl?.addEventListener("input", applyFilter);
     catEl?.addEventListener("change", applyFilter);
     tierEl?.addEventListener("change", applyFilter);
+    sortEl?.addEventListener("change", applyFilter);
     applyFilter();
   }
 
-  initCatalogFilter("dp-gear-grid", "dp-gear-search", "dp-gear-cat", "dp-gear-tier");
-  initCatalogFilter("dp-deals-grid", "dp-deals-search", "dp-deals-cat", null);
-  initCatalogFilter("dp-soft-grid", "dp-soft-search", "dp-soft-cat", null);
+  initCatalogFilter("dp-gear-grid", "dp-gear-search", "dp-gear-cat", "dp-gear-tier", null);
+  initCatalogFilter("dp-deals-grid", "dp-deals-search", "dp-deals-cat", null, "dp-deals-sort");
+  initCatalogFilter("dp-soft-grid", "dp-soft-search", "dp-soft-cat", null, null);
 
   // 4. 30-Second Setup & AI Stack Finder Quiz
   const quizRoot = document.getElementById("dp-quiz-root");
@@ -259,11 +291,24 @@
       })
       .filter((x) => x.score > 0);
 
-    const combined = [...prodHits, ...softHits].sort((a, b) => b.score - a.score).slice(0, 3);
+    const dealHits = (data.deals || [])
+      .map((d) => {
+        const hay = `${d.title} ${d.categoryLabel} aliexpress deal discount`.toLowerCase();
+        const isHotReq = q.includes("deal") || q.includes("hot") || q.includes("discount") || q.includes("aliexpress") || q.includes("cheap");
+        const tokenScore = tokens.reduce((acc, t) => acc + (hay.includes(t) ? 2 : 0), 0);
+        const popBoost = isHotReq && d.orders > 500 ? 2 : 0;
+        const score = tokenScore + popBoost;
+        return { kind: "deal", item: d, score };
+      })
+      .filter((x) => x.score > 0);
+
+    const combined = [...prodHits, ...softHits, ...dealHits]
+      .sort((a, b) => b.score - a.score || (b.item.orders || 0) - (a.item.orders || 0))
+      .slice(0, 4);
 
     if (combined.length === 0) {
       appendMsg(
-        `I didn't find an exact keyword match for "<em>${raw.replace(/</g, "&lt;")}</em>", but you can take our <a href="${root}finder/index.html"><strong>30-Second Setup Finder</strong></a> or submit a <a href="${root}contact/index.html">custom desk request</a>.`,
+        `I didn't find an exact keyword match for "<em>${raw.replace(/</g, "&lt;")}</em>", but you can browse <a href="${root}deals/index.html"><strong>Live AliExpress Deals</strong></a>, take our <a href="${root}finder/index.html"><strong>30-Second Setup Finder</strong></a>, or submit a <a href="${root}contact/index.html">custom desk request</a>.`,
         "bot"
       );
       return;
@@ -271,6 +316,12 @@
 
     const cards = combined
       .map(({ kind, item }) => {
+        if (kind === "deal") {
+          const shortTitle = item.title.length > 58 ? `${item.title.slice(0, 55).trim()}...` : item.title;
+          const priceStr = item.priceUsd ? "$" + Number(item.priceUsd).toFixed(2) : "Live Price";
+          const discStr = item.discPct ? ` (-${item.discPct}% OFF)` : "";
+          return `<a class="dp-mini-card" href="${item.url}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="ae-${item.id}"><strong>${shortTitle}</strong><span>AliExpress Live Deal · ${priceStr}${discStr}</span></a>`;
+        }
         const href = kind === "product" ? `${root}gear/${item.slug}/index.html` : `${root}software/${item.slug}/index.html`;
         const tag = kind === "product" ? `${item.tierLabel} · Amazon` : `${item.categoryLabel} · SaaS`;
         return `<a class="dp-mini-card" href="${href}"><strong>${item.name}</strong><span>${tag} — ${item.bestFor}</span></a>`;
@@ -360,12 +411,18 @@
   document.body.prepend(progressBar);
 
   const header = document.querySelector(".site-header");
+  const stickyCta = document.getElementById("dp-sticky-cta");
   function onScroll() {
     const doc = document.documentElement;
     const max = doc.scrollHeight - doc.clientHeight;
     const pct = max > 0 ? Math.min(100, (window.scrollY / max) * 100) : 0;
     progressBar.style.width = `${pct}%`;
     if (header) header.classList.toggle("scrolled", window.scrollY > 12);
+    if (stickyCta) {
+      const showSticky = window.scrollY > 360;
+      stickyCta.classList.toggle("visible", showSticky);
+      document.body.classList.toggle("has-sticky-cta", showSticky);
+    }
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();

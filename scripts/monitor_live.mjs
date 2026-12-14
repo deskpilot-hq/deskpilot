@@ -20,6 +20,7 @@ const checks = [
     ]
   },
   { path: "/gear/", mustContain: [amazonTagParam] },
+  { path: "/deals/", mustContain: ["Buy on AliExpress", "s.click.aliexpress.com"] },
   {
     path: "/software/",
     mustContain: [

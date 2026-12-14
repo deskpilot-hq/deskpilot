@@ -90,12 +90,15 @@ function pickFeaturedDeals(deals, limit = 8) {
 
 function aliexpressDealCard(d, syncedDate) {
   const shortTitle = d.title.length > 74 ? `${d.title.slice(0, 71).trim()}...` : d.title;
+  const priceNum = Number(String(d.salePrice || "").replace(/[^0-9.]/g, "")) || 0;
+  const discNum = Number(String(d.discount || "").replace(/[^0-9.]/g, "")) || 0;
+  const ordersNum = Number(d.orders || 0);
   const metaBits = [
     d.orders ? `${Number(d.orders).toLocaleString("en-US")}+ orders` : "",
     d.rating ? `${d.rating} positive` : ""
   ].filter(Boolean).join(" · ");
   return `
-  <article class="card" data-item-card data-cat="${escapeHtml(d.category)}" data-search="${escapeHtml(`${d.title} ${d.categoryLabel}`)}">
+  <article class="card" data-item-card data-cat="${escapeHtml(d.category)}" data-price="${priceNum}" data-discount="${discNum}" data-orders="${ordersNum}" data-search="${escapeHtml(`${d.title} ${d.categoryLabel}`)}">
     <a href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" class="card-photo" data-track-kind="aliexpress" data-track-id="ae-${escapeHtml(d.id)}">
       <img src="${escapeHtml(d.imageUrl)}" alt="${escapeHtml(shortTitle)}" referrerpolicy="no-referrer" loading="lazy">
       ${d.discount ? `<span class="photo-badge">-${escapeHtml(d.discount)} OFF</span>` : `<span class="photo-badge">Live Deal</span>`}
@@ -172,6 +175,10 @@ export function buildSite() {
     }
   }
   writeOut(".nojekyll", "");
+  writeOut(
+    "favicon.svg",
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#5EEAD4"/><stop offset="100%" stop-color="#818CF8"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#g)"/><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="800" font-size="26" fill="#1E1B4B">DP</text></svg>\n`
+  );
 
   const productById = Object.fromEntries(products.map((p) => [p.id, p]));
   const softwareById = Object.fromEntries(software.map((s) => [s.id, s]));
@@ -205,6 +212,16 @@ export function buildSite() {
       ctaText: s.ctaText,
       keywords: s.keywords,
       affiliateUrl: saasUrl(s, config)
+    })),
+    deals: aliexpressDeals.map((d) => ({
+      id: d.id,
+      title: d.title,
+      category: d.category,
+      categoryLabel: d.categoryLabel,
+      priceUsd: Number(String(d.salePrice || "").replace(/[^0-9.]/g, "")) || 0,
+      discPct: Number(String(d.discount || "").replace(/[^0-9.]/g, "")) || 0,
+      orders: Number(d.orders || 0),
+      url: d.promotionLink
     })),
     kits: kits.map((k) => ({ slug: k.slug, title: k.title }))
   };
@@ -465,12 +482,19 @@ export function buildSite() {
   for (const p of products) {
     siteUrls.push(`/gear/${p.slug}/`);
     const pairedTools = (p.pairedSoftwareIds || []).map((id) => softwareById[id]).filter(Boolean);
+    const aeDeptMap = { electronics: "electronics", apparel: "apparel", tools: "tools", sports: "sports" };
+    const mappedAeCat = aeDeptMap[p.category] || "desk";
+    const sameCat = products.filter((x) => x.id !== p.id && x.category === p.category);
+    const otherNewest = products.filter((x) => x.id !== p.id && x.category !== p.category).reverse();
+    const relatedGear = [...sameCat, ...otherNewest].slice(0, 3);
+    const ogImg = p.image ? `${cleanBase}/assets/images/${p.image}` : "";
     emitPage(`gear/${p.slug}/index.html`, {
       title: `${p.name} Review & Setup Guide`,
       description: `${p.summary} Best for: ${p.bestFor}.`,
       depth: 2,
       activeNav: "gear",
       canonicalPath: `/gear/${p.slug}/`,
+      ogImage: ogImg,
       jsonLd: [
         {
           "@context": "https://schema.org",
@@ -478,6 +502,7 @@ export function buildSite() {
           name: p.name,
           description: p.summary,
           category: p.categoryLabel,
+          ...(ogImg ? { image: ogImg } : {}),
           aggregateRating: {
             "@type": "AggregateRating",
             ratingValue: p.rating,
@@ -542,12 +567,37 @@ export function buildSite() {
             ${pairedTools.length ? `
               <h2>Recommended AI &amp; Software Pairing</h2>
               <p class="section-sub" style="margin-bottom:16px;">Pair this hardware with these tools for maximum daily output:</p>
-              <div class="grid-2">
+              <div class="grid-2" style="margin-bottom:28px;">
                 ${pairedTools.map((s) => softwareCard(s, 2, config)).join("")}
+              </div>
+            ` : ""}
+
+            ${aliexpressDeals.length ? `
+              <div class="dp-deals-banner">
+                <div>
+                  <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">Live Daily Price Sync</span>
+                  <h3 style="margin:6px 0 4px;">Compare Budget Alternatives in ${escapeHtml(p.categoryLabel)}</h3>
+                  <p style="margin:0;color:var(--muted);font-size:0.9rem;">Explore live-discounted accessories &amp; global offers updated daily via our AliExpress Deals Hub.</p>
+                </div>
+                <a class="btn btn-aliexpress btn-sm" href="../../deals/index.html?cat=${escapeHtml(mappedAeCat)}">View Live Deals &rarr;</a>
+              </div>
+            ` : ""}
+
+            ${relatedGear.length ? `
+              <h2>More Curated Gear to Explore</h2>
+              <div class="grid-3">
+                ${relatedGear.map((r) => productCard(r, 2, config)).join("")}
               </div>
             ` : ""}
           </div>
         </section>
+        <div class="dp-sticky-cta" id="dp-sticky-cta" aria-label="Quick purchase link">
+          <div class="dp-sticky-meta">
+            <strong>${escapeHtml(p.name)}</strong>
+            <span>${escapeHtml(p.approxRange || p.tierLabel)} · &#9733; ${escapeHtml(p.rating)}/5</span>
+          </div>
+          <a class="btn btn-amazon btn-sm" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}">Check Amazon &rarr;</a>
+        </div>
       `
     });
   }
@@ -658,6 +708,13 @@ export function buildSite() {
             ` : ""}
           </div>
         </section>
+        <div class="dp-sticky-cta" id="dp-sticky-cta" aria-label="Quick tool link">
+          <div class="dp-sticky-meta">
+            <strong>${escapeHtml(s.name)}</strong>
+            <span>${escapeHtml(s.categoryLabel)}</span>
+          </div>
+          <a class="btn btn-saas btn-sm" href="${escapeHtml(saasUrl(s, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="saas" data-track-id="${escapeHtml(s.id)}">${escapeHtml(s.ctaText)} &rarr;</a>
+        </div>
       `
     });
   }
@@ -680,11 +737,22 @@ export function buildSite() {
           <h1>Live AliExpress Hot Deals</h1>
           <p class="lead">Trending products fetched directly from the AliExpress Affiliate API across all 5 DeskPilot departments${aeSyncedDate ? ` · Last synced: <strong>${escapeHtml(aeSyncedDate)}</strong>` : ""}.</p>
           ${aliexpressDeals.length ? `
+            <div class="dp-pill-row" id="dp-deals-pills" aria-label="Quick department filters">
+              <button type="button" class="dp-filter-pill active" data-cat="all">All Deals (${aliexpressDeals.length})</button>
+              ${aeCategories.map(([cat, label]) => `<button type="button" class="dp-filter-pill" data-cat="${escapeHtml(cat)}">${escapeHtml(label)}</button>`).join("\n              ")}
+            </div>
             <div class="filter-bar">
               <input class="input" id="dp-deals-search" type="search" placeholder="Search GaN chargers, monitor lights, screwdrivers, fitness..." aria-label="Search AliExpress deals">
               <select id="dp-deals-cat" aria-label="Deal category">
                 <option value="all">All Departments</option>
                 ${aeCategories.map(([cat, label]) => `<option value="${escapeHtml(cat)}">${escapeHtml(label)}</option>`).join("\n                ")}
+              </select>
+              <select id="dp-deals-sort" aria-label="Sort deals">
+                <option value="featured">Sort: Featured</option>
+                <option value="orders">Most Popular (Orders)</option>
+                <option value="discount">Biggest Discount (%)</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
               </select>
               <span id="dp-filter-count" style="font-size:0.86rem;color:var(--muted);font-weight:600;"></span>
             </div>
@@ -753,6 +821,7 @@ export function buildSite() {
       depth: 2,
       activeNav: "kits",
       canonicalPath: `/kits/${k.slug}/`,
+      ogImage: k.image ? `${cleanBase}/assets/images/${k.image}` : "",
       bodyHtml: `
         <section class="section">
           <div class="container">
@@ -995,6 +1064,30 @@ export function buildSite() {
             <p style="color:var(--muted);margin:0;">Direct links from our YouTube Shorts, Reels &amp; Pinterest blueprints.</p>
           </div>
 
+          <h3 style="margin:10px 0 10px;">As Seen in Latest YouTube Shorts</h3>
+          ${aliexpressDeals.length ? `
+          <a class="hub-link" href="../deals/index.html" style="border-color:var(--rose-ink);background:linear-gradient(135deg,#FFF1F2,#FAF5FF);">
+            <span>Browse All ${aliexpressDeals.length} Live AliExpress Deals (Daily Prices)</span>
+            <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">Live Deals</span>
+          </a>` : ""}
+          ${[...products].slice(-4).reverse().map((p) => `
+            <a class="hub-link" href="../gear/${escapeHtml(p.slug)}/index.html">
+              <span>${escapeHtml(p.name)}</span>
+              <span class="badge badge-teal">Latest Pick</span>
+            </a>
+          `).join("")}
+
+          <h3 style="margin:22px 0 10px;">Top Selling Live AliExpress Deals</h3>
+          ${aliexpressDeals.length ? [...aliexpressDeals].sort((a, b) => b.orders - a.orders).slice(0, 4).map((d) => {
+            const shortTitle = d.title.length > 56 ? `${d.title.slice(0, 53).trim()}...` : d.title;
+            return `
+            <a class="hub-link" href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="ae-${escapeHtml(d.id)}">
+              <span>${escapeHtml(shortTitle)}</span>
+              <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">${escapeHtml(d.salePrice)}</span>
+            </a>`;
+          }).join("") : ""}
+
+          <h3 style="margin:22px 0 10px;">Setup Blueprints &amp; Finder</h3>
           <a class="hub-link" href="../finder/index.html">
             <span>30-Second Desk &amp; AI Setup Finder</span>
             <span class="badge badge-teal">Start Here</span>
@@ -1007,21 +1100,6 @@ export function buildSite() {
             <span>Faceless YouTube &amp; Shorts Studio Kit</span>
             <span class="badge">Creator</span>
           </a>
-
-          ${aliexpressDeals.length ? `
-          <h3 style="margin:22px 0 10px;">Live AliExpress Hot Deals (Daily Prices)</h3>
-          <a class="hub-link" href="../deals/index.html">
-            <span>Browse All ${aliexpressDeals.length} Live AliExpress Deals</span>
-            <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">Live Deals</span>
-          </a>
-          ${[...aliexpressDeals].sort((a, b) => b.orders - a.orders).slice(0, 3).map((d) => {
-            const shortTitle = d.title.length > 56 ? `${d.title.slice(0, 53).trim()}...` : d.title;
-            return `
-            <a class="hub-link" href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="ae-${escapeHtml(d.id)}">
-              <span>${escapeHtml(shortTitle)}</span>
-              <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">${escapeHtml(d.salePrice)}</span>
-            </a>`;
-          }).join("")}` : ""}
 
           <h3 style="margin:22px 0 10px;">Top Hardware Picks (Amazon)</h3>
           ${products.slice(0, 4).map((p) => `
