@@ -1341,6 +1341,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "Elgato Stream Deck MK.2: 15 LCD Macro Keys for Fast Desk Workflows",
       link: `${cleanBase}/gear/elgato-stream-deck-mk2/`,
       desc: "Launch video edits, audio scenes, calls, and AI shortcuts in one tap with 15 customizable LCD keys and detachable USB-C."
+    },
+    {
+      img: "pin-21.jpg",
+      title: "Anker MagGo 3-in-1 Foldable Qi2 Travel Charger (15W Fast Charging)",
+      link: `${cleanBase}/gear/anker-maggo-qi2-station/`,
+      desc: "Palm-sized foldable Qi2 15W phone, MFW Apple Watch, and earbud charging stand with a 40W USB-C wall charger included."
     }
   ];
 

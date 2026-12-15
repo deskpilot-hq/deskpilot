@@ -848,5 +848,39 @@
     "illustrationType": "keyboard",
     "keywords": ["stream deck", "elgato", "macro pad", "peripherals", "creator", "shortcuts", "streaming", "productivity", "usb-c"],
     "pairedSoftwareIds": ["elevenlabs", "customgpt"]
+  },
+  {
+    "id": "anker-maggo-qi2-station",
+    "slug": "anker-maggo-qi2-station",
+    "image": "prod-anker-maggo-qi2-station.webp",
+    "approxRange": "Approx. $85 – $110",
+    "name": "Anker MagGo 3-in-1 Foldable Wireless Charging Station (Qi2 15W)",
+    "category": "electronics",
+    "categoryLabel": "Electronics",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.8",
+    "badge": "Travel Tech Staple",
+    "bestFor": "Charging an iPhone, Apple Watch, and earbuds from one deck-of-cards travel cube",
+    "searchQuery": "Anker MagGo 3 in 1 Foldable Wireless Charging Station Qi2",
+    "summary": "An ultra-compact Qi2-certified 3-in-1 magnetic wireless charger that folds smaller than a deck of cards—delivering 15W MagSafe-compatible phone charging, fast MFW watch charging, and a 5W earbud pad with a 40W USB-C brick included.",
+    "pros": [
+      "Official Qi2 15W fast wireless charging pairs seamlessly with MagSafe iPhones",
+      "Certified Made-for-Watch (MFW) puck fast-charges Apple Watch alongside AirPods at 5W",
+      "Includes a 40W USB-C wall adapter and 5 ft USB-C cable inside a palm-sized 115g folding cube"
+    ],
+    "cons": [
+      "Requires magnetic MagSafe/Qi2 case alignment to stay locked in stand mode",
+      "Uses watch puck tuned for Apple Watch rather than WearOS round pucks"
+    ],
+    "specs": {
+      "Charging Outputs": "15W Qi2 Phone + 5W Apple Watch (MFW) + 5W Earbuds (25W total)",
+      "Folded Size": "71 x 64 x 31 mm (2.95 x 2.35 x 1.39 in)",
+      "Weight": "Approx. 115 g",
+      "Included In Box": "40W USB-C adapter + 5 ft (1.5 m) USB-C cable"
+    },
+    "illustrationType": "dock",
+    "keywords": ["anker", "maggo", "qi2", "wireless charger", "3-in-1", "electronics", "travel", "magsafe", "iphone"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]

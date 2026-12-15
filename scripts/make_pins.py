@@ -213,6 +213,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#4338CA",
     ),
+    (
+        "pin-21.jpg",
+        "prod-anker-maggo-qi2-station.webp",
+        "TRAVEL TECH",
+        "One Pocket Cube Charges Your Phone, Watch & Earbuds Fast",
+        "Anker MagGo 3-in-1 Qi2 15W foldable station + 40W USB-C brick",
+        "CHECK LIVE PRICE ->",
+        "#0F766E",
+    ),
 ]
 
 W, H = 1000, 1500
