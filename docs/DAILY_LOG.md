@@ -70,3 +70,8 @@
 - **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot-hq.github.io/deskpilot/deals/)
 - **Pinterest Auto-Publish Pin:** `pin-21.jpg` added to `pinterest-feed.xml` (54 total HTML pages verified)
 - **YouTube Short #9 Published Live:** https://youtu.be/-GLNrdD3jO0 (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14.1 LUFS`, bold captions + first comment posted on `deskpilot`)
+
+## Day 10 / Tools Rotation (2026-12-15)
+- **Featured AliExpress Deal:** `ae-1005006025572712` — Worx 4V Smart Cordless Electric Screwdriver Set (`tools`, salePrice: `$36.02`, 55% off `$80.72`)
+- **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
+- **YouTube Short #10 Published Live:** https://youtu.be/_bv2uRxXNws (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14 LUFS`, bold captions + first comment posted on `deskpilot`)
