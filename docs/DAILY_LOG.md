@@ -88,3 +88,8 @@
 - **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot-hq.github.io/deskpilot/deals/)
 - **Pinterest Auto-Publish Pin:** `pin-22.jpg` added to `pinterest-feed.xml` (55 total HTML pages verified)
 - **YouTube Short #12 Published Live:** https://youtu.be/-zOlKw-HzSw (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14.1 LUFS`, bold captions + first comment posted on `deskpilot`)
+
+## Day 13 / Desk Gear Rotation (2026-12-16)
+- **Featured AliExpress Deal:** `ae-1005006704249461` — MACHENIKE K500-B94 94-Key Hot-Swappable RGB Mechanical Keyboard (`desk`, salePrice: `$38.11`, 57% off `$90.66`)
+- **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
+- **YouTube Short #13 Published Live:** https://youtu.be/lBxa_Q1RBOo (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14.2 LUFS`, bold captions + first comment posted on `deskpilot`)
