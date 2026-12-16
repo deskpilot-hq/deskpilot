@@ -80,3 +80,11 @@
 - **Featured AliExpress Deal:** `ae-1005011742991543` — Heavy Duty Latex Resistance Bands (`sports`, salePrice: `$4.15`, 53% off `$9.03`)
 - **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
 - **YouTube Short #11 Published Live:** https://youtu.be/7atRSP2dKUo (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14 LUFS`, bold captions + first comment posted on `deskpilot`)
+
+## Day 12 / Apparel Rotation (2026-12-16)
+- **Live Health Check:** 9/9 live endpoints healthy | Sitemap URLs: 54 | Pinterest RSS Pins: 22
+- **New Product Added:** Columbia Steens Mountain 2.0 Full Zip Fleece Jacket (`apparel`)
+- **Live Product Page:** https://deskpilot-hq.github.io/deskpilot/gear/columbia-steens-mountain-fleece/
+- **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot-hq.github.io/deskpilot/deals/)
+- **Pinterest Auto-Publish Pin:** `pin-22.jpg` added to `pinterest-feed.xml` (55 total HTML pages verified)
+- **YouTube Short #12 Published Live:** https://youtu.be/-zOlKw-HzSw (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14.1 LUFS`, bold captions + first comment posted on `deskpilot`)
