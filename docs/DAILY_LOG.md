@@ -75,3 +75,8 @@
 - **Featured AliExpress Deal:** `ae-1005006025572712` — Worx 4V Smart Cordless Electric Screwdriver Set (`tools`, salePrice: `$36.02`, 55% off `$80.72`)
 - **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
 - **YouTube Short #10 Published Live:** https://youtu.be/_bv2uRxXNws (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14 LUFS`, bold captions + first comment posted on `deskpilot`)
+
+## Day 11 / Sports & Fitness Rotation (2026-12-16)
+- **Featured AliExpress Deal:** `ae-1005011742991543` — Heavy Duty Latex Resistance Bands (`sports`, salePrice: `$4.15`, 53% off `$9.03`)
+- **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
+- **YouTube Short #11 Published Live:** https://youtu.be/7atRSP2dKUo (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14 LUFS`, bold captions + first comment posted on `deskpilot`)
