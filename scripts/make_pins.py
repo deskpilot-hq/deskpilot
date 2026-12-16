@@ -222,6 +222,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#0F766E",
     ),
+    (
+        "pin-22.jpg",
+        "prod-columbia-steens-mountain-fleece.webp",
+        "APPAREL PICK",
+        "The Cozy 250g Fleece Layer Built for Chilly Offices & Travel",
+        "Columbia Steens Mountain 2.0 full-zip fleece with zip pockets",
+        "CHECK LIVE PRICE ->",
+        "#0F766E",
+    ),
 ]
 
 W, H = 1000, 1500

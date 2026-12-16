@@ -882,5 +882,39 @@
     "illustrationType": "dock",
     "keywords": ["anker", "maggo", "qi2", "wireless charger", "3-in-1", "electronics", "travel", "magsafe", "iphone"],
     "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "columbia-steens-mountain-fleece",
+    "slug": "columbia-steens-mountain-fleece",
+    "image": "prod-columbia-steens-mountain-fleece.webp",
+    "approxRange": "Approx. $35 – $55",
+    "name": "Columbia Steens Mountain 2.0 Full Zip Fleece Jacket",
+    "category": "apparel",
+    "categoryLabel": "Clothing & Apparel",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.8",
+    "badge": "Cold-Weather Staple",
+    "bestFor": "Chilly morning commutes, cool home offices, and lightweight breathable layering",
+    "searchQuery": "Columbia Men Steens Mountain 2.0 Full Zip Fleece Jacket",
+    "summary": "A classic regular-fit full-zip fleece jacket crafted from ultra-soft 250g MTR filament polyester fleece—locking in cozy warmth without heavy bulk and featuring zippered hand pockets plus an adjustable drawcord hem.",
+    "pros": [
+      "Soft 250 gsm MTR filament fleece warms quickly without feeling stiff or bulky",
+      "Two zippered hand-warmer pockets keep keys, cards, and earbuds secure on commutes",
+      "Versatile regular fit wears cleanly at a desk or layers smoothly under a waterproof rain shell"
+    ],
+    "cons": [
+      "Breathable fleece lets strong wind pass through unless paired with an outer windproof shell",
+      "Classic boxy regular fit feels roomier than tailored athletic mid-layers"
+    ],
+    "specs": {
+      "Material": "100% Polyester MTR Filament Fleece",
+      "Fabric Weight": "250 gsm midweight thermal fleece",
+      "Pockets": "2 zippered hand-warmer security pockets",
+      "Fit & Closure": "Classic Regular Fit · Full zip + drawcord hem"
+    },
+    "illustrationType": "stand",
+    "keywords": ["fleece", "jacket", "columbia", "steens mountain", "apparel", "clothing", "winter", "layering", "commute"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]

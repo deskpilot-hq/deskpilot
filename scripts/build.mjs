@@ -1347,6 +1347,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "Anker MagGo 3-in-1 Foldable Qi2 Travel Charger (15W Fast Charging)",
       link: `${cleanBase}/gear/anker-maggo-qi2-station/`,
       desc: "Palm-sized foldable Qi2 15W phone, MFW Apple Watch, and earbud charging stand with a 40W USB-C wall charger included."
+    },
+    {
+      img: "pin-22.jpg",
+      title: "Columbia Steens Mountain 2.0 Full Zip Fleece Jacket (250g Warmth)",
+      link: `${cleanBase}/gear/columbia-steens-mountain-fleece/`,
+      desc: "Ultra-soft 250 gsm MTR filament fleece with zippered hand pockets and drawcord hem for cold desks, travel, and winter layering."
     }
   ];
 
