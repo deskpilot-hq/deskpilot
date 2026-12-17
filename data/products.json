@@ -916,5 +916,39 @@
     "illustrationType": "stand",
     "keywords": ["fleece", "jacket", "columbia", "steens mountain", "apparel", "clothing", "winter", "layering", "commute"],
     "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "leatherman-wave-plus",
+    "slug": "leatherman-wave-plus",
+    "image": "prod-leatherman-wave-plus.webp",
+    "approxRange": "Approx. $115 – $130",
+    "name": "Leatherman Wave Plus 18-in-1 Stainless Steel Multitool",
+    "category": "tools",
+    "categoryLabel": "Tools & EDC",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.8",
+    "badge": "EDC Gold Standard",
+    "bestFor": "Everyday desk fixes, cable trimming, outdoor travel, and replacing a bulky home toolbox",
+    "searchQuery": "Leatherman Wave Plus 18 in 1 Stainless Steel Multitool",
+    "summary": "An iconic 4-inch 420HC stainless steel pocket multitool packing 18 locking tools—including needlenose pliers, premium replaceable wire cutters, spring-action scissors, saw, diamond file, and bit drivers backed by a 25-year warranty.",
+    "pros": [
+      "18 locking tools including replaceable wire cutters handle desk, tech, and home fixes",
+      "Outside-accessible 420HC blades and files open smoothly with one hand",
+      "Built from durable 420HC stainless steel and backed by Leatherman's 25-year limited warranty"
+    ],
+    "cons": [
+      "At 8.5 oz, heavier in athletic shorts than minimalist key-chain multitools",
+      "Pocket clip is sold separately if you prefer clipping instead of using the included nylon sheath"
+    ],
+    "specs": {
+      "Tools Included": "18 locking tools (pliers, replaceable cutters, blades, scissors, bit drivers)",
+      "Closed / Open Length": "4.0 in (10.16 cm) closed | 6.25 in (15.88 cm) open",
+      "Weight & Steel": "8.5 oz (241 g) · 420HC Stainless Steel",
+      "Warranty": "Leatherman 25-year limited warranty"
+    },
+    "illustrationType": "dock",
+    "keywords": ["multitool", "leatherman", "wave plus", "tools", "edc", "pliers", "wire cutters", "diy", "pocket tool"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]

@@ -1353,6 +1353,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "Columbia Steens Mountain 2.0 Full Zip Fleece Jacket (250g Warmth)",
       link: `${cleanBase}/gear/columbia-steens-mountain-fleece/`,
       desc: "Ultra-soft 250 gsm MTR filament fleece with zippered hand pockets and drawcord hem for cold desks, travel, and winter layering."
+    },
+    {
+      img: "pin-23.jpg",
+      title: "Leatherman Wave Plus 18-in-1 Stainless Steel Multitool (EDC)",
+      link: `${cleanBase}/gear/leatherman-wave-plus/`,
+      desc: "18 locking 420HC steel tools with replaceable wire cutters, scissors, saw, and bit drivers backed by a 25-year warranty."
     }
   ];
 

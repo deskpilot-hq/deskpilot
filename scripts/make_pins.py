@@ -231,6 +231,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#0F766E",
     ),
+    (
+        "pin-23.jpg",
+        "prod-leatherman-wave-plus.webp",
+        "TOOLS & EDC",
+        "18 Locking Tools Packed Into One 4-Inch Pocket Multitool",
+        "Leatherman Wave Plus with replaceable wire cutters & 25-yr warranty",
+        "CHECK LIVE PRICE ->",
+        "#B45309",
+    ),
 ]
 
 W, H = 1000, 1500
