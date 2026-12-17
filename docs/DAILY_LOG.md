@@ -106,3 +106,8 @@
 - **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot-hq.github.io/deskpilot/deals/)
 - **Pinterest Auto-Publish Pin:** `pin-23.jpg` added to `pinterest-feed.xml` (56 total HTML pages verified)
 - **YouTube Short #15 Published Live:** https://youtu.be/GDH3z8bXc4g (3 animated `Veo 3.1 - Lite` scenes, Kokoro `am_michael` voiceover, `-14.3 LUFS`, bold captions + first comment posted on `deskpilot`)
+
+## Day 16 / Apparel Rotation (2026-12-17)
+- **Featured AliExpress Deal:** `ae-1005006727747430` — LNGXO Unisex Waterproof Quick-Dry Windbreaker Jacket (`apparel`, salePrice: `$8.53`, 51% off `$17.58`)
+- **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
+- **YouTube Short #16 Published Live:** https://youtu.be/Uez2Xgx1Ops (3 0-credit Flow stills animated via FFmpeg Ken Burns, Kokoro `am_michael` voiceover, `-14.2 LUFS`, bold captions + first comment posted on `deskpilot`)
