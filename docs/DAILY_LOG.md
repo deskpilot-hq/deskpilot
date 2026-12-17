@@ -111,3 +111,8 @@
 - **Featured AliExpress Deal:** `ae-1005006727747430` — LNGXO Unisex Waterproof Quick-Dry Windbreaker Jacket (`apparel`, salePrice: `$8.53`, 51% off `$17.58`)
 - **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
 - **YouTube Short #16 Published Live:** https://youtu.be/Uez2Xgx1Ops (3 0-credit Flow stills animated via FFmpeg Ken Burns, Kokoro `am_michael` voiceover, `-14.2 LUFS`, bold captions + first comment posted on `deskpilot`)
+
+## Custom Domain + Phase 1 Growth + Long-Form #01 (2026-12-17)
+- **Custom Domain Connected Live:** `https://deskpilot.live` (GoDaddy DNS + GitHub Pages HTTPS + Pinterest Claim + Auto-Publish RSS `https://deskpilot.live/pinterest-feed.xml` + Google Search Console `55` sitemap URLs + YouTube Studio links)
+- **Site Upgrade Deployed (`d94eb7b`):** Added 3 comparison/budget guides (`59` HTML pages, `58` sitemap URLs, `26` RSS pins), Deal of the Day card, `/deals/` quick filters, and enhanced GA4 affiliate tracking (`9/9` live endpoints healthy on `https://deskpilot.live`)
+- **YouTube Long-Form #01 Published Live (0 Flow credits):** https://youtu.be/6twuI4C0xOk — *"5 Tech, Tools & Desk Upgrades Under $50 That Are Actually Worth It (2026)"* (`1920x1080`, `201.4s` / `3m21s`, 0-credit `image-generator` B-roll + studio photos, Kokoro `am_michael` voiceover, `-14 LUFS`, chapters + first comment posted on `deskpilot`; custom `thumbnail.jpg` saved locally pending channel Intermediate Features phone verification)
