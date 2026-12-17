@@ -93,3 +93,8 @@
 - **Featured AliExpress Deal:** `ae-1005006704249461` — MACHENIKE K500-B94 94-Key Hot-Swappable RGB Mechanical Keyboard (`desk`, salePrice: `$38.11`, 57% off `$90.66`)
 - **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
 - **YouTube Short #13 Published Live:** https://youtu.be/lBxa_Q1RBOo (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14.2 LUFS`, bold captions + first comment posted on `deskpilot`)
+
+## Day 14 / Electronics Rotation (2026-12-17)
+- **Featured AliExpress Deal:** `ae-1005009361746399` — QCY MeloBuds N70 Adaptive ANC Wireless Earbuds (`electronics`, salePrice: `$45.90`, 59% off `$113.21`)
+- **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
+- **YouTube Short #14 Published Live:** https://youtu.be/oykpNyHkOGA (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14.1 LUFS`, bold captions + first comment posted on `deskpilot`)
