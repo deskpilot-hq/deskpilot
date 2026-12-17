@@ -88,6 +88,54 @@ function pickFeaturedDeals(deals, limit = 8) {
   return out;
 }
 
+function pickDealOfTheDay(deals = []) {
+  if (!deals.length) return null;
+  const parseNum = (v) => Number(String(v || "").replace(/[^0-9.]/g, "")) || 0;
+  const scored = deals.map((d) => {
+    const price = parseNum(d.salePrice);
+    const disc = parseNum(d.discount);
+    const orders = Number(d.orders || 0);
+    const eligible = price > 0 && price <= 85 && disc >= 30;
+    const score = (eligible ? 1000 : 0) + disc * Math.log10(orders + 10);
+    return { d, score };
+  });
+  scored.sort((a, b) => b.score - a.score);
+  return scored[0]?.d || deals[0];
+}
+
+function dealOfTheDayCard(d, syncedDate, baseHref = "") {
+  if (!d) return "";
+  const metaBits = [
+    d.orders ? `${Number(d.orders).toLocaleString("en-US")}+ orders` : "",
+    d.rating ? `${d.rating} positive` : "",
+    syncedDate ? `Synced ${syncedDate}` : ""
+  ].filter(Boolean).join(" · ");
+  return `
+  <article class="dp-dotd-card" aria-label="Deal of the Day">
+    <a href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" class="dp-dotd-media" data-track-kind="aliexpress" data-track-id="dotd-${escapeHtml(d.id)}" data-track-label="Deal of the Day">
+      <img src="${escapeHtml(d.imageUrl)}" alt="${escapeHtml(d.title)}" referrerpolicy="no-referrer" loading="lazy">
+      ${d.discount ? `<span class="photo-badge">-${escapeHtml(d.discount)} OFF</span>` : `<span class="photo-badge">Top Pick</span>`}
+    </a>
+    <div class="dp-dotd-body">
+      <div class="badge-row">
+        <span class="badge" style="background:linear-gradient(135deg,#F43F5E,#FB7185);color:#fff;">DEAL OF THE DAY</span>
+        <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">${escapeHtml(d.categoryLabel)}</span>
+        ${metaBits ? `<span class="badge">${escapeHtml(metaBits)}</span>` : ""}
+      </div>
+      <h3><a href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" style="color:var(--ink);" data-track-kind="aliexpress" data-track-id="dotd-${escapeHtml(d.id)}" data-track-label="Deal of the Day">${escapeHtml(d.title)}</a></h3>
+      <div class="dp-dotd-price">
+        <span class="price-range" style="font-size:1.2rem;">${escapeHtml(d.salePrice)}</span>
+        ${d.originalPrice ? `<s style="color:var(--muted);font-size:0.9rem;">${escapeHtml(d.originalPrice)}</s>` : ""}
+        <span class="price-note">Live verified price via AliExpress API</span>
+      </div>
+      <div class="btn-row" style="margin-top:4px;">
+        <a class="btn btn-aliexpress" href="${escapeHtml(d.promotionLink)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="dotd-${escapeHtml(d.id)}" data-track-label="Deal of the Day">Grab Today's Top Deal &rarr;</a>
+        ${baseHref ? `<a class="btn btn-outline btn-sm" href="${baseHref}">See All Deals</a>` : ""}
+      </div>
+    </div>
+  </article>`;
+}
+
 function aliexpressDealCard(d, syncedDate) {
   const shortTitle = d.title.length > 74 ? `${d.title.slice(0, 71).trim()}...` : d.title;
   const priceNum = Number(String(d.salePrice || "").replace(/[^0-9.]/g, "")) || 0;
@@ -361,6 +409,7 @@ export function buildSite() {
             </div>
             <a class="btn btn-outline btn-sm" href="./deals/index.html">Explore All ${aliexpressDeals.length} Deals &rarr;</a>
           </div>
+          ${dealOfTheDayCard(pickDealOfTheDay(aliexpressDeals), aeSyncedDate, "./deals/index.html")}
           <div class="grid-4">
             ${pickFeaturedDeals(aliexpressDeals, 8).map((d) => aliexpressDealCard(d, aeSyncedDate)).join("")}
           </div>
@@ -414,7 +463,7 @@ export function buildSite() {
             <a class="btn btn-outline btn-sm" href="./guides/index.html">All Guides &rarr;</a>
           </div>
           <div class="grid-3">
-            ${guides.slice(0, 3).map((g) => `
+            ${[...guides.slice(-3).reverse(), ...guides.slice(0, 3)].map((g) => `
               <article class="card">
                 <div class="badge-row">
                   <span class="badge badge-teal">${escapeHtml(g.category)}</span>
@@ -741,6 +790,13 @@ export function buildSite() {
               <button type="button" class="dp-filter-pill active" data-cat="all">All Deals (${aliexpressDeals.length})</button>
               ${aeCategories.map(([cat, label]) => `<button type="button" class="dp-filter-pill" data-cat="${escapeHtml(cat)}">${escapeHtml(label)}</button>`).join("\n              ")}
             </div>
+            <div class="dp-quick-row" id="dp-deals-quick" aria-label="Price and discount filters">
+              <button type="button" class="dp-quick-pill active" data-quick="all">All Prices</button>
+              <button type="button" class="dp-quick-pill" data-quick="under25">Under $25</button>
+              <button type="button" class="dp-quick-pill" data-quick="under50">Under $50</button>
+              <button type="button" class="dp-quick-pill" data-quick="off50">50%+ Off</button>
+            </div>
+            ${dealOfTheDayCard(pickDealOfTheDay(aliexpressDeals), aeSyncedDate)}
             <div class="filter-bar">
               <input class="input" id="dp-deals-search" type="search" placeholder="Search GaN chargers, monitor lights, screwdrivers, fitness..." aria-label="Search AliExpress deals">
               <select id="dp-deals-cat" aria-label="Deal category">
@@ -1290,7 +1346,7 @@ Sitemap: ${cleanBase}/sitemap.xml
   }
 
   // 10. Pinterest Auto-Publish RSS 2.0 Feed
-  const guideImgs = ["pin-05.jpg", "pin-06.jpg", "pin-07.jpg", "pin-08.jpg", "pin-09.jpg", "pin-11.jpg", "pin-12.jpg", "pin-13.jpg", "pin-14.jpg"];
+  const guideImgs = ["pin-05.jpg", "pin-06.jpg", "pin-07.jpg", "pin-08.jpg", "pin-09.jpg", "pin-11.jpg", "pin-12.jpg", "pin-13.jpg", "pin-14.jpg", "pin-10.jpg", "pin-15.jpg", "pin-23.jpg"];
   const pinItems = [
     ...kits.map((k, idx) => ({
       img: `pin-0${idx + 1}.jpg`,

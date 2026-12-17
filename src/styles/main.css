@@ -971,3 +971,79 @@ tr:last-child td { border-bottom: none; }
     bottom: 78px;
   }
 }
+
+/* Deal of the Day Spotlight & Quick Price/Discount Filter Pills */
+.dp-dotd-card {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 22px;
+  padding: 20px;
+  margin-bottom: 24px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, #FFF1F2 0%, #FFFFFF 55%, #F5F3FF 100%);
+  border: 1.5px solid #FDA4AF;
+  box-shadow: var(--shadow-lg);
+  align-items: center;
+}
+.dp-dotd-media {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: #FFF;
+  border: 1px solid #FECDD3;
+}
+.dp-dotd-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.dp-dotd-body {
+  display: grid;
+  gap: 10px;
+}
+.dp-dotd-body h3 {
+  margin: 0;
+  font-size: 1.18rem;
+  line-height: 1.35;
+}
+.dp-dotd-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+}
+.dp-quick-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: -6px 0 18px;
+}
+.dp-quick-pill {
+  border: 1px solid #E2E8F0;
+  background: #fff;
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.dp-quick-pill:hover {
+  border-color: #F43F5E;
+  color: #BE123C;
+}
+.dp-quick-pill.active {
+  background: #BE123C;
+  border-color: transparent;
+  color: #fff;
+}
+@media (max-width: 900px) {
+  .dp-dotd-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 16px;
+  }
+}

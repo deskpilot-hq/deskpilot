@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
 const config = JSON.parse(fs.readFileSync(path.join(ROOT, "config/site.json"), "utf8"));
-const base = (config.baseUrl || "https://deskpilot-hq.github.io/deskpilot").replace(/\/$/, "");
+const base = (config.baseUrl || "https://deskpilot.live").replace(/\/$/, "");
 
 const requiredAmazonDisclosure = `As an Amazon Associate, ${config.brand} earns from qualifying purchases.`;
 const amazonTagParam = `tag=${encodeURIComponent(config.amazonTag)}`;

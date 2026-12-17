@@ -13,7 +13,7 @@
   }
 
   // 2. Outbound Affiliate Click Tracker (local analytics + GA4 event)
-  function trackClick(kind, id) {
+  function trackClick(kind, id, label) {
     try {
       const key = "deskpilot_clicks";
       const stats = JSON.parse(localStorage.getItem(key) || "{}");
@@ -24,7 +24,11 @@
     if (typeof window.gtag === "function") {
       window.gtag("event", "affiliate_click", {
         affiliate_kind: kind,
-        item_id: id
+        item_id: id,
+        link_label: label || "",
+        page_path: window.location.pathname,
+        event_category: "monetization",
+        transport_type: "beacon"
       });
     }
   }
@@ -32,7 +36,8 @@
   document.addEventListener("click", (e) => {
     const link = e.target.closest("a[data-track-id]");
     if (link) {
-      trackClick(link.getAttribute("data-track-kind") || "outbound", link.getAttribute("data-track-id"));
+      const label = link.getAttribute("data-track-label") || (link.textContent || "").trim().slice(0, 60);
+      trackClick(link.getAttribute("data-track-kind") || "outbound", link.getAttribute("data-track-id"), label);
     }
   });
 
@@ -53,7 +58,9 @@
     const tierEl = tierId ? document.getElementById(tierId) : null;
     const sortEl = sortId ? document.getElementById(sortId) : null;
     const pillsRoot = containerId === "dp-deals-grid" ? document.getElementById("dp-deals-pills") : null;
+    const quickRoot = containerId === "dp-deals-grid" ? document.getElementById("dp-deals-quick") : null;
     const countEl = document.getElementById("dp-filter-count");
+    let quickMode = "all";
 
     const cards = Array.from(grid.querySelectorAll("[data-item-card]"));
     cards.forEach((c, i) => c.setAttribute("data-orig-idx", String(i)));
@@ -93,10 +100,17 @@
         const text = (card.getAttribute("data-search") || "").toLowerCase();
         const cardCat = card.getAttribute("data-cat") || "";
         const cardTier = card.getAttribute("data-tier") || "";
+        const cardPrice = Number(card.getAttribute("data-price") || 0);
+        const cardDiscount = Number(card.getAttribute("data-discount") || 0);
         const matchQ = !q || text.includes(q);
         const matchCat = cat === "all" || cardCat === cat;
         const matchTier = !tierEl || tier === "all" || cardTier === tier;
-        const show = matchQ && matchCat && matchTier;
+        const matchQuick =
+          quickMode === "all" ||
+          (quickMode === "under25" && cardPrice > 0 && cardPrice <= 25) ||
+          (quickMode === "under50" && cardPrice > 0 && cardPrice <= 50) ||
+          (quickMode === "off50" && cardDiscount >= 50);
+        const show = matchQ && matchCat && matchTier && matchQuick;
         card.style.display = show ? "" : "none";
         if (show) visible++;
       });
@@ -111,6 +125,22 @@
       const pill = e.target.closest(".dp-filter-pill");
       if (!pill || !catEl) return;
       catEl.value = pill.getAttribute("data-cat") || "all";
+      applyFilter();
+    });
+
+    quickRoot?.addEventListener("click", (e) => {
+      const qBtn = e.target.closest(".dp-quick-pill");
+      if (!qBtn) return;
+      quickMode = qBtn.getAttribute("data-quick") || "all";
+      quickRoot.querySelectorAll(".dp-quick-pill").forEach((b) => {
+        b.classList.toggle("active", b === qBtn);
+      });
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "deal_quick_filter", {
+          filter_value: quickMode,
+          page_path: window.location.pathname
+        });
+      }
       applyFilter();
     });
 
@@ -238,6 +268,15 @@
           setTimeout(() => (copyBtn.textContent = "Copy My Blueprint"), 1800);
         });
       });
+
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "quiz_complete", {
+          quiz_role: answers.role,
+          quiz_budget: answers.budget,
+          quiz_pain: answers.pain,
+          quiz_goal: answers.goal
+        });
+      }
     }
 
     submitQuiz?.addEventListener("click", scoreQuiz);
@@ -263,6 +302,13 @@
   function answerQuery(raw) {
     const q = raw.toLowerCase().trim();
     if (!q) return;
+
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "advisor_query", {
+        query_length: q.length,
+        page_path: window.location.pathname
+      });
+    }
 
     if (q.includes("affiliate") || q.includes("commission") || q.includes("disclosure")) {
       appendMsg(

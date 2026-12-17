@@ -14,6 +14,8 @@ const routes = [
   { path: "/kits/minimalist-remote-desk/", mustContain: "Minimalist Remote Desk Kit" },
   { path: "/guides/minimalist-remote-desk-setup-guide/", mustContain: "Frequently Asked Questions" },
   { path: "/finder/", mustContain: "30-Second Desk" },
+  { path: "/deals/", mustContain: "Deal of the Day" },
+  { path: "/guides/best-tech-desk-upgrades-under-50/", mustContain: "Under $50" },
   { path: "/links/", mustContain: "Resource Hub" },
   { path: "/sitemap.xml", mustContain: "<urlset" },
   { path: "/pinterest-feed.xml", mustContain: '<rss version="2.0"' },
