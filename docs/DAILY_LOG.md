@@ -98,3 +98,11 @@
 - **Featured AliExpress Deal:** `ae-1005009361746399` — QCY MeloBuds N70 Adaptive ANC Wireless Earbuds (`electronics`, salePrice: `$45.90`, 59% off `$113.21`)
 - **Live Deals URL:** https://deskpilot-hq.github.io/deskpilot/deals/ (curated links: https://deskpilot-hq.github.io/deskpilot/links/)
 - **YouTube Short #14 Published Live:** https://youtu.be/oykpNyHkOGA (3 animated `Veo 3.1 - Lite` scenes, Gemini `Puck` voiceover, `-14.1 LUFS`, bold captions + first comment posted on `deskpilot`)
+
+## Day 15 / Tools & EDC Rotation (2026-12-17)
+- **Live Health Check:** 9/9 live endpoints healthy | Sitemap URLs: 55 | Pinterest RSS Pins: 23
+- **New Product Added:** Leatherman Wave Plus 18-in-1 Stainless Steel Multitool (`tools`)
+- **Live Product Page:** https://deskpilot-hq.github.io/deskpilot/gear/leatherman-wave-plus/
+- **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot-hq.github.io/deskpilot/deals/)
+- **Pinterest Auto-Publish Pin:** `pin-23.jpg` added to `pinterest-feed.xml` (56 total HTML pages verified)
+- **YouTube Short #15 Published Live:** https://youtu.be/GDH3z8bXc4g (3 animated `Veo 3.1 - Lite` scenes, Kokoro `am_michael` voiceover, `-14.3 LUFS`, bold captions + first comment posted on `deskpilot`)
