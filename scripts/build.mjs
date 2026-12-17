@@ -1281,6 +1281,10 @@ Sitemap: ${cleanBase}/sitemap.xml
 `;
   writeOut("robots.txt", robotsTxt);
 
+  if (config.customDomain) {
+    writeOut("CNAME", `${config.customDomain.trim()}\n`);
+  }
+
   if (config.googleVerificationFile) {
     writeOut(config.googleVerificationFile, `google-site-verification: ${config.googleVerificationFile}\n`);
   }

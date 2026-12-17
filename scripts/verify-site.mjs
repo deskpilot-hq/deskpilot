@@ -56,6 +56,18 @@ if (config.googleVerificationFile) {
   }
 }
 
+if (config.customDomain) {
+  const cnamePath = path.join(DIST, "CNAME");
+  if (!fs.existsSync(cnamePath)) {
+    errors.push("Missing custom domain CNAME file: dist/CNAME");
+  } else {
+    const cnameVal = fs.readFileSync(cnamePath, "utf8").trim();
+    if (cnameVal !== config.customDomain.trim()) {
+      errors.push(`Invalid dist/CNAME content: expected "${config.customDomain.trim()}", got "${cnameVal}"`);
+    }
+  }
+}
+
 const rssPath = path.join(DIST, "pinterest-feed.xml");
 if (fs.existsSync(rssPath)) {
   const rssText = fs.readFileSync(rssPath, "utf8");

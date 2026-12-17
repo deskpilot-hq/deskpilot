@@ -18,10 +18,10 @@ DESCRIPTION = """Smart buying guides & reviews across Electronics, Everyday Appa
 Every video gives you real gear comparisons + time-saving picks — zero fluff.
 
 All Curated Gear, Departments & AI Stack Hub:
-https://deskpilot-hq.github.io/deskpilot/links/
+https://deskpilot.live/links/
 
 Browse All 20+ Tested Picks:
-https://deskpilot-hq.github.io/deskpilot/gear/
+https://deskpilot.live/gear/
 
 Disclosure: As an Amazon Associate and SaaS partner, DeskPilot earns from qualifying purchases at no extra cost to you."""
 
