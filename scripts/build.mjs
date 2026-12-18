@@ -1419,6 +1419,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "Leatherman Wave Plus 18-in-1 Stainless Steel Multitool (EDC)",
       link: `${cleanBase}/gear/leatherman-wave-plus/`,
       desc: "18 locking 420HC steel tools with replaceable wire cutters, scissors, saw, and bit drivers backed by a 25-year warranty."
+    },
+    {
+      img: "pin-24.jpg",
+      title: "Owala FreeSip 32 oz Insulated Stainless Steel Bottle (24h Cold)",
+      link: `${cleanBase}/gear/owala-freesip-32oz/`,
+      desc: "Triple-layer BPA-free insulated bottle with patented upright straw + swig spout and leak-proof locking carry loop."
     }
   ];
 

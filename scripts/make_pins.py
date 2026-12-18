@@ -240,6 +240,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#B45309",
     ),
+    (
+        "pin-24.jpg",
+        "prod-owala-freesip-32oz.webp",
+        "SPORTS & FITNESS",
+        "24-Hour Ice Cold Hydration With a Hidden Built-In Straw",
+        "Owala FreeSip 32 oz leak-proof bottle for gym, desk & daily carry",
+        "CHECK LIVE PRICE ->",
+        "#0F766E",
+    ),
 ]
 
 W, H = 1000, 1500

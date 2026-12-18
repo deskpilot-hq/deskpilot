@@ -950,5 +950,39 @@
     "illustrationType": "dock",
     "keywords": ["multitool", "leatherman", "wave plus", "tools", "edc", "pliers", "wire cutters", "diy", "pocket tool"],
     "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "owala-freesip-32oz",
+    "slug": "owala-freesip-32oz",
+    "image": "prod-owala-freesip-32oz.webp",
+    "approxRange": "Approx. $32 – $38",
+    "name": "Owala FreeSip Insulated Stainless Steel Water Bottle (32 oz)",
+    "category": "sports",
+    "categoryLabel": "Sports & Fitness",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.8",
+    "badge": "Sports & Desk Essential",
+    "bestFor": "Gym workouts, hiking trails, standing-desk hydration, and leak-free backpack commutes",
+    "searchQuery": "Owala FreeSip Insulated Stainless Steel Water Bottle 32 oz",
+    "summary": "A viral 32 oz triple-layer vacuum-insulated stainless steel bottle featuring the patented FreeSip dual-drinking spout—built-in upright straw plus wide-mouth swig—sealed beneath a push-button locking carry loop that keeps ice cold for up to 24 hours.",
+    "pros": [
+      "Patented FreeSip lid lets you sip upright through a concealed straw or tilt back for a wide-mouth gulp",
+      "Triple-layer insulated stainless steel keeps water icy cold for up to 24 hours at the gym or desk",
+      "Push-button flip cap with locking carry loop stays hygienic and leak-proof inside gym or laptop bags"
+    ],
+    "cons": [
+      "32 oz wide body (3.43 in diameter) is too wide for narrow standard car cup holders",
+      "Designed strictly for cold beverages—not recommended for hot coffee, tea, or carbonated drinks"
+    ],
+    "specs": {
+      "Capacity": "32 oz (945 ml)",
+      "Insulation": "Double-wall triple-layer stainless steel (up to 24 hours cold)",
+      "Safety & Lid": "BPA-free · Built-in FreeSip straw + wide-mouth spout · Locking carry loop",
+      "Dimensions & Weight": "10.66 x 3.43 in (27.1 x 8.7 cm) · Approx. 0.95 lbs"
+    },
+    "illustrationType": "stand",
+    "keywords": ["owala", "freesip", "water bottle", "hydration", "sports", "fitness", "gym", "insulated", "stainless steel"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]
