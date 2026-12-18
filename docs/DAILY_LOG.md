@@ -116,3 +116,11 @@
 - **Custom Domain Connected Live:** `https://deskpilot.live` (GoDaddy DNS + GitHub Pages HTTPS + Pinterest Claim + Auto-Publish RSS `https://deskpilot.live/pinterest-feed.xml` + Google Search Console `55` sitemap URLs + YouTube Studio links)
 - **Site Upgrade Deployed (`d94eb7b`):** Added 3 comparison/budget guides (`59` HTML pages, `58` sitemap URLs, `26` RSS pins), Deal of the Day card, `/deals/` quick filters, and enhanced GA4 affiliate tracking (`9/9` live endpoints healthy on `https://deskpilot.live`)
 - **YouTube Long-Form #01 Published Live (0 Flow credits):** https://youtu.be/6twuI4C0xOk — *"5 Tech, Tools & Desk Upgrades Under $50 That Are Actually Worth It (2026)"* (`1920x1080`, `201.4s` / `3m21s`, 0-credit `image-generator` B-roll + studio photos, Kokoro `am_michael` voiceover, `-14 LUFS`, chapters + first comment posted on `deskpilot`; custom `thumbnail.jpg` saved locally pending channel Intermediate Features phone verification)
+
+## Day 17 / Sports & Fitness Rotation + Long-Form #02 (2026-12-18)
+- **Live Health Check:** 9/9 live endpoints healthy on `https://deskpilot.live` | Sitemap URLs: 59 | Pinterest RSS Pins: 27
+- **New Product Added:** Owala FreeSip Insulated Stainless Steel Water Bottle (32 oz) (`sports`)
+- **Live Product Page:** https://deskpilot.live/gear/owala-freesip-32oz/
+- **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot.live/deals/)
+- **Pinterest Auto-Publish Pin:** `pin-24.jpg` added to `pinterest-feed.xml` (60 total HTML pages verified)
+- **YouTube Long-Form #02 Scheduled via Studio Browser (0 Flow credits):** https://youtu.be/Up366foR_f8 — *"Anker Prime 200W vs UGREEN Nexode 100W vs MagGo Qi2: Best Travel Chargers (2026)"* (`1920x1080`, `135.1s` / `2m15s`, 0-credit stills + Kokoro `am_michael`, `-14 LUFS`, chapters, scheduled for `2026-12-18 15:15 Africa/Cairo` on `UCpJ-AKfJBNGEjCTuL2tShxQ`; custom `thumbnail.jpg` ready locally pending channel phone verification)
