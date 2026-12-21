@@ -984,5 +984,107 @@
     "illustrationType": "stand",
     "keywords": ["owala", "freesip", "water bottle", "hydration", "sports", "fitness", "gym", "insulated", "stainless steel"],
     "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "ocoopa-hand-warmers-ut2",
+    "slug": "ocoopa-hand-warmers-ut2",
+    "image": "prod-ocoopa-hand-warmers-ut2.webp",
+    "approxRange": "Approx. $28 – $40",
+    "name": "OCOOPA UT2s Magnetic Rechargeable Hand Warmers (2-Pack)",
+    "category": "electronics",
+    "categoryLabel": "Electronics",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.7",
+    "badge": "Winter Bestseller",
+    "bestFor": "Freezing morning commutes, cold hands at the desk, outdoor walks, and winter travel",
+    "searchQuery": "OCOOPA UT2s Magnetic Rechargeable Hand Warmers 2 Pack",
+    "summary": "A 2-in-1 magnetic split rechargeable hand warmer set that snaps together for palm comfort or splits into two pockets—delivering 3 heat levels up to 131°F, up to 8+ hours of warmth, USB-C fast charging, and backup phone charging.",
+    "pros": [
+      "Magnetic twin design separates into two pocket warmers so both hands stay warm on commutes",
+      "Three adjustable temperature levels (up to approx. 131°F / 55°C) heat up in seconds",
+      "USB-C rechargeable battery runs 4–8+ hours and doubles as an emergency power bank"
+    ],
+    "cons": [
+      "Highest heat level drains the battery faster during long sub-freezing outdoor sessions",
+      "Two separate warmers require keeping track of both pieces when carrying them separately"
+    ],
+    "specs": {
+      "Design": "2-in-1 magnetic split rechargeable pocket warmers (pair)",
+      "Heat Settings": "3 adjustable levels up to approx. 131°F (55°C)",
+      "Battery & Runtime": "USB-C fast charging · 4–8+ hours per charge (mode dependent)",
+      "Bonus Feature": "Doubles as an emergency portable USB phone charger"
+    },
+    "illustrationType": "dock",
+    "keywords": ["winter", "hand warmers", "ocoopa", "ut2s", "rechargeable", "cold weather", "electronics", "commute", "power bank"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "dreo-atom-one-space-heater",
+    "slug": "dreo-atom-one-space-heater",
+    "image": "prod-dreo-atom-one-space-heater.webp",
+    "approxRange": "Approx. $35 – $50",
+    "name": "Dreo Atom One 1500W Portable Ceramic Space Heater",
+    "category": "desk-power",
+    "categoryLabel": "Desk & Power",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.7",
+    "badge": "Home Office Warmth",
+    "bestFor": "Heating chilly home offices, bedrooms, and under-desk workspaces quietly in seconds",
+    "searchQuery": "Dreo Atom One 1500W Portable Ceramic Space Heater",
+    "summary": "A compact 1500W Hyperamics PTC ceramic heater built for winter home offices—pushing warm air in roughly 2 seconds with 70-degree oscillation, whisper-quiet operation, ECO thermostat control, and full tip-over and overheat protection.",
+    "pros": [
+      "1500W Hyperamics PTC ceramic element delivers noticeable warmth in about 2 seconds",
+      "70° wide-angle oscillation and quiet ~34–40 dB airflow keep calls and deep work undisturbed",
+      "ECO digital thermostat plus tip-over, overheat, and V0 flame-retardant safety protection"
+    ],
+    "cons": [
+      "Designed for personal rooms up to ~200 sq ft rather than large open-plan living areas",
+      "Standard wall outlet recommended—avoid running high-watt heaters on light power strips"
+    ],
+    "specs": {
+      "Heating Power": "1500W Hyperamics PTC ceramic (approx. 2-second heat-up)",
+      "Coverage & Airflow": "Up to ~200 sq ft · 70° wide oscillation",
+      "Noise & Controls": "Approx. 34–40 dB quiet operation · Digital thermostat + ECO mode",
+      "Safety Suite": "Tip-over shutoff, overheat protection, V0 flame-retardant body"
+    },
+    "illustrationType": "stand",
+    "keywords": ["winter", "space heater", "dreo", "atom one", "desk heater", "home office", "ceramic heater", "warmth", "cold"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "ember-mug-2-smart-mug",
+    "slug": "ember-mug-2-smart-mug",
+    "image": "prod-ember-mug-2-smart-mug.webp",
+    "approxRange": "Approx. $125 – $150",
+    "name": "Ember Mug 2 Temperature Control Smart Mug (14 oz)",
+    "category": "desk-power",
+    "categoryLabel": "Desk & Power",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.6",
+    "badge": "Winter Desk Luxury",
+    "bestFor": "Keeping coffee and tea at your exact drinking temperature through long winter work sessions",
+    "searchQuery": "Ember Temperature Control Smart Mug 2 14 oz",
+    "summary": "A temperature-control smart ceramic-coated stainless steel mug that locks hot drinks between 120°F and 145°F—lasting up to 80 minutes off the base or all day on the included charging coaster with smart auto-sleep detection.",
+    "pros": [
+      "Holds coffee or tea at your exact preferred temperature (120°F–145°F / 50°C–62°C)",
+      "Up to 80 minutes standalone battery life—or all day continuously on its charging coaster",
+      "Auto-sleep sensor detects liquid and movement automatically to conserve battery"
+    ],
+    "cons": [
+      "Hand-wash only—not safe for dishwashers or microwaves due to embedded electronics",
+      "Higher price point than standard insulated tumblers if you prefer sealed travel lids"
+    ],
+    "specs": {
+      "Capacity": "14 oz (414 ml) stainless steel core with ceramic coating",
+      "Temperature Range": "120°F – 145°F (50°C – 62°C) via mug or smartphone app",
+      "Battery & Coaster": "Up to 80 min standalone · All day on charging coaster",
+      "Care & Sensors": "Auto-sleep liquid detection · LED indicator · Hand-wash only"
+    },
+    "illustrationType": "dock",
+    "keywords": ["winter", "smart mug", "ember", "mug 2", "coffee", "tea", "desk", "heated mug", "gift"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]

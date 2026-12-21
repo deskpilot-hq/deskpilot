@@ -22,7 +22,10 @@ const QUERIES = [
   { category: "sports", categoryLabel: "Sports & Fitness", keywords: "percussive massage gun muscle" },
   { category: "sports", categoryLabel: "Sports & Fitness", keywords: "home gym resistance fitness workout" },
   { category: "apparel", categoryLabel: "Clothing & Apparel", keywords: "waterproof rain jacket outdoor windbreaker" },
-  { category: "apparel", categoryLabel: "Clothing & Apparel", keywords: "heavyweight hoodie fleece jacket" }
+  { category: "apparel", categoryLabel: "Clothing & Apparel", keywords: "heavyweight hoodie fleece jacket" },
+  { category: "electronics", categoryLabel: "Electronics", keywords: "rechargeable magnetic hand warmer winter" },
+  { category: "desk", categoryLabel: "Desk Gear", keywords: "coffee mug warmer heated desk pad winter" },
+  { category: "apparel", categoryLabel: "Clothing & Apparel", keywords: "winter thermal fleece gloves heated vest" }
 ];
 
 const NON_ENGLISH_RE = /\b(caricabatterie|ricarica|auricolari|cuffie|lampada|felpa|giacca|cacciavite|cavo|per|para|con|cargador|destornillador)\b/i;

@@ -1454,6 +1454,24 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "Owala FreeSip 32 oz Insulated Stainless Steel Bottle (24h Cold)",
       link: `${cleanBase}/gear/owala-freesip-32oz/`,
       desc: "Triple-layer BPA-free insulated bottle with patented upright straw + swig spout and leak-proof locking carry loop."
+    },
+    {
+      img: "pin-25.jpg",
+      title: "OCOOPA UT2s Magnetic Rechargeable Hand Warmers (Winter 2-Pack)",
+      link: `${cleanBase}/gear/ocoopa-hand-warmers-ut2/`,
+      desc: "2-in-1 magnetic split pocket hand warmers with 3 heat levels up to 131°F, USB-C charging, and emergency phone power bank."
+    },
+    {
+      img: "pin-26.jpg",
+      title: "Dreo Atom One 1500W Portable Ceramic Space Heater for Cold Desks",
+      link: `${cleanBase}/gear/dreo-atom-one-space-heater/`,
+      desc: "Fast 2-second PTC ceramic warmth with 70-degree oscillation, quiet airflow, ECO thermostat, and tip-over safety shutoff."
+    },
+    {
+      img: "pin-27.jpg",
+      title: "Ember Mug 2 Smart Mug (14 oz): Exact Coffee Heat All Day",
+      link: `${cleanBase}/gear/ember-mug-2-smart-mug/`,
+      desc: "Holds coffee or tea between 120°F and 145°F for up to 80 minutes standalone or all day on its included charging coaster."
     }
   ];
 

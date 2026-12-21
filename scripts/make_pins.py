@@ -249,6 +249,33 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#0F766E",
     ),
+    (
+        "pin-25.jpg",
+        "prod-ocoopa-hand-warmers-ut2.webp",
+        "WINTER BESTSELLER",
+        "Snap-Apart Magnetic Hand Warmers That Last All Morning",
+        "OCOOPA UT2s 2-pack rechargeable warmers + USB-C phone backup",
+        "STAY WARM TODAY ->",
+        "#B45309",
+    ),
+    (
+        "pin-26.jpg",
+        "prod-dreo-atom-one-space-heater.webp",
+        "WINTER HOME OFFICE",
+        "Warm Any Cold Desk Corner Quietly in Just 2 Seconds",
+        "Dreo Atom One 1500W ceramic heater with ECO mode & tip-over safety",
+        "CHECK LIVE PRICE ->",
+        "#4338CA",
+    ),
+    (
+        "pin-27.jpg",
+        "prod-ember-mug-2-smart-mug.webp",
+        "WINTER DESK LUXURY",
+        "Never Drink Cold Coffee at Your Desk Again This Winter",
+        "Ember Mug 2 14 oz holds 120°F-145°F all day on its coaster",
+        "SEE FULL REVIEW ->",
+        "#0F766E",
+    ),
 ]
 
 W, H = 1000, 1500
