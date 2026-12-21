@@ -124,3 +124,8 @@
 - **AliExpress Sync:** 60 live deals synced (`data/aliexpress-deals.json`, https://deskpilot.live/deals/)
 - **Pinterest Auto-Publish Pin:** `pin-24.jpg` added to `pinterest-feed.xml` (60 total HTML pages verified)
 - **YouTube Long-Form #02 Scheduled via Studio Browser (0 Flow credits):** https://youtu.be/Up366foR_f8 — *"Anker Prime 200W vs UGREEN Nexode 100W vs MagGo Qi2: Best Travel Chargers (2026)"* (`1920x1080`, `135.1s` / `2m15s`, 0-credit stills + Kokoro `am_michael`, `-14 LUFS`, chapters, scheduled for `2026-12-18 15:15 Africa/Cairo` on `UCpJ-AKfJBNGEjCTuL2tShxQ`; custom `thumbnail.jpg` ready locally pending channel phone verification)
+
+## YouTube Short #17 — AliExpress Hot Deal (2026-12-21)
+- **Product:** MageGee Mini 60% (TS91) Ultra-Compact 61-Key Waterproof RGB Keyboard (`$19.05 — 57% OFF`)
+- **Live Deals URL:** https://deskpilot.live/deals/ (curated links: https://deskpilot.live/links/)
+- **YouTube Short #17 Published Publicly via Studio Browser (0 Flow credits):** https://youtube.com/shorts/5TX-epmoVyY (`UCpJ-AKfJBNGEjCTuL2tShxQ`, `youtube_studio_browser`, 10 tags verified, no checks issues)
