@@ -304,13 +304,21 @@ export function buildSite() {
         <div class="container hero-grid">
           <div>
             <span class="eyebrow">Multi-Department Gear &amp; AI Workflow Storefront</span>
-            <h1>Curated Electronics, Everyday Apparel, Tools, Sports &amp; Desk Gear</h1>
-            <p class="lead">DeskPilot tests and curates standout essentials across Electronics, Durable Clothing, Home &amp; Tech Tools, Fitness &amp; Recovery, and Desk Setups—paired with high-leverage AI tools.</p>
+            <h1>Build a Smarter Desk &amp; Everyday Kit &mdash; Without Wasting Hours Comparing Specs</h1>
+            <p class="lead">DeskPilot tests and curates standout essentials across Electronics, Durable Clothing, Home &amp; Tech Tools, Fitness &amp; Recovery, and Desk Setups&mdash;paired with high-leverage AI tools.</p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="./gear/index.html">Shop All ${products.length} Gear Picks</a>
-              ${aliexpressDeals.length ? `<a class="btn btn-aliexpress" href="./deals/index.html">Live AliExpress Deals (${aliexpressDeals.length})</a>` : ""}
-              <a class="btn btn-outline" href="./finder/index.html">30-Sec Setup Finder</a>
-              <a class="btn btn-outline" href="./software/index.html">Explore AI Stack</a>
+              <a class="btn btn-primary" href="./gear/index.html">Shop ${products.length} Verified Picks &rarr;</a>
+              ${aliexpressDeals.length ? `<a class="btn btn-aliexpress" href="./deals/index.html">Today's ${aliexpressDeals.length} Live Deals &rarr;</a>` : ""}
+            </div>
+            <div class="dp-hero-secondary-links">
+              <a href="./finder/index.html">Try the 30-Sec Setup Finder &rarr;</a>
+              <a href="./software/index.html">Explore AI &amp; SaaS Stack &rarr;</a>
+            </div>
+            <div class="dp-trust-strip" aria-label="DeskPilot quality guarantees">
+              <span class="dp-trust-item">Verified Specs &amp; Trade-Offs</span>
+              <span class="dp-trust-item">Live AliExpress API Pricing</span>
+              <span class="dp-trust-item">Zero Sponsored Placements</span>
+              <span class="dp-trust-item">Updated Daily</span>
             </div>
           </div>
           <div class="hero-photo-card">
@@ -582,10 +590,31 @@ export function buildSite() {
                   ${config.aliexpressUrl ? `<a class="btn btn-aliexpress" href="${escapeHtml(config.aliexpressUrl)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="${escapeHtml(p.id)}">Global Deals on AliExpress &rarr;</a>` : ""}
                   <a class="btn btn-outline" href="../../finder/index.html">Match With My Setup</a>
                 </div>
+                <div class="dp-trust-strip" aria-label="Purchase confidence notes" style="margin-top:14px;padding-top:12px;">
+                  <span class="dp-trust-item">Specs Verified</span>
+                  <span class="dp-trust-item">Honest Trade-Offs</span>
+                  <span class="dp-trust-item">Direct Amazon &amp; Prime Link</span>
+                </div>
                 <p style="font-size:0.8rem;color:var(--muted);margin-top:10px;">As an Amazon Associate, ${escapeHtml(config.brand)} earns from qualifying purchases. Click through to view live Amazon pricing and Prime availability.</p>
               </div>
               <div class="card-photo" style="border-radius:16px;">
                 ${p.image ? `<img src="../../assets/images/${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" fetchpriority="high">` : renderIllustration(p.illustrationType, "#0F766E")}
+              </div>
+            </div>
+
+            <div class="dp-verdict-box">
+              <div class="dp-verdict-body">
+                <div class="badge-row">
+                  <span class="badge badge-teal">Quick Verdict</span>
+                  <span class="badge badge-amber">${escapeHtml(p.badge)}</span>
+                  <span class="badge">${escapeHtml(p.tierLabel)}</span>
+                </div>
+                <h2>Who Should Buy the ${escapeHtml(p.name)}?</h2>
+                <p><strong>Best for:</strong> ${escapeHtml(p.bestFor)} &mdash; rated <strong>&#9733; ${escapeHtml(p.rating)}/5</strong> in our ${escapeHtml(p.categoryLabel)} lineup.</p>
+              </div>
+              <div class="btn-row" style="margin:0;">
+                <a class="btn btn-amazon btn-sm" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}-verdict">View Live Price &rarr;</a>
+                <a class="btn btn-outline btn-sm" href="../../guides/index.html">Compare Guides</a>
               </div>
             </div>
 
