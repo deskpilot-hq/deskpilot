@@ -46,3 +46,12 @@
 - **الموضوع:** `مراقبة عدد الزيارات في بحث Google لـ https://deskpilot.live/`
 - **المنصة / التفاصيل:** Google Search Console (`https://deskpilot.live/`) — إشعار معلم رئيسي (Milestone): بدأت أنظمة Google منذ **18 ديسمبر 2026** في جمع بيانات مرات الظهور على بحث Google، مما يؤكد بدء ظهور صفحات الموقع في نتائج البحث (نوع الرسالة `[WNC-756200]`).
 - **الإجراء التالي:** متابعة تقارير الأداء (أهم الصفحات وطلبات البحث) وتقرير أخطاء الزحف في Search Console بانتظام لتحسين الصفحات ذات مرات الظهور المرتفعة وتصحيح أي أخطاء زحف أو فهرسة.
+
+## 2026-12-22 — تنبيه Google Search Console (ظهور المنتجات في علامة التبويب «التسوّق»)
+
+### 7. Google Search Console — منتج نشط لا يظهر في علامة التبويب «التسوّق» (`deskpilot.live`)
+- **تاريخ الرسالة:** Tue, 22 Dec 2026 02:18:05 -0800 *(معرّف الرسالة: `1a29d421c04ac1d8`)*
+- **المرسل:** `Google Search Console Team <sc-noreply@google.com>`
+- **الموضوع:** `https://deskpilot.live/، لا تظهر منتجاتك في علامة التبويب "التسوّق" على "بحث Google"`
+- **المنصة / التفاصيل:** Google Search Console (`https://deskpilot.live/`) — رصد Google **منتجاً واحداً نشطاً (1 active product)** على الموقع لا يظهر حالياً في علامة التبويب «التسوّق» (Shopping tab) في بحث Google (نوع الرسالة `[WNC-20286279]`).
+- **الإجراء التالي:** مراجعة بيانات `Product` المنظّمة (Structured Data / Merchant listings) في Search Console، والتحقق مما إذا كان هناك منتج يتطلب تعديل الـ Schema (كموقع مراجعات/أفلييت وليس متجر Shopify/WooCommerce) أو ربط Google Merchant Center إذا كان مناسباً لمنتجات DeskPilot.
