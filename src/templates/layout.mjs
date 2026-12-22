@@ -65,14 +65,14 @@ export function renderLayout({
     : "";
 
   const navItems = [
-    { key: "gear", label: "Desk Gear", href: `${root}gear/index.html` },
-    { key: "deals", label: "AliExpress Deals", href: `${root}deals/index.html` },
-    { key: "software", label: "AI Stack", href: `${root}software/index.html` },
-    { key: "kits", label: "Kits", href: `${root}kits/index.html` },
-    { key: "guides", label: "Guides", href: `${root}guides/index.html` },
-    { key: "links", label: "Links", href: `${root}links/index.html` },
-    { key: "contact", label: "Contact", href: `${root}contact/index.html` },
-    { key: "finder", label: "Setup Finder", href: `${root}finder/index.html`, cta: true }
+    { key: "gear", label: "Desk Gear", href: `${root}gear/` },
+    { key: "deals", label: "AliExpress Deals", href: `${root}deals/` },
+    { key: "software", label: "AI Stack", href: `${root}software/` },
+    { key: "kits", label: "Kits", href: `${root}kits/` },
+    { key: "guides", label: "Guides", href: `${root}guides/` },
+    { key: "links", label: "Links", href: `${root}links/` },
+    { key: "contact", label: "Contact", href: `${root}contact/` },
+    { key: "finder", label: "Setup Finder", href: `${root}finder/`, cta: true }
   ];
 
   return `<!DOCTYPE html>
@@ -103,12 +103,12 @@ export function renderLayout({
 <body data-root="${root}">
   <div class="ftc-bar">
     Reader-supported: When you buy through links on ${escapeHtml(config.brand)}, we may earn an affiliate commission at no extra cost to you.
-    <a href="${root}disclosure/index.html">Full Disclosure</a>
+    <a href="${root}disclosure/">Full Disclosure</a>
   </div>
 
   <header class="site-header">
     <div class="container nav-inner">
-      <a class="brand" href="${root}index.html">
+      <a class="brand" href="${root}">
         <span class="brand-mark">DP</span>
         <span>${escapeHtml(config.brand)}</span>
       </a>
@@ -141,22 +141,22 @@ export function renderLayout({
         <div>
           <strong style="color: var(--ink);">Explore</strong>
           <ul class="footer-links">
-            <li><a href="${root}gear/index.html">Curated Desk Gear</a></li>
-            <li><a href="${root}deals/index.html">AliExpress Hot Deals</a></li>
-            <li><a href="${root}software/index.html">AI &amp; SaaS Stack</a></li>
-            <li><a href="${root}kits/index.html">Complete Setup Kits</a></li>
-            <li><a href="${root}guides/index.html">Buying Guides</a></li>
-            <li><a href="${root}finder/index.html">30-Second Setup Finder</a></li>
+            <li><a href="${root}gear/">Curated Desk Gear</a></li>
+            <li><a href="${root}deals/">AliExpress Hot Deals</a></li>
+            <li><a href="${root}software/">AI &amp; SaaS Stack</a></li>
+            <li><a href="${root}kits/">Complete Setup Kits</a></li>
+            <li><a href="${root}guides/">Buying Guides</a></li>
+            <li><a href="${root}finder/">30-Second Setup Finder</a></li>
           </ul>
         </div>
         <div>
           <strong style="color: var(--ink);">Trust &amp; Policies</strong>
           <ul class="footer-links">
-            <li><a href="${root}about/index.html">About &amp; Testing Method</a></li>
-            <li><a href="${root}disclosure/index.html">Affiliate Disclosure</a></li>
-            <li><a href="${root}privacy/index.html">Privacy Policy</a></li>
-            <li><a href="${root}contact/index.html">Custom Setup Request</a></li>
-            <li><a href="${root}links/index.html">Social Link Hub</a></li>
+            <li><a href="${root}about/">About &amp; Testing Method</a></li>
+            <li><a href="${root}disclosure/">Affiliate Disclosure</a></li>
+            <li><a href="${root}privacy/">Privacy Policy</a></li>
+            <li><a href="${root}contact/">Custom Setup Request</a></li>
+            <li><a href="${root}links/">Social Link Hub</a></li>
           </ul>
         </div>
       </div>

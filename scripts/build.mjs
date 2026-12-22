@@ -21,7 +21,7 @@ function writeOut(relPath, content) {
 function productCard(p, depth, config) {
   const root = prefixForDepth(depth);
   const photoHtml = p.image
-    ? `<a href="${root}gear/${escapeHtml(p.slug)}/index.html" class="card-photo">
+    ? `<a href="${root}gear/${escapeHtml(p.slug)}/" class="card-photo">
         <img src="${root}assets/images/${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" loading="lazy">
         <span class="photo-badge">${escapeHtml(p.badge)}</span>
       </a>`
@@ -35,7 +35,7 @@ function productCard(p, depth, config) {
       <span class="rating-pill">&#9733; ${escapeHtml(p.rating)}/5</span>
       <span class="badge">${escapeHtml(p.categoryLabel)}</span>
     </div>
-    <h3><a href="${root}gear/${escapeHtml(p.slug)}/index.html" style="color:var(--ink);">${escapeHtml(p.name)}</a></h3>
+    <h3><a href="${root}gear/${escapeHtml(p.slug)}/" style="color:var(--ink);">${escapeHtml(p.name)}</a></h3>
     <p style="margin:0;color:var(--muted);font-size:0.9rem;">${escapeHtml(p.bestFor)}</p>
     <div class="price-box">
       <span class="price-range">${escapeHtml(p.approxRange || p.tierLabel)}</span>
@@ -43,7 +43,7 @@ function productCard(p, depth, config) {
     </div>
     <div class="card-actions">
       <a class="btn btn-amazon btn-sm" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}">Check Price on Amazon</a>
-      <a class="btn btn-outline btn-sm" href="${root}gear/${escapeHtml(p.slug)}/index.html">Details</a>
+      <a class="btn btn-outline btn-sm" href="${root}gear/${escapeHtml(p.slug)}/">Details</a>
     </div>
   </article>`;
 }
@@ -57,14 +57,14 @@ function softwareCard(s, depth, config) {
       <span class="badge badge-indigo">${escapeHtml(s.categoryLabel)}</span>
       <span class="badge">${escapeHtml(s.badge)}</span>
     </div>
-    <h3><a href="${root}software/${escapeHtml(s.slug)}/index.html" style="color:var(--ink);">${escapeHtml(s.name)}</a></h3>
+    <h3><a href="${root}software/${escapeHtml(s.slug)}/" style="color:var(--ink);">${escapeHtml(s.name)}</a></h3>
     <p style="margin:0;color:var(--muted);font-size:0.9rem;">${escapeHtml(s.tagline)}</p>
     <div class="price-box">
       <span class="price-range" style="font-size:0.86rem;">${escapeHtml(s.priceHint || s.pricingModel)}</span>
     </div>
     <div class="card-actions">
       <a class="btn btn-saas btn-sm" href="${escapeHtml(saasUrl(s, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="saas" data-track-id="${escapeHtml(s.id)}">${escapeHtml(s.ctaText)}</a>
-      <a class="btn btn-outline btn-sm" href="${root}software/${escapeHtml(s.slug)}/index.html">Review</a>
+      <a class="btn btn-outline btn-sm" href="${root}software/${escapeHtml(s.slug)}/">Review</a>
     </div>
   </article>`;
 }
@@ -183,7 +183,7 @@ function newsletterSection(depth) {
             <button class="btn btn-amazon" type="submit">Send Checklist</button>
           </form>
           <div id="dp-newsletter-status"></div>
-          <p style="font-size:0.78rem;margin-top:8px;color:#94A3B8;">Instant access included. Read our <a href="${root}privacy/index.html" style="color:#5EEAD4;">Privacy Policy</a>.</p>
+          <p style="font-size:0.78rem;margin-top:8px;color:#94A3B8;">Instant access included. Read our <a href="${root}privacy/" style="color:#5EEAD4;">Privacy Policy</a>.</p>
         </div>
       </div>
     </div>
@@ -307,12 +307,12 @@ export function buildSite() {
             <h1>Build a Smarter Desk &amp; Everyday Kit &mdash; Without Wasting Hours Comparing Specs</h1>
             <p class="lead">DeskPilot tests and curates standout essentials across Electronics, Durable Clothing, Home &amp; Tech Tools, Fitness &amp; Recovery, and Desk Setups&mdash;paired with high-leverage AI tools.</p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="./gear/index.html">Shop ${products.length} Verified Picks &rarr;</a>
-              ${aliexpressDeals.length ? `<a class="btn btn-aliexpress" href="./deals/index.html">Today's ${aliexpressDeals.length} Live Deals &rarr;</a>` : ""}
+              <a class="btn btn-primary" href="./gear/">Shop ${products.length} Verified Picks &rarr;</a>
+              ${aliexpressDeals.length ? `<a class="btn btn-aliexpress" href="./deals/">Today's ${aliexpressDeals.length} Live Deals &rarr;</a>` : ""}
             </div>
             <div class="dp-hero-secondary-links">
-              <a href="./finder/index.html">Try the 30-Sec Setup Finder &rarr;</a>
-              <a href="./software/index.html">Explore AI &amp; SaaS Stack &rarr;</a>
+              <a href="./finder/">Try the 30-Sec Setup Finder &rarr;</a>
+              <a href="./software/">Explore AI &amp; SaaS Stack &rarr;</a>
             </div>
             <div class="dp-trust-strip" aria-label="DeskPilot quality guarantees">
               <span class="dp-trust-item">Verified Specs &amp; Trade-Offs</span>
@@ -343,30 +343,30 @@ export function buildSite() {
               <h2>Browse by Department</h2>
               <p class="section-sub">Jump straight to the category you need today.</p>
             </div>
-            <a class="btn btn-outline btn-sm" href="./gear/index.html">View Full Catalog &rarr;</a>
+            <a class="btn btn-outline btn-sm" href="./gear/">View Full Catalog &rarr;</a>
           </div>
           <div class="grid-4" style="grid-template-columns:repeat(auto-fit,minmax(195px,1fr));">
-            <a class="card" href="./gear/index.html?cat=electronics" style="text-decoration:none;">
+            <a class="card" href="./gear/?cat=electronics" style="text-decoration:none;">
               <span class="badge badge-indigo">Electronics</span>
               <h3 style="margin:2px 0;">Headphones &amp; Power</h3>
               <span style="font-size:0.86rem;color:var(--muted);">ANC audio, 200W chargers &amp; docks &rarr;</span>
             </a>
-            <a class="card" href="./gear/index.html?cat=apparel" style="text-decoration:none;">
+            <a class="card" href="./gear/?cat=apparel" style="text-decoration:none;">
               <span class="badge badge-teal">Clothing &amp; Apparel</span>
               <h3 style="margin:2px 0;">Everyday Wear</h3>
               <span style="font-size:0.86rem;color:var(--muted);">Packable rain shells &amp; heavy tees &rarr;</span>
             </a>
-            <a class="card" href="./gear/index.html?cat=tools" style="text-decoration:none;">
+            <a class="card" href="./gear/?cat=tools" style="text-decoration:none;">
               <span class="badge badge-amber">Tools &amp; EDC</span>
               <h3 style="margin:2px 0;">DIY &amp; Tech Repair</h3>
               <span style="font-size:0.86rem;color:var(--muted);">20V cordless drills &amp; 64-bit kits &rarr;</span>
             </a>
-            <a class="card" href="./gear/index.html?cat=sports" style="text-decoration:none;">
+            <a class="card" href="./gear/?cat=sports" style="text-decoration:none;">
               <span class="badge badge-teal">Sports &amp; Fitness</span>
               <h3 style="margin:2px 0;">Home Gym &amp; Recovery</h3>
               <span style="font-size:0.86rem;color:var(--muted);">Adjustable weights &amp; Theragun &rarr;</span>
             </a>
-            <a class="card" href="./gear/index.html?cat=ergonomics" style="text-decoration:none;">
+            <a class="card" href="./gear/?cat=ergonomics" style="text-decoration:none;">
               <span class="badge badge-amber">Desk &amp; Creator</span>
               <h3 style="margin:2px 0;">Mics, Arms &amp; Lights</h3>
               <span style="font-size:0.86rem;color:var(--muted);">Monitor bars, arms &amp; studio mics &rarr;</span>
@@ -382,24 +382,24 @@ export function buildSite() {
               <h2>Complete Hybrid Setup Kits</h2>
               <p class="section-sub">Start with a proven desk + software blueprint tailored to your daily work.</p>
             </div>
-            <a class="btn btn-outline btn-sm" href="./kits/index.html">View All 4 Kits &rarr;</a>
+            <a class="btn btn-outline btn-sm" href="./kits/">View All 4 Kits &rarr;</a>
           </div>
           <div class="grid-2">
             ${kits.map((k) => `
               <article class="card">
-                ${k.image ? `<a href="./kits/${escapeHtml(k.slug)}/index.html" class="kit-photo"><img src="./assets/images/${escapeHtml(k.image)}" alt="${escapeHtml(k.title)}" loading="lazy"><span class="photo-badge">${escapeHtml(k.heroTag)}</span></a>` : ""}
+                ${k.image ? `<a href="./kits/${escapeHtml(k.slug)}/" class="kit-photo"><img src="./assets/images/${escapeHtml(k.image)}" alt="${escapeHtml(k.title)}" loading="lazy"><span class="photo-badge">${escapeHtml(k.heroTag)}</span></a>` : ""}
                 <div class="badge-row">
                   <span class="badge badge-teal">${escapeHtml(k.heroTag)}</span>
                   <span class="badge">${escapeHtml(k.budgetLabel)}</span>
                 </div>
-                <h3><a href="./kits/${escapeHtml(k.slug)}/index.html" style="color:var(--ink);">${escapeHtml(k.title)}</a></h3>
+                <h3><a href="./kits/${escapeHtml(k.slug)}/" style="color:var(--ink);">${escapeHtml(k.title)}</a></h3>
                 <p style="margin:0;color:var(--muted);">${escapeHtml(k.subtitle)}</p>
                 <div class="meta-line">
                   <span>Includes <strong>${k.productIds.length} hardware</strong> + <strong>${k.softwareIds.length} AI tools</strong></span>
                   <span>For: ${escapeHtml(k.audience)}</span>
                 </div>
                 <div class="card-actions">
-                  <a class="btn btn-primary btn-sm" href="./kits/${escapeHtml(k.slug)}/index.html">Open Full Blueprint</a>
+                  <a class="btn btn-primary btn-sm" href="./kits/${escapeHtml(k.slug)}/">Open Full Blueprint</a>
                 </div>
               </article>
             `).join("")}
@@ -415,9 +415,9 @@ export function buildSite() {
               <h2>Live AliExpress Hot Deals (Updated Daily)</h2>
               <p class="section-sub">Trending global gear synced directly via the AliExpress Affiliate API with daily verified pricing${aeSyncedDate ? ` (${escapeHtml(aeSyncedDate)})` : ""}.</p>
             </div>
-            <a class="btn btn-outline btn-sm" href="./deals/index.html">Explore All ${aliexpressDeals.length} Deals &rarr;</a>
+            <a class="btn btn-outline btn-sm" href="./deals/">Explore All ${aliexpressDeals.length} Deals &rarr;</a>
           </div>
-          ${dealOfTheDayCard(pickDealOfTheDay(aliexpressDeals), aeSyncedDate, "./deals/index.html")}
+          ${dealOfTheDayCard(pickDealOfTheDay(aliexpressDeals), aeSyncedDate, "./deals/")}
           <div class="grid-4">
             ${pickFeaturedDeals(aliexpressDeals, 8).map((d) => aliexpressDealCard(d, aeSyncedDate)).join("")}
           </div>
@@ -431,7 +431,7 @@ export function buildSite() {
               <h2>Featured Picks Across All Departments</h2>
               <p class="section-sub">Electronics, Apparel, Tools, Sports &amp; Desk Gear selected for durability and value.</p>
             </div>
-            <a class="btn btn-outline btn-sm" href="./gear/index.html">Browse All ${products.length} Products &rarr;</a>
+            <a class="btn btn-outline btn-sm" href="./gear/">Browse All ${products.length} Products &rarr;</a>
           </div>
           <div class="grid-3">
             ${[
@@ -453,7 +453,7 @@ export function buildSite() {
               <h2>High-Leverage AI &amp; SaaS Stack</h2>
               <p class="section-sub">Curated AI voice narration and 24/7 AI assistant tools built for creators and solo builders.</p>
             </div>
-            <a class="btn btn-outline btn-sm" href="./software/index.html">Explore All ${software.length} Tools &rarr;</a>
+            <a class="btn btn-outline btn-sm" href="./software/">Explore All ${software.length} Tools &rarr;</a>
           </div>
           <div class="${software.length <= 2 ? "grid-2" : software.length === 3 ? "grid-3" : "grid-4"}">
             ${software.slice(0, 4).map((s) => softwareCard(s, 0, config)).join("")}
@@ -468,7 +468,7 @@ export function buildSite() {
               <h2>In-Depth Buying Guides</h2>
               <p class="section-sub">Clear comparisons and step-by-step checklists with zero fluff.</p>
             </div>
-            <a class="btn btn-outline btn-sm" href="./guides/index.html">All Guides &rarr;</a>
+            <a class="btn btn-outline btn-sm" href="./guides/">All Guides &rarr;</a>
           </div>
           <div class="grid-3">
             ${[...guides.slice(-3).reverse(), ...guides.slice(0, 3)].map((g) => `
@@ -477,10 +477,10 @@ export function buildSite() {
                   <span class="badge badge-teal">${escapeHtml(g.category)}</span>
                   <span class="badge">${escapeHtml(g.readTime)}</span>
                 </div>
-                <h3><a href="./guides/${escapeHtml(g.slug)}/index.html" style="color:var(--ink);">${escapeHtml(g.title)}</a></h3>
+                <h3><a href="./guides/${escapeHtml(g.slug)}/" style="color:var(--ink);">${escapeHtml(g.title)}</a></h3>
                 <p style="margin:0;color:var(--muted);font-size:0.92rem;">${escapeHtml(g.description)}</p>
                 <div class="card-actions">
-                  <a class="btn btn-outline btn-sm" href="./guides/${escapeHtml(g.slug)}/index.html">Read Guide &rarr;</a>
+                  <a class="btn btn-outline btn-sm" href="./guides/${escapeHtml(g.slug)}/">Read Guide &rarr;</a>
                 </div>
               </article>
             `).join("")}
@@ -503,7 +503,7 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / All Gear</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / All Gear</div>
           <h1>Curated Gear Across 5 Departments</h1>
           <p class="lead">Filter by department or budget tier across Electronics, Apparel, Tools, Sports &amp; Fitness, and Desk Hardware. Live prices and availability are checked directly on Amazon.</p>
           <div class="filter-bar">
@@ -570,7 +570,7 @@ export function buildSite() {
       bodyHtml: `
         <section class="section">
           <div class="container">
-            <div class="breadcrumbs"><a href="../../index.html">Home</a> / <a href="../index.html">Desk Gear</a> / ${escapeHtml(p.name)}</div>
+            <div class="breadcrumbs"><a href="../../">Home</a> / <a href="../">Desk Gear</a> / ${escapeHtml(p.name)}</div>
             <div class="hero-grid" style="margin-bottom:28px;">
               <div>
                 <div class="badge-row" style="margin-bottom:10px;">
@@ -588,7 +588,7 @@ export function buildSite() {
                 <div class="btn-row">
                   <a class="btn btn-amazon" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}">Check Current Price on Amazon &rarr;</a>
                   ${config.aliexpressUrl ? `<a class="btn btn-aliexpress" href="${escapeHtml(config.aliexpressUrl)}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="${escapeHtml(p.id)}">Global Deals on AliExpress &rarr;</a>` : ""}
-                  <a class="btn btn-outline" href="../../finder/index.html">Match With My Setup</a>
+                  <a class="btn btn-outline" href="../../finder/">Match With My Setup</a>
                 </div>
                 <div class="dp-trust-strip" aria-label="Purchase confidence notes" style="margin-top:14px;padding-top:12px;">
                   <span class="dp-trust-item">Specs Verified</span>
@@ -614,7 +614,7 @@ export function buildSite() {
               </div>
               <div class="btn-row" style="margin:0;">
                 <a class="btn btn-amazon btn-sm" href="${escapeHtml(amazonUrl(p, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${escapeHtml(p.id)}-verdict">View Live Price &rarr;</a>
-                <a class="btn btn-outline btn-sm" href="../../guides/index.html">Compare Guides</a>
+                <a class="btn btn-outline btn-sm" href="../../guides/">Compare Guides</a>
               </div>
             </div>
 
@@ -657,7 +657,7 @@ export function buildSite() {
                   <h3 style="margin:6px 0 4px;">Compare Budget Alternatives in ${escapeHtml(p.categoryLabel)}</h3>
                   <p style="margin:0;color:var(--muted);font-size:0.9rem;">Explore live-discounted accessories &amp; global offers updated daily via our AliExpress Deals Hub.</p>
                 </div>
-                <a class="btn btn-aliexpress btn-sm" href="../../deals/index.html?cat=${escapeHtml(mappedAeCat)}">View Live Deals &rarr;</a>
+                <a class="btn btn-aliexpress btn-sm" href="../../deals/?cat=${escapeHtml(mappedAeCat)}">View Live Deals &rarr;</a>
               </div>
             ` : ""}
 
@@ -694,7 +694,7 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / AI Stack</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / AI Stack</div>
           <h1>AI &amp; SaaS Productivity Stack</h1>
           <p class="lead">Every tool here solves a concrete bottleneck—from studio AI voiceovers and multilingual dubbing to 24/7 citation-backed customer assistants.</p>
           <div class="filter-bar">
@@ -736,7 +736,7 @@ export function buildSite() {
       bodyHtml: `
         <section class="section">
           <div class="container">
-            <div class="breadcrumbs"><a href="../../index.html">Home</a> / <a href="../index.html">AI Stack</a> / ${escapeHtml(s.name)}</div>
+            <div class="breadcrumbs"><a href="../../">Home</a> / <a href="../">AI Stack</a> / ${escapeHtml(s.name)}</div>
             <div class="hero-grid" style="margin-bottom:28px;">
               <div>
                 <div class="badge-row" style="margin-bottom:10px;">
@@ -748,7 +748,7 @@ export function buildSite() {
                 <p><strong>Best for:</strong> ${escapeHtml(s.bestFor)}<br><strong>Pricing:</strong> ${escapeHtml(s.pricingModel)}</p>
                 <div class="btn-row">
                   <a class="btn btn-saas" href="${escapeHtml(saasUrl(s, config))}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="saas" data-track-id="${escapeHtml(s.id)}">${escapeHtml(s.ctaText)} &rarr;</a>
-                  <a class="btn btn-outline" href="../../finder/index.html">Build Full Stack</a>
+                  <a class="btn btn-outline" href="../../finder/">Build Full Stack</a>
                 </div>
               </div>
               <div class="card-art" style="min-height:220px;">
@@ -811,7 +811,7 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / AliExpress Deals</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / AliExpress Deals</div>
           <h1>Live AliExpress Hot Deals</h1>
           <p class="lead">Trending products fetched directly from the AliExpress Affiliate API across all 5 DeskPilot departments${aeSyncedDate ? ` · Last synced: <strong>${escapeHtml(aeSyncedDate)}</strong>` : ""}.</p>
           ${aliexpressDeals.length ? `
@@ -868,24 +868,24 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / Complete Kits</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / Complete Kits</div>
           <h1>Complete Desk &amp; AI Blueprints</h1>
           <p class="lead">Don't guess compatibility piece by piece. Pick the workstation blueprint that matches your work and budget.</p>
           <div class="grid-2">
             ${kits.map((k) => `
               <article class="card">
-                ${k.image ? `<a href="./${escapeHtml(k.slug)}/index.html" class="kit-photo"><img src="../assets/images/${escapeHtml(k.image)}" alt="${escapeHtml(k.title)}" loading="lazy"><span class="photo-badge">${escapeHtml(k.heroTag)}</span></a>` : ""}
+                ${k.image ? `<a href="./${escapeHtml(k.slug)}/" class="kit-photo"><img src="../assets/images/${escapeHtml(k.image)}" alt="${escapeHtml(k.title)}" loading="lazy"><span class="photo-badge">${escapeHtml(k.heroTag)}</span></a>` : ""}
                 <div class="badge-row">
                   <span class="badge badge-teal">${escapeHtml(k.heroTag)}</span>
                   <span class="badge">${escapeHtml(k.budgetLabel)}</span>
                 </div>
-                <h2><a href="./${escapeHtml(k.slug)}/index.html" style="color:var(--ink);">${escapeHtml(k.title)}</a></h2>
+                <h2><a href="./${escapeHtml(k.slug)}/" style="color:var(--ink);">${escapeHtml(k.title)}</a></h2>
                 <p style="color:var(--muted);margin:0;">${escapeHtml(k.whyItWorks)}</p>
                 <div class="meta-line">
                   <span>Target: <strong>${escapeHtml(k.audience)}</strong></span>
                 </div>
                 <div class="card-actions">
-                  <a class="btn btn-primary" href="./${escapeHtml(k.slug)}/index.html">View Blueprint &amp; Links &rarr;</a>
+                  <a class="btn btn-primary" href="./${escapeHtml(k.slug)}/">View Blueprint &amp; Links &rarr;</a>
                 </div>
               </article>
             `).join("")}
@@ -910,7 +910,7 @@ export function buildSite() {
       bodyHtml: `
         <section class="section">
           <div class="container">
-            <div class="breadcrumbs"><a href="../../index.html">Home</a> / <a href="../index.html">Kits</a> / ${escapeHtml(k.title)}</div>
+            <div class="breadcrumbs"><a href="../../">Home</a> / <a href="../">Kits</a> / ${escapeHtml(k.title)}</div>
             <div class="badge-row" style="margin-bottom:10px;">
               <span class="badge badge-teal">${escapeHtml(k.heroTag)}</span>
               <span class="badge">${escapeHtml(k.budgetLabel)}</span>
@@ -953,7 +953,7 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / Guides</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / Guides</div>
           <h1>Buying Guides &amp; Setup Blueprints</h1>
           <p class="lead">Straight-to-the-point comparisons and checklists updated for 2026 workflows.</p>
           <div class="grid-2">
@@ -963,10 +963,10 @@ export function buildSite() {
                   <span class="badge badge-teal">${escapeHtml(g.category)}</span>
                   <span class="badge">${escapeHtml(g.readTime)}</span>
                 </div>
-                <h2><a href="./${escapeHtml(g.slug)}/index.html" style="color:var(--ink);">${escapeHtml(g.title)}</a></h2>
+                <h2><a href="./${escapeHtml(g.slug)}/" style="color:var(--ink);">${escapeHtml(g.title)}</a></h2>
                 <p style="color:var(--muted);margin:0;">${escapeHtml(g.description)}</p>
                 <div class="card-actions">
-                  <a class="btn btn-primary btn-sm" href="./${escapeHtml(g.slug)}/index.html">Read Full Guide &rarr;</a>
+                  <a class="btn btn-primary btn-sm" href="./${escapeHtml(g.slug)}/">Read Full Guide &rarr;</a>
                 </div>
               </article>
             `).join("")}
@@ -1007,7 +1007,7 @@ export function buildSite() {
       bodyHtml: `
         <section class="section">
           <div class="container article-body">
-            <div class="breadcrumbs"><a href="../../index.html">Home</a> / <a href="../index.html">Guides</a> / ${escapeHtml(g.category)}</div>
+            <div class="breadcrumbs"><a href="../../">Home</a> / <a href="../">Guides</a> / ${escapeHtml(g.category)}</div>
             <div class="badge-row" style="margin-bottom:10px;">
               <span class="badge badge-teal">${escapeHtml(g.category)}</span>
               <span class="badge">${escapeHtml(g.readTime)}</span>
@@ -1024,7 +1024,7 @@ export function buildSite() {
                   const obj = isProd ? productById[qp.itemId] : softwareById[qp.itemId];
                   if (!obj) return "";
                   const url = isProd ? amazonUrl(obj, config) : saasUrl(obj, config);
-                  const detailHref = isProd ? `../../gear/${obj.slug}/index.html` : `../../software/${obj.slug}/index.html`;
+                  const detailHref = isProd ? `../../gear/${obj.slug}/` : `../../software/${obj.slug}/`;
                   return `
                     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;background:#fff;border-radius:10px;border:1px solid var(--border);">
                       <div>
@@ -1087,7 +1087,7 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / Setup Finder</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / Setup Finder</div>
           <h1>30-Second Desk &amp; AI Stack Finder</h1>
           <p class="lead">Select your role, budget tier, main desk frustration, and software goal—DeskPilot builds your personalized gear + AI blueprint instantly.</p>
 
@@ -1151,12 +1151,12 @@ export function buildSite() {
 
           <h3 style="margin:10px 0 10px;">As Seen in Latest YouTube Shorts</h3>
           ${aliexpressDeals.length ? `
-          <a class="hub-link" href="../deals/index.html" style="border-color:var(--rose-ink);background:linear-gradient(135deg,#FFF1F2,#FAF5FF);">
+          <a class="hub-link" href="../deals/" style="border-color:var(--rose-ink);background:linear-gradient(135deg,#FFF1F2,#FAF5FF);">
             <span>Browse All ${aliexpressDeals.length} Live AliExpress Deals (Daily Prices)</span>
             <span class="badge" style="background:var(--rose-soft);color:var(--rose-ink);">Live Deals</span>
           </a>` : ""}
           ${[...products].slice(-4).reverse().map((p) => `
-            <a class="hub-link" href="../gear/${escapeHtml(p.slug)}/index.html">
+            <a class="hub-link" href="../gear/${escapeHtml(p.slug)}/">
               <span>${escapeHtml(p.name)}</span>
               <span class="badge badge-teal">Latest Pick</span>
             </a>
@@ -1173,15 +1173,15 @@ export function buildSite() {
           }).join("") : ""}
 
           <h3 style="margin:22px 0 10px;">Setup Blueprints &amp; Finder</h3>
-          <a class="hub-link" href="../finder/index.html">
+          <a class="hub-link" href="../finder/">
             <span>30-Second Desk &amp; AI Setup Finder</span>
             <span class="badge badge-teal">Start Here</span>
           </a>
-          <a class="hub-link" href="../kits/minimalist-remote-desk/index.html">
+          <a class="hub-link" href="../kits/minimalist-remote-desk/">
             <span>The Minimalist Remote Desk Kit</span>
             <span class="badge">Blueprint</span>
           </a>
-          <a class="hub-link" href="../kits/creator-audio-video-studio/index.html">
+          <a class="hub-link" href="../kits/creator-audio-video-studio/">
             <span>Faceless YouTube &amp; Shorts Studio Kit</span>
             <span class="badge">Creator</span>
           </a>
@@ -1234,7 +1234,7 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container article-body">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / About</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / About</div>
           <h1>About ${escapeHtml(config.brand)}</h1>
           <p class="lead">${escapeHtml(config.brand)} exists to solve one practical problem: most workspace guides ignore software workflows, and most AI tool lists ignore physical ergonomics.</p>
           <h2>How We Evaluate Hardware &amp; Software</h2>
@@ -1243,7 +1243,7 @@ export function buildSite() {
             <li><strong>Budget Tier Transparency:</strong> We pair budget picks ($) alongside pro flagships ($$$) so beginners never overspend on day one.</li>
             <li><strong>Editorial Independence:</strong> Commissions never dictate rankings, and every review calls out real trade-offs alongside strengths.</li>
           </ul>
-          <p><a class="btn btn-primary" href="../finder/index.html">Try the Setup Finder</a></p>
+          <p><a class="btn btn-primary" href="../finder/">Try the Setup Finder</a></p>
         </div>
       </section>
     `
@@ -1259,7 +1259,7 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container article-body">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / Contact</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / Contact</div>
           <h1>Custom Setup Request &amp; Support</h1>
           <p class="lead">Need instant guidance? Click <strong>Ask DeskPilot AI</strong> in the bottom-right corner for 24/7 matching—or send a detailed workspace request below.</p>
           <div class="card">
@@ -1295,7 +1295,7 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container article-body">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / Affiliate Disclosure</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / Affiliate Disclosure</div>
           <h1>Affiliate Disclosure</h1>
           <div class="amazon-required" style="margin:18px 0;">
             As an Amazon Associate, ${escapeHtml(config.brand)} earns from qualifying purchases.
@@ -1318,7 +1318,7 @@ export function buildSite() {
     bodyHtml: `
       <section class="section">
         <div class="container article-body">
-          <div class="breadcrumbs"><a href="../index.html">Home</a> / Privacy Policy</div>
+          <div class="breadcrumbs"><a href="../">Home</a> / Privacy Policy</div>
           <h1>Privacy Policy</h1>
           <p class="lead">We collect the minimum information necessary to operate ${escapeHtml(config.brand)} cleanly and respectfully.</p>
           <h2>Information You Provide</h2>
@@ -1343,8 +1343,8 @@ export function buildSite() {
           <h1 style="margin-top:12px;">We couldn't find that setup page</h1>
           <p class="lead" style="margin:0 auto 24px;">Jump back to the homepage or launch the 30-second Setup Finder.</p>
           <div class="btn-row" style="justify-content:center;">
-            <a class="btn btn-primary" href="./index.html">Back to Home</a>
-            <a class="btn btn-outline" href="./finder/index.html">Launch Setup Finder</a>
+            <a class="btn btn-primary" href="./">Back to Home</a>
+            <a class="btn btn-outline" href="./finder/">Launch Setup Finder</a>
           </div>
         </div>
       </section>

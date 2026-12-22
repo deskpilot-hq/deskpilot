@@ -216,7 +216,7 @@
           </div>
           <div class="card-actions">
             <a class="btn btn-amazon btn-sm" href="${item.affiliateUrl}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="amazon" data-track-id="${item.id}">Check Price on Amazon</a>
-            <a class="btn btn-outline btn-sm" href="${root}gear/${item.slug}/index.html">Read Review</a>
+            <a class="btn btn-outline btn-sm" href="${root}gear/${item.slug}/">Read Review</a>
           </div>
         </div>
       `).join("");
@@ -231,7 +231,7 @@
           <p style="font-size:0.9rem;color:var(--muted);margin:0;">${item.tagline}</p>
           <div class="card-actions">
             <a class="btn btn-saas btn-sm" href="${item.affiliateUrl}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="saas" data-track-id="${item.id}">${item.ctaText}</a>
-            <a class="btn btn-outline btn-sm" href="${root}software/${item.slug}/index.html">Tool Breakdown</a>
+            <a class="btn btn-outline btn-sm" href="${root}software/${item.slug}/">Tool Breakdown</a>
           </div>
         </div>
       `).join("");
@@ -312,7 +312,7 @@
 
     if (q.includes("affiliate") || q.includes("commission") || q.includes("disclosure")) {
       appendMsg(
-        `DeskPilot is 100% reader-supported. Clicking an Amazon or SaaS link never raises your price, and our picks follow our <a href="${root}disclosure/index.html">editorial disclosure policy</a>.`,
+        `DeskPilot is 100% reader-supported. Clicking an Amazon or SaaS link never raises your price, and our picks follow our <a href="${root}disclosure/">editorial disclosure policy</a>.`,
         "bot"
       );
       return;
@@ -354,7 +354,7 @@
 
     if (combined.length === 0) {
       appendMsg(
-        `I didn't find an exact keyword match for "<em>${raw.replace(/</g, "&lt;")}</em>", but you can browse <a href="${root}deals/index.html"><strong>Live AliExpress Deals</strong></a>, take our <a href="${root}finder/index.html"><strong>30-Second Setup Finder</strong></a>, or submit a <a href="${root}contact/index.html">custom desk request</a>.`,
+        `I didn't find an exact keyword match for "<em>${raw.replace(/</g, "&lt;")}</em>", but you can browse <a href="${root}deals/"><strong>Live AliExpress Deals</strong></a>, take our <a href="${root}finder/"><strong>30-Second Setup Finder</strong></a>, or submit a <a href="${root}contact/">custom desk request</a>.`,
         "bot"
       );
       return;
@@ -368,7 +368,7 @@
           const discStr = item.discPct ? ` (-${item.discPct}% OFF)` : "";
           return `<a class="dp-mini-card" href="${item.url}" target="_blank" rel="nofollow sponsored noopener" data-track-kind="aliexpress" data-track-id="ae-${item.id}"><strong>${shortTitle}</strong><span>AliExpress Live Deal · ${priceStr}${discStr}</span></a>`;
         }
-        const href = kind === "product" ? `${root}gear/${item.slug}/index.html` : `${root}software/${item.slug}/index.html`;
+        const href = kind === "product" ? `${root}gear/${item.slug}/` : `${root}software/${item.slug}/`;
         const tag = kind === "product" ? `${item.tierLabel} · Amazon` : `${item.categoryLabel} · SaaS`;
         return `<a class="dp-mini-card" href="${href}"><strong>${item.name}</strong><span>${tag} — ${item.bestFor}</span></a>`;
       })
@@ -437,7 +437,7 @@
     handleFormSubmit(
       newsForm,
       newsStatus,
-      `<div class="notice-ok">You're in! Here is your quick-start checklist: <a href="${root}guides/cable-management-ergonomics-checklist/index.html" style="color:#115E59;text-decoration:underline;">Open 15-Minute Desk Blueprint &rarr;</a></div>`
+      `<div class="notice-ok">You're in! Here is your quick-start checklist: <a href="${root}guides/cable-management-ergonomics-checklist/" style="color:#115E59;text-decoration:underline;">Open 15-Minute Desk Blueprint &rarr;</a></div>`
     );
   }
 
@@ -447,7 +447,7 @@
     handleFormSubmit(
       contactForm,
       contactStatus,
-      `<div class="notice-ok">Request received! While we review custom notes, try our <a href="${root}finder/index.html" style="color:#115E59;text-decoration:underline;">30-Second Setup Finder</a> for instant gear + AI tool matches.</div>`
+      `<div class="notice-ok">Request received! While we review custom notes, try our <a href="${root}finder/" style="color:#115E59;text-decoration:underline;">30-Second Setup Finder</a> for instant gear + AI tool matches.</div>`
     );
   }
 

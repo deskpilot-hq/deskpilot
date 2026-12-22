@@ -135,9 +135,15 @@ for (const file of htmlFiles) {
       continue;
     }
     const cleanRel = rawTarget.split("#")[0].split("?")[0];
+    if (/(?:^|\/)index\.html$/i.test(cleanRel)) {
+      errors.push(`${rel}: non-canonical internal link "${rawTarget}"; use trailing-slash folder URL instead of index.html.`);
+      continue;
+    }
     const resolved = path.resolve(path.dirname(file), cleanRel);
     if (!fs.existsSync(resolved)) {
       errors.push(`${rel}: broken relative link "${rawTarget}" -> ${resolved}`);
+    } else if (fs.statSync(resolved).isDirectory() && !fs.existsSync(path.join(resolved, "index.html"))) {
+      errors.push(`${rel}: broken directory link "${rawTarget}" (missing index.html) -> ${resolved}`);
     }
   }
 }
