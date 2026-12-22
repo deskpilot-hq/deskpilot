@@ -149,3 +149,8 @@
 - **Flow credits spent:** 0 (stills-only mode, per `flow_credit_policy.json`).
 - **DeskPilot quota this cycle:** 30 cr (unchanged).
 - **Product pages featured:** OCOOPA UT2s (`electronics`), Dreo Atom One (`desk-power`), Ember Mug 2 (`desk-power`) — all live at deskpilot.live.
+
+## Schedule & Style Overhaul (2026-12-22)
+- **New Daily Cadence (official):** 1 Long-form + 1 Short **every day** (7 Long + 7 Shorts/week) — updated `studio_publish_policy.json` (`weekly_quota_per_channel.total: 14`, daily cron at 13:00 Cairo prep → 15:00 publish).
+- **Narration Personality:** "Smart Salesperson" — witty, conversational, respectful of viewer intelligence, honest about pros/cons. Style guide at `docs/NARRATION_STYLE_GUIDE.md`. Applies from Long #04 (Friday) and Short #18 (Sunday).
+- **Flow Budget Impact:** DeskPilot still stills-only (0 cr) until renewal; Kokoro TTS free; render load ~2.5 hrs/week on current machine — acceptable.
