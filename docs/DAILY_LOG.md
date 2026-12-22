@@ -129,3 +129,23 @@
 - **Product:** MageGee Mini 60% (TS91) Ultra-Compact 61-Key Waterproof RGB Keyboard (`$19.05 — 57% OFF`)
 - **Live Deals URL:** https://deskpilot.live/deals/ (curated links: https://deskpilot.live/links/)
 - **YouTube Short #17 Published Publicly via Studio Browser (0 Flow credits):** https://youtube.com/shorts/5TX-epmoVyY (`UCpJ-AKfJBNGEjCTuL2tShxQ`, `youtube_studio_browser`, 10 tags verified, no checks issues)
+
+## GSC Milestone + Long-Form #02 Now Public (2026-12-18, confirmed 2026-12-22)
+- **Google Search Console:** `deskpilot.live` started collecting search impressions on 2026-12-18 (55 sitemap URLs submitted at onboarding).
+- **Long-Form #02 confirmed Public:** https://youtu.be/Up366foR_f8 is live (`علني` / Public) with full title, description, tags, and not-for-kids settings intact.
+- **Open items on Long #02:** custom `thumbnail.jpg` pending manual upload by owner (Studio file-upload permission denied in automation — `out/publish_result.json` updated, `thumbnail: pending_manual_upload`); first pinned comment not yet posted; duplicate Studio draft `sZypNMxL1AA` left untouched pending owner decision.
+
+## Growth Ops & UI Upgrade (2026-12-21/22)
+- **UI/UX + CRO upgrade deployed (`3d61d0e`):** added trust strip + Quick Verdict box on product pages, 2-CTA hero with secondary links, `:focus-visible` rings, solid CTA bar; verified 60 pages / 0 broken links / 0 compliance errors, 15/15 smoke, 9/9 live.
+- **3 Winter Amazon products added (`b8f3962`):** OCOOPA UT2s Magnetic Hand Warmers (`electronics`, Approx. $28–$40), Dreo Atom One 1500W Space Heater (`desk-power`, Approx. $35–$50), Ember Mug 2 Smart Mug (`desk-power`, Approx. $125–$150) — live at https://deskpilot.live/gear/ocoopa-hand-warmers-ut2/ , /gear/dreo-atom-one-space-heater/ , /gear/ember-mug-2-smart-mug/ with 3 `image-generator` studio photos (0 Flow credits), `pin-25/26/27` in the Pinterest RSS, and 3 new winter AliExpress queries (65 live deals total).
+- **SEO canonical link cleanup (`5f7937f`):** all internal `/index.html` hrefs normalized to clean trailing-slash URLs across `layout.mjs`, `app.js`, `build.mjs` — mitigates GSC "Alternate page with proper canonical" (3 pages); verify-site now rejects `index.html` internal hrefs.
+- **Tooling:** `uv` + Agent-Reach CLI v1.6.2 installed; `ui-ux-pro-max` + `impeccable` skills added.
+- **Revenue Watcher automation expanded:** now also searches Gmail for Google Search Console and YouTube/AdSense emails daily at 21:00 Africa/Cairo.
+
+## YouTube Long-Form #03 — Winter Desk Kit (2026-12-22)
+- **Published Live (Public) via Studio Browser:** https://youtu.be/qSYKowa12xE — *"3 Winter Desk Upgrades Worth It in 2026: OCOOPA Hand Warmers, Dreo Heater & Ember Mug 2"* (`1920x1080`, `143.1s` / `2m23s`, 0-credit `image-generator` stills + studio photos, Kokoro `am_michael` voiceover, `-14 LUFS`, chapters, custom thumbnail uploaded).
+- **Exception:** 15:00 Cairo scheduled slot 60-min ready buffer missed due to server restart at 12:47; video built and published immediately upon completion.
+- **First comment posted & verified:** Winter desk kit side-by-side + Amazon links on the watch page.
+- **Flow credits spent:** 0 (stills-only mode, per `flow_credit_policy.json`).
+- **DeskPilot quota this cycle:** 30 cr (unchanged).
+- **Product pages featured:** OCOOPA UT2s (`electronics`), Dreo Atom One (`desk-power`), Ember Mug 2 (`desk-power`) — all live at deskpilot.live.
