@@ -1086,5 +1086,39 @@
     "illustrationType": "dock",
     "keywords": ["winter", "smart mug", "ember", "mug 2", "coffee", "tea", "desk", "heated mug", "gift"],
     "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "levoit-dual-150-humidifier",
+    "slug": "levoit-dual-150-humidifier",
+    "image": "prod-levoit-dual-150-humidifier.webp",
+    "approxRange": "Approx. $30 – $40",
+    "name": "LEVOIT Dual 150 Ultrasonic Cool Mist Humidifier (3L)",
+    "category": "desk-power",
+    "categoryLabel": "Desk & Power",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.6",
+    "badge": "Winter Desk Comfort",
+    "bestFor": "Combating dry winter heater air, itchy eyes, and static on home office desks",
+    "searchQuery": "LEVOIT Dual 150 Ultrasonic Cool Mist Humidifier 3L Top Fill",
+    "summary": "A compact 3-liter top-fill ultrasonic cool mist humidifier running up to 25 hours at whisper-quiet 28 dB—adding steady winter humidity around heated home offices without upside-down tank spills or app clutter.",
+    "pros": [
+      "Easy top-fill 3L cylinder pours cleanly at your desk with zero messy tank flipping",
+      "Runs up to 25 hours quietly (~28 dB) while counteracting dry space-heater air",
+      "Filterless design with simple 360-degree nozzle, mist dial, and auto shut-off"
+    ],
+    "cons": [
+      "Manual control dial only—no Wi-Fi scheduling or smartphone humidity app",
+      "Requires simple weekly tank rinsing to prevent mineral scale buildup"
+    ],
+    "specs": {
+      "Tank Capacity": "3.0 Liters (top-fill opening)",
+      "Runtime & Noise": "Up to 25 hours continuous · Approx. 28 dB whisper-quiet",
+      "Coverage": "Up to 290 sq ft (ideal for home offices & bedrooms)",
+      "Safety & Extras": "360° rotating nozzle · Optional essential oil tray · Auto shut-off"
+    },
+    "illustrationType": "stand",
+    "keywords": ["winter", "humidifier", "levoit", "dual 150", "dry air", "home office", "desk comfort", "cool mist", "top fill"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]

@@ -276,6 +276,15 @@ PINS = [
         "SEE FULL REVIEW ->",
         "#0F766E",
     ),
+    (
+        "pin-28.jpg",
+        "prod-levoit-dual-150-humidifier.webp",
+        "WINTER DESK COMFORT",
+        "Stop Space Heaters From Drying Out Your Home Office Air",
+        "LEVOIT Dual 150 3L top-fill cool mist humidifier runs 25 hours",
+        "CHECK LIVE PRICE ->",
+        "#0F766E",
+    ),
 ]
 
 W, H = 1000, 1500

@@ -1472,6 +1472,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "Ember Mug 2 Smart Mug (14 oz): Exact Coffee Heat All Day",
       link: `${cleanBase}/gear/ember-mug-2-smart-mug/`,
       desc: "Holds coffee or tea between 120°F and 145°F for up to 80 minutes standalone or all day on its included charging coaster."
+    },
+    {
+      img: "pin-28.jpg",
+      title: "LEVOIT Dual 150 3L Top-Fill Cool Mist Humidifier for Winter Desks",
+      link: `${cleanBase}/gear/levoit-dual-150-humidifier/`,
+      desc: "Compact 3-liter top-fill ultrasonic cool mist humidifier with 25-hour runtime, whisper-quiet 28 dB output, and easy dial control."
     }
   ];
 
