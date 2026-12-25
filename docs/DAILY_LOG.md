@@ -154,3 +154,13 @@
 - **New Daily Cadence (official):** 1 Long-form + 1 Short **every day** (7 Long + 7 Shorts/week) — updated `studio_publish_policy.json` (`weekly_quota_per_channel.total: 14`, daily cron at 13:00 Cairo prep → 15:00 publish).
 - **Narration Personality:** "Smart Salesperson" — witty, conversational, respectful of viewer intelligence, honest about pros/cons. Style guide at `docs/NARRATION_STYLE_GUIDE.md`. Applies from Long #04 (Friday) and Short #18 (Sunday).
 - **Flow Budget Impact:** DeskPilot still stills-only (0 cr) until renewal; Kokoro TTS free; render load ~2.5 hrs/week on current machine — acceptable.
+
+## Day 19 / Winter Desk Recovery + Long-Form #04 (2026-12-25)
+- **Live Health Check (`monitor_live.mjs`):** 9/9 live endpoints healthy on `https://deskpilot.live` | Pre-deploy Sitemap URLs: 62 | Pinterest RSS Pins: 30
+- **New Product Added (`11f107a`):** LEVOIT Dual 150 Ultrasonic Cool Mist Humidifier (3L) (`desk-power`, Approx. `$30 – $40`)
+- **Live Product Page:** https://deskpilot.live/gear/levoit-dual-150-humidifier/
+- **AliExpress Sync:** 65 live deals synced (`data/aliexpress-deals.json`, https://deskpilot.live/deals/)
+- **Pinterest Auto-Publish Pin:** `pin-28.jpg` added to `pinterest-feed.xml` (64 total HTML pages verified, 0 broken links, 0 compliance errors, 15/15 HTTP smoke tests passed, pushed to `origin main`)
+- **YouTube Long-Form #04 Built Locally (0 Flow credits):** *"4 Winter Desk Comfort & Recovery Upgrades Worth It in 2026 (Plus the Catch)"* (`youtube/longform/long-04/out/video.mp4`, `1920x1080`, `162.0s` / `2m42s`, `23.93 MB`, 0-credit stills + official LEVOIT studio photo, Gemini TTS `Puck` Smart Salesperson narration, chapters + `thumbnail.jpg` `1280x720`, metadata linking strictly to `https://deskpilot.live/`).
+- **Studio Upload Status:** Signed-in channel `DeskPilot` (`UCpJ-AKfJBNGEjCTuL2tShxQ`) verified; browser file upload (`video.mp4`, `thumbnail.jpg`) declined in browser prompt (`pending_manual_upload` — ready for manual upload / permission re-approval to schedule at 15:00+ Africa/Cairo).
+- **Flow Credits Spent:** 0 (stills-only mode, per `flow_credit_policy.json`).
