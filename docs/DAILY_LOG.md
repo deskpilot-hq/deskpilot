@@ -164,3 +164,10 @@
 - **YouTube Long-Form #04 Built Locally (0 Flow credits):** *"4 Winter Desk Comfort & Recovery Upgrades Worth It in 2026 (Plus the Catch)"* (`youtube/longform/long-04/out/video.mp4`, `1920x1080`, `162.0s` / `2m42s`, `23.93 MB`, 0-credit stills + official LEVOIT studio photo, Gemini TTS `Puck` Smart Salesperson narration, chapters + `thumbnail.jpg` `1280x720`, metadata linking strictly to `https://deskpilot.live/`).
 - **Studio Upload Status:** Signed-in channel `DeskPilot` (`UCpJ-AKfJBNGEjCTuL2tShxQ`) verified; browser file upload (`video.mp4`, `thumbnail.jpg`) declined in browser prompt (`pending_manual_upload` — ready for manual upload / permission re-approval to schedule at 15:00+ Africa/Cairo).
 - **Flow Credits Spent:** 0 (stills-only mode, per `flow_credit_policy.json`).
+
+## Day 20 / Winter YouTube Short #18 Built Locally (2026-12-27)
+- **Featured Winter Product (`electronics`):** TINSOL 2-Pack Rechargeable Magnetic Hand Warmers (`ae-1005013841636760`) — Sale Price: **$20.23** (Original `$40.45`, **49% off**)
+- **Live Links:** `https://deskpilot.live/deals/` | `https://deskpilot.live/links/`
+- **YouTube Short #18 Built Locally (`0` Flow credits):** *"Magnetic 2-in-1 Hand Warmers ($20.23 / 49% Off!) #Shorts #WinterTech #DeskGear"* (`youtube/shorts/short-18/out/short-18.mp4`, `1080x1920`, `26.50s`, `10.44 MB`, 3 free `9:16` stills + FFmpeg Ken Burns motion + Gemini TTS `Puck` narration `23.1s` + bold burned-in captions + `-14.1 LUFS` loudness + DeskPilot end card). Staged as `video.mp4` for Studio upload (`youtube/shorts/short-18/out/metadata.json`).
+- **Studio Upload Status:** `pending_studio_upload` — built-in `webview_browser` failed (`conversation is not open in any Hub window`); YouTube Data API (`publish.py`) intentionally NOT used per `studio_publish_policy.json`. Ready to schedule via YouTube Studio (`DeskPilot` / `UCpJ-AKfJBNGEjCTuL2tShxQ`) for `2026-12-27 15:00` (`Africa/Cairo`).
+- **Flow Credits Spent:** 0 (stills-only mode, per `flow_credit_policy.json`).
