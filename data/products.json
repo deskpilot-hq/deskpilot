@@ -1120,5 +1120,39 @@
     "illustrationType": "stand",
     "keywords": ["winter", "humidifier", "levoit", "dual 150", "dry air", "home office", "desk comfort", "cool mist", "top fill"],
     "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "cosori-coffee-mug-warmer",
+    "slug": "cosori-coffee-mug-warmer",
+    "image": "prod-cosori-coffee-mug-warmer.webp",
+    "approxRange": "Approx. $24 – $35",
+    "name": "COSORI Coffee Mug Warmer (24W Digital Touch)",
+    "category": "desk-power",
+    "categoryLabel": "Desk & Power",
+    "priceTier": "$",
+    "tierLabel": "Budget Pick",
+    "rating": "4.7",
+    "badge": "Winter Desk Bestseller",
+    "bestFor": "Keeping any flat-bottom ceramic or stainless mug hot all morning on a budget",
+    "searchQuery": "COSORI Coffee Mug Warmer 24W Stainless Steel",
+    "summary": "A sleek brushed stainless steel 24W desktop beverage warmer with touch controls, a digital plate readout from 77°F to 194°F, and gravity-induction shutoff 10 minutes after lifting your cup.",
+    "pros": [
+      "Touch-tech LED display adjusts heating plate warmth from 77°F to 194°F (°F or °C)",
+      "Gravity-induction weight sensor powers off 10 minutes after you remove your mug",
+      "Water-resistant stainless steel plate works with flat-bottom ceramic, glass, or steel mugs"
+    ],
+    "cons": [
+      "Requires a wall power outlet—no cordless battery mode like the Ember Mug 2",
+      "Digital display measures the heating plate surface rather than internal liquid temp"
+    ],
+    "specs": {
+      "Heating Power": "24W stainless steel plate (DC 12V / 3A adapter)",
+      "Temperature Range": "77°F – 194°F (25°C – 90°C) touch LED (°F/°C)",
+      "Safety Sensor": "Gravity-induction auto shutoff (10-min removal, ≥10.4 oz cup)",
+      "Dimensions & Weight": "5.39 x 4.29 x 0.71 in · Approx. 8 oz (227 g)"
+    },
+    "illustrationType": "dock",
+    "keywords": ["winter", "mug warmer", "coffee warmer", "cosori", "desk", "tea", "hot drink", "budget", "heater"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]

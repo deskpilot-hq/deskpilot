@@ -1478,6 +1478,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "LEVOIT Dual 150 3L Top-Fill Cool Mist Humidifier for Winter Desks",
       link: `${cleanBase}/gear/levoit-dual-150-humidifier/`,
       desc: "Compact 3-liter top-fill ultrasonic cool mist humidifier with 25-hour runtime, whisper-quiet 28 dB output, and easy dial control."
+    },
+    {
+      img: "pin-29.jpg",
+      title: "COSORI Coffee Mug Warmer (24W): Hot Coffee All Morning Under $35",
+      link: `${cleanBase}/gear/cosori-coffee-mug-warmer/`,
+      desc: "Brushed stainless steel 24W mug warmer with 77°F-194°F touch LED controls and 10-minute gravity-induction auto shutoff."
     }
   ];
 

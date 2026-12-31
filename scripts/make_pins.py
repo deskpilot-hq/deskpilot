@@ -285,6 +285,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#0F766E",
     ),
+    (
+        "pin-29.jpg",
+        "prod-cosori-coffee-mug-warmer.webp",
+        "WINTER DESK PICK",
+        "Keep Any Coffee Mug Steaming Hot at Your Desk for Under $35",
+        "COSORI 24W digital touch mug warmer with 77°F-194°F plate & auto shutoff",
+        "CHECK LIVE PRICE ->",
+        "#B45309",
+    ),
 ]
 
 W, H = 1000, 1500
