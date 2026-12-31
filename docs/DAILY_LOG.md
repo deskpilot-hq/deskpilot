@@ -171,3 +171,19 @@
 - **YouTube Short #18 Built Locally (`0` Flow credits):** *"Magnetic 2-in-1 Hand Warmers ($20.23 / 49% Off!) #Shorts #WinterTech #DeskGear"* (`youtube/shorts/short-18/out/short-18.mp4`, `1080x1920`, `26.50s`, `10.44 MB`, 3 free `9:16` stills + FFmpeg Ken Burns motion + Gemini TTS `Puck` narration `23.1s` + bold burned-in captions + `-14.1 LUFS` loudness + DeskPilot end card). Staged as `video.mp4` for Studio upload (`youtube/shorts/short-18/out/metadata.json`).
 - **Studio Upload Status:** `pending_studio_upload` — built-in `webview_browser` failed (`conversation is not open in any Hub window`); YouTube Data API (`publish.py`) intentionally NOT used per `studio_publish_policy.json`. Ready to schedule via YouTube Studio (`DeskPilot` / `UCpJ-AKfJBNGEjCTuL2tShxQ`) for `2026-12-27 15:00` (`Africa/Cairo`).
 - **Flow Credits Spent:** 0 (stills-only mode, per `flow_credit_policy.json`).
+
+## Day 21 / Winter Mug Warmer Comparison + Long-Form #05 (2026-12-31)
+- **Live Health Check (`monitor_live.mjs`):** 9/9 live endpoints healthy on `https://deskpilot.live` | Pre-deploy Sitemap URLs: 63 | Pinterest RSS Pins: 31
+- **New Product Added (`bbc5613` local commit, pending `git push origin main`):** COSORI Coffee Mug Warmer (24W Digital Touch) (`desk-power`, Approx. `$24 – $35`, 0-credit studio photo `src/images/prod-cosori-coffee-mug-warmer.webp`)
+- **Product Page & RSS Pin:** `/gear/cosori-coffee-mug-warmer/` + `pin-29.jpg` added to `pinterest-feed.xml` (65 total HTML pages built & verified: 0 broken links, 0 compliance errors, 15/15 HTTP smoke tests passed)
+- **AliExpress Sync:** 65 live deals synced (`data/aliexpress-deals.json`, `https://deskpilot.live/deals/`)
+- **YouTube Long-Form #05 Built Locally (`0` Flow credits):** *"COSORI $30 Mug Warmer vs Ember Mug 2 + 2 Winter Desk Upgrades (2026)"* (`youtube/longform/long-05/out/video.mp4`, `1920x1080`, `180.4s` / `3m00s`, `25.98 MB`, 0-credit `src/images/*.webp` stills, Gemini TTS `Puck` narration `177.9s`, `-14 LUFS`, chapters + `thumbnail.jpg` `1280x720`, `out/metadata.json` linking strictly to `https://deskpilot.live/`)
+- **Studio Upload Status:** `pending_studio_upload` — built-in `webview_browser` could not open (`conversation is not open in any Hub window`); YouTube Data API (`publish.py`) intentionally NOT used per `studio_publish_policy.json`. Media staged in `browser_sandbox/uploads/` and ready to schedule via YouTube Studio (`DeskPilot` / `UCpJ-AKfJBNGEjCTuL2tShxQ`, `alsoeverything001@gmail.com`) at `15:00` (`Africa/Cairo`).
+- **Flow Credits Spent:** 0 (stills-only mode, per `flow_credit_policy.json`).
+
+## Day 21 / Winter YouTube Short #19 Built Locally (2026-12-31)
+- **Featured Winter Product (`apparel`):** Heavyweight Sherpa-Lined Thermal Fleece Zip Hoodie (`ae-1005010058277211`) — Sale Price: **$25.25** (Original `$54.71`, **53% off**, 144+ orders)
+- **Live Links:** `https://deskpilot.live/deals/` | `https://deskpilot.live/links/`
+- **YouTube Short #19 Built Locally (`0` Flow credits):** *"Sherpa-Lined Thermal Fleece Hoodie ($25.25 / 53% Off!) #Shorts #WinterDesk #Apparel"* (`youtube/shorts/short-19/out/short-19.mp4`, `1080x1920`, `26.50s`, `11.01 MB`, 0-credit Flow stills + FFmpeg Ken Burns motion + Gemini TTS `Puck` narration `23.5s` + bold burned-in captions + `-14 LUFS` loudness + DeskPilot end card). Staged as `video.mp4` for Studio upload (`youtube/shorts/short-19/out/metadata.json`).
+- **Studio Upload Status:** `pending_studio_upload` — built-in browser could not launch YouTube Studio because this conversation is not open in a Hub window; YouTube Data API (`publish.py`) intentionally NOT used per `studio_publish_policy.json`. Ready to schedule via YouTube Studio (`DeskPilot` / `UCpJ-AKfJBNGEjCTuL2tShxQ`) for the next `15:00` (`Africa/Cairo`) slot (`2027-01-01 15:00` since `2026-12-31 15:00` already passed).
+- **Flow Credits Spent:** 0 (stills-only mode, per `flow_credit_policy.json`).
