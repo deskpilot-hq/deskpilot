@@ -1154,5 +1154,39 @@
     "illustrationType": "dock",
     "keywords": ["winter", "mug warmer", "coffee warmer", "cosori", "desk", "tea", "hot drink", "budget", "heater"],
     "pairedSoftwareIds": ["customgpt", "elevenlabs"]
+  },
+  {
+    "id": "renpho-eyeris-1-eye-massager",
+    "slug": "renpho-eyeris-1-eye-massager",
+    "image": "prod-renpho-eyeris-1-eye-massager.webp",
+    "approxRange": "Approx. $55 – $70",
+    "name": "RENPHO Eyeris 1 Heated Eye Massager with Compression",
+    "category": "sports",
+    "categoryLabel": "Sports & Fitness",
+    "priceTier": "$$",
+    "tierLabel": "Mid-Range Value",
+    "rating": "4.6",
+    "badge": "Winter Recovery Pick",
+    "bestFor": "Screen fatigue relief, dry winter heater eyes, temple headaches, and post-workday recovery",
+    "searchQuery": "RENPHO Eyeris 1 Heated Eye Massager Bluetooth Temple Compression",
+    "summary": "A foldable heated eye recovery visor combining 104°F–107°F soothing heat pads, oscillating air temple compression, and Bluetooth calming audio to reset tired eyes after long winter screen sessions.",
+    "pros": [
+      "Constant 104°F–107°F gentle heat + rhythmic air compression melts winter screen-time eye fatigue",
+      "180-degree foldable hinge packs easily into work bags or carry-ons with USB recharging",
+      "Five preset massage modes plus Bluetooth audio for a true 15-minute screen-free reset"
+    ],
+    "cons": [
+      "Blocks vision completely during a session—designed for a dedicated break, not multitasking",
+      "Tight seal requires removing eyeglasses and contact lenses before starting"
+    ],
+    "specs": {
+      "Heat Level": "104°F – 107°F (40°C – 42°C) built-in warm pads",
+      "Massage Modes": "5 modes (air pressure, vibration, heat, Bluetooth music)",
+      "Design": "180° foldable visor · Adjustable strap · Skin-friendly protein leather",
+      "Battery & Audio": "USB rechargeable 15-min auto timer · Bluetooth speaker"
+    },
+    "illustrationType": "stand",
+    "keywords": ["winter", "recovery", "eye massager", "renpho", "eyeris 1", "eye strain", "migraine", "heated", "sports"],
+    "pairedSoftwareIds": ["customgpt", "elevenlabs"]
   }
 ]

@@ -1484,6 +1484,12 @@ Sitemap: ${cleanBase}/sitemap.xml
       title: "COSORI Coffee Mug Warmer (24W): Hot Coffee All Morning Under $35",
       link: `${cleanBase}/gear/cosori-coffee-mug-warmer/`,
       desc: "Brushed stainless steel 24W mug warmer with 77°F-194°F touch LED controls and 10-minute gravity-induction auto shutoff."
+    },
+    {
+      img: "pin-30.jpg",
+      title: "RENPHO Eyeris 1 Heated Eye Massager: 15-Minute Winter Screen Recovery",
+      link: `${cleanBase}/gear/renpho-eyeris-1-eye-massager/`,
+      desc: "Foldable heated 104°F-107°F eye compression massager with 5 massage modes and Bluetooth audio for tired remote-work eyes."
     }
   ];
 

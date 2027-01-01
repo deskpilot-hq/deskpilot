@@ -294,6 +294,15 @@ PINS = [
         "CHECK LIVE PRICE ->",
         "#B45309",
     ),
+    (
+        "pin-30.jpg",
+        "prod-renpho-eyeris-1-eye-massager.webp",
+        "WINTER RECOVERY",
+        "Reset Tired Winter Screen Eyes in Just 15 Minutes a Day",
+        "RENPHO Eyeris 1 heated 107°F compression eye massager + Bluetooth audio",
+        "CHECK LIVE PRICE ->",
+        "#4338CA",
+    ),
 ]
 
 W, H = 1000, 1500
